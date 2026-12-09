@@ -1,0 +1,37 @@
+<div class="eo-scroll">
+  <header class="eo-head compacta">
+    <div class="eo-portrait-wrap"><img class="eo-portrait" src="{{actor.img}}" alt="{{actor.name}}" data-action="editarImagen"/></div>
+    <div class="eo-head-main">
+      <div class="eo-kicker">Nave espacial</div>
+      <input class="eo-name" type="text" name="name" value="{{actor.name}}" placeholder="Nombre"/>
+      <div class="eo-head-grid">
+        <label>Clase</label><input type="text" name="system.clase" value="{{system.clase}}" placeholder="Transporte, fragata..."/>
+        <label>IAR</label><select name="system.iar" data-dtype="Number">{{selectOptions iarOpts selected=system.iar}}</select>
+        <label>Armada</label><label class="eo-checkline"><input type="checkbox" name="system.armada" {{checked system.armada}}/> Solo las naves del Cuerpo Diplomático están armadas</label>
+      </div>
+    </div>
+  </header>
+
+  <section class="eo-quick">
+    <button type="button" class="grande" data-action="tirar" data-kind="iar"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'dados'}}');mask-image:url('{{eoIcon 'dados'}}')"></span>Tirada de la IAR (2D6 + {{system.iar}})</button>
+  </section>
+
+  <nav class="eo-tabs">
+    {{#each tabs}}<a class="eo-tab-link {{cssClass}}" data-eo-tab="{{id}}"><span class="eo-ico" style="-webkit-mask-image:url('{{icon}}');mask-image:url('{{icon}}')"></span>{{label}}</a>{{/each}}
+  </nav>
+
+  <section class="eo-tab {{tabs.perfil.cssClass}}" data-tab="perfil">
+    <h3 class="eo-section-title"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'muerte'}}');mask-image:url('{{eoIcon 'muerte'}}')"></span><span>Daños y consecuencias</span></h3>
+    <div class="eo-checks">
+      {{#each consecuencias}}<label class="eo-checkline"><input type="checkbox" name="system.consecuencias.{{k}}" {{checked on}}/> {{v}}</label>{{/each}}
+    </div>
+    <div class="eo-regla">{{{reglaNave}}}</div>
+    <h3 class="eo-section-title"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'personaje'}}');mask-image:url('{{eoIcon 'personaje'}}')"></span><span>Tripulación</span></h3>
+    {{#if editable}}<prose-mirror name="system.tripulacion" toggled value="{{system.tripulacion}}">{{{enriched.tripulacion}}}</prose-mirror>
+    {{else}}<div class="eo-rich">{{{enriched.tripulacion}}}</div>{{/if}}
+  </section>
+  <section class="eo-tab {{tabs.notas.cssClass}}" data-tab="notas">
+    {{#if editable}}<prose-mirror name="system.descripcion" toggled value="{{system.descripcion}}">{{{enriched.descripcion}}}</prose-mirror>
+    {{else}}<div class="eo-rich">{{{enriched.descripcion}}}</div>{{/if}}
+  </section>
+</div>

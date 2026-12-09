@@ -1,0 +1,16 @@
+{
+  "name": "foundryvtt-enlaoscuridad",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema EN LA OSCURIDAD para Foundry VTT v13/v14",
+  "type": "module",
+  "scripts": {
+    "build:packs": "node tools/build-packs.mjs",
+    "unpack": "node tools/build-packs.mjs --unpack",
+    "check": "node tools/check.mjs"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^1.0.3",
+    "handlebars": "^4.7.8"
+  }
+}

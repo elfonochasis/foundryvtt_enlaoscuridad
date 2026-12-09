@@ -1,0 +1,228 @@
+<div class="eo-scroll">
+  {{!-- CABECERA --}}
+  <header class="eo-head">
+    <div class="eo-portrait-wrap">
+      <img class="eo-portrait" src="{{actor.img}}" alt="{{actor.name}}" data-action="editarImagen" data-tooltip="Cambiar retrato"/>
+      {{#if system.muerto}}<div class="eo-sello muerto">Funda destruida</div>{{else if system.agotado}}<div class="eo-sello agotado">Agotado</div>{{/if}}
+    </div>
+    <div class="eo-head-main">
+      <div class="eo-brand"><span>EN LA</span><span>OSCURIDAD</span></div>
+      <input class="eo-name" type="text" name="name" value="{{actor.name}}" placeholder="Nombre"/>
+      <div class="eo-head-grid">
+        <label>Origen</label>
+        <div class="eo-field-row">
+          <input type="text" name="system.origen" value="{{system.origen}}" placeholder="Arrastra un origen"/>
+          <a data-action="abrirCompendio" data-pack="origenes" data-tooltip="Orígenes"><i class="fa-solid fa-book-atlas"></i></a>
+        </div>
+        <label>Formación</label>
+        <div class="eo-field-row">
+          <input type="text" name="system.formacion" value="{{system.formacion}}" placeholder="Arrastra una formación"/>
+          <a data-action="abrirCompendio" data-pack="formaciones" data-tooltip="Formaciones"><i class="fa-solid fa-book-atlas"></i></a>
+        </div>
+        <label>Crédito</label>
+        <select name="system.credito">{{selectOptions creditoOpts selected=system.credito}}</select>
+      </div>
+    </div>
+  </header>
+
+  {{!-- ATRIBUTOS --}}
+  <section class="eo-attrs">
+    {{#each atributos}}
+    <div class="eo-attr{{#if deFunda}} de-funda{{/if}}">
+      <a class="eo-attr-roll" data-action="tirar" data-attr="{{key}}" data-tooltip="Tirar 2D6 + {{label}}">
+        <span class="eo-ico grande" style="-webkit-mask-image:url('{{icon}}');mask-image:url('{{icon}}')"></span>
+      </a>
+      <div class="eo-attr-box">
+        {{#if deFunda}}
+          <span class="eo-attr-val" data-tooltip="CUERPO de la funda equipada (origen: {{value}})">{{total}}</span>
+          <input type="hidden" name="{{name}}" value="{{value}}"/>
+        {{else}}
+          <input class="eo-attr-val" type="number" name="{{name}}" value="{{value}}" min="0" max="3" step="1"/>
+        {{/if}}
+      </div>
+      <a class="eo-attr-label" data-action="tirar" data-attr="{{key}}">{{label}}</a>
+    </div>
+    {{/each}}
+  </section>
+  <div class="eo-attr-note {{#if (gt puntosAtributo.usados puntosAtributo.base)}}aviso{{/if}}">
+    Puntos repartidos: {{puntosAtributo.usados}} / {{puntosAtributo.base}} · Máximo 3 por atributo{{#if system.agotado}} · <strong>Agotado: sin bonificador de atributo</strong>{{/if}}
+  </div>
+
+  {{!-- BARRA NEGRA: PROTECCIÓN / HERIDAS / ESTRÉS --}}
+  <section class="eo-bar">
+    <div class="eo-bar-block" data-tooltip="Protección: se resta a las heridas recibidas">
+      <span class="eo-bar-label">Protección</span>
+      <span class="eo-bar-num">{{proteccion}}</span>
+      <input class="eo-mini" type="number" name="system.proteccion.base" value="{{system.proteccion.base}}" min="0" data-tooltip="Protección adicional (base)"/>
+    </div>
+    <div class="eo-bar-block">
+      <span class="eo-bar-label">Heridas</span>
+      {{> "systems/enlaoscuridad/templates/parts/pips.hbs" pips=heridasPips track="heridas"}}
+    </div>
+    <div class="eo-bar-block">
+      <span class="eo-bar-label">Estrés</span>
+      {{> "systems/enlaoscuridad/templates/parts/pips.hbs" pips=estresPips track="estres"}}
+    </div>
+  </section>
+
+  {{!-- ACCIONES RÁPIDAS --}}
+  <section class="eo-quick">
+    <button type="button" data-action="tirar" data-kind="atributo"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'dados'}}');mask-image:url('{{eoIcon 'dados'}}')"></span>Tirada</button>
+    <button type="button" data-action="tirar" data-kind="estres"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'estres'}}');mask-image:url('{{eoIcon 'estres'}}')"></span>Estrés</button>
+    <button type="button" data-action="tirar" data-kind="relax" class="{{#if system.usos.relajacion}}usado{{/if}}" data-tooltip="{{#if system.usos.relajacion}}Ya se ha relajado hoy{{else}}Una tirada por día{{/if}}"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'relax'}}');mask-image:url('{{eoIcon 'relax'}}')"></span>Relajarse</button>
+    <button type="button" data-action="curar"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'curar'}}');mask-image:url('{{eoIcon 'curar'}}')"></span>Curar</button>
+    <button type="button" data-action="finCombate" data-tooltip="Elimina las heridas temporales"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'fin-combate'}}');mask-image:url('{{eoIcon 'fin-combate'}}')"></span>Fin combate</button>
+    {{#if system.usos.malaPostura}}<span class="eo-tag aviso" data-tooltip="Sufrirá una penalización a su próxima tirada">Mala postura</span>{{/if}}
+  </section>
+
+  {{!-- PESTAÑAS --}}
+  <nav class="eo-tabs">
+    {{#each tabs}}{{#if (or (ne id "psionica") @root.tienePoderes)}}
+    <a class="eo-tab-link {{cssClass}}" data-eo-tab="{{id}}"><span class="eo-ico" style="-webkit-mask-image:url('{{icon}}');mask-image:url('{{icon}}')"></span>{{label}}</a>
+    {{/if}}{{/each}}
+  </nav>
+
+  {{!-- PERFIL --}}
+  <section class="eo-tab {{tabs.perfil.cssClass}}" data-tab="perfil">
+    <div class="eo-cols">
+      <div class="eo-col">
+        {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="funda" title="Funda" type="funda" pack="fundas"}}
+        {{#if fundas.length}}
+        <ol class="eo-list">
+          {{#each fundas as |f|}}
+          {{#> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=f inactivo=(not f.system.equipada)}}
+            <a class="eo-toggle {{#if f.system.equipada}}on{{/if}}" data-action="itemToggle" data-field="system.equipada" data-tooltip="{{#if f.system.equipada}}Funda actual{{else}}Descargarse en esta funda{{/if}}"><i class="fa-solid fa-person"></i></a>
+          {{/"systems/enlaoscuridad/templates/parts/item-row.hbs"}}
+          {{/each}}
+        </ol>
+        {{else}}<p class="eo-empty">Cuerpo de origen. Arrastra una funda para descargarte en ella.</p>{{/if}}
+
+        {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="mejora" title="Mejoras" type="mejora" pack="mejoras"}}
+        <ol class="eo-list">
+          {{#each mejoras as |m|}}
+          {{#> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=m.item inactivo=(not m.activo)}}
+            {{#if m.funda}}<span class="eo-tag" data-tooltip="Mejora de la funda">{{m.funda}}</span>{{/if}}
+          {{/"systems/enlaoscuridad/templates/parts/item-row.hbs"}}
+          {{else}}<li class="eo-empty">Sin mejoras.</li>
+          {{/each}}
+        </ol>
+      </div>
+
+      <div class="eo-col">
+        {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="especialidad" title="Especialidades (+2)" type="especialidad"}}
+        <ol class="eo-list">
+          {{#each items.especialidad as |e|}}
+          {{#> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=e}}
+            <a class="eo-toggle {{#if e.system.medica}}on{{/if}}" data-action="itemToggle" data-field="system.medica" data-tooltip="Formación médica (botiquín)"><i class="fa-solid fa-staff-snake"></i></a>
+          {{/"systems/enlaoscuridad/templates/parts/item-row.hbs"}}
+          {{else}}<li class="eo-empty">Arrastra una formación para obtener sus especialidades.</li>
+          {{/each}}
+        </ol>
+
+        {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="origen" title="Talento de origen" type="talento" tipo="origen"}}
+        <ol class="eo-list">
+          {{#each talentosOrigen as |t|}}{{> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=t}}
+          {{else}}<li class="eo-empty">Arrastra un origen.</li>{{/each}}
+        </ol>
+
+        {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="talento" title="Talentos" type="talento" tipo="experiencia" pack="talentos"}}
+        <ol class="eo-list">
+          {{#each talentosExp as |t|}}
+          {{#> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=t}}
+            {{#if t.system.porPartida}}<a class="eo-toggle uso {{#if t.system.usado}}gastado{{/if}}" data-action="usarTalento" data-tooltip="{{#if t.system.usado}}Ya usado en esta partida (clic para recuperar){{else}}Usar (una vez por partida){{/if}}"><i class="fa-solid fa-bolt"></i></a>{{/if}}
+          {{/"systems/enlaoscuridad/templates/parts/item-row.hbs"}}
+          {{else}}<li class="eo-empty">Los talentos se obtienen con la experiencia.</li>
+          {{/each}}
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  {{!-- EQUIPO --}}
+  <section class="eo-tab {{tabs.equipo.cssClass}}" data-tab="equipo">
+    {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="arma" title="Armas" type="arma" pack="equipo"}}
+    <ol class="eo-list">
+      {{#each items.arma as |w|}}
+      {{#> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=w}}
+        <a class="eo-btn-mini" data-action="tiradaArma" data-tooltip="Atacar (VIOLENCIA)"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'violencia'}}');mask-image:url('{{eoIcon 'violencia'}}')"></span></a>
+      {{/"systems/enlaoscuridad/templates/parts/item-row.hbs"}}
+      {{else}}<li class="eo-empty">Sin armas. Los ataques con las manos desnudas infligen 1 herida.</li>
+      {{/each}}
+    </ol>
+
+    {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="arma-proteccion" title="Protección" type="proteccion"}}
+    <ol class="eo-list">
+      {{#each items.proteccion as |p|}}
+      {{#> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=p inactivo=(not p.system.equipada)}}
+        <a class="eo-toggle {{#if p.system.equipada}}on{{/if}}" data-action="itemToggle" data-field="system.equipada" data-tooltip="Equipada"><i class="fa-solid fa-shield-halved"></i></a>
+      {{/"systems/enlaoscuridad/templates/parts/item-row.hbs"}}
+      {{else}}<li class="eo-empty">Sin protección.</li>
+      {{/each}}
+    </ol>
+
+    {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="equipo" title="Equipamiento" type="equipo"}}
+    <ol class="eo-list">
+      {{#each items.equipo as |e|}}
+      {{#> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=e}}
+        {{#if (gt e.system.cantidad 1)}}<span class="eo-tag">×{{e.system.cantidad}}</span>{{/if}}
+      {{/"systems/enlaoscuridad/templates/parts/item-row.hbs"}}
+      {{else}}<li class="eo-empty">Todos los personajes poseen un datapad.</li>
+      {{/each}}
+    </ol>
+
+    <div class="eo-regla">
+      <h4>Daño de referencia</h4>
+      <ul>{{#each config.danoReferencia}}<li>{{texto}}</li>{{/each}}</ul>
+    </div>
+  </section>
+
+  {{!-- EXPERIENCIA --}}
+  <section class="eo-tab {{tabs.experiencia.cssClass}}" data-tab="experiencia">
+    <div class="eo-xp">
+      <div class="eo-xp-top">
+        <span class="eo-bar-label">Experiencia</span>
+        <div class="eo-pips eo-pips-pe">{{#each pePips}}<span class="eo-pip {{#if llena}}llena{{/if}}" data-action="pip" data-track="pe" data-i="{{i}}"></span>{{/each}}</div>
+        <span class="eo-hint">Cada 3 PE, elige una opción y márcala.</span>
+        <label class="eo-inline">PE totales <input class="eo-mini" type="number" name="system.pe.total" value="{{system.pe.total}}" min="0"/></label>
+      </div>
+      <div class="eo-avances">
+        {{#each avances}}
+        <div class="eo-avance">
+          <button type="button" data-action="avance" data-tipo="{{key}}" {{#if (or (not @root.peListo) lleno)}}disabled{{/if}}>{{label}}</button>
+          <div class="eo-marcas">{{#each marcas}}<span class="eo-check {{#if llena}}on{{/if}}" data-action="avanceMarca" data-tipo="{{../key}}" data-i="{{i}}"></span>{{/each}}</div>
+        </div>
+        {{/each}}
+      </div>
+      <p class="eo-hint">Cada opción solo puede elegirse tres veces. Es preferible que las opciones elegidas tengan relación con las últimas aventuras (o desventuras) del personaje.</p>
+    </div>
+    <h3 class="eo-section-title"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'nombre'}}');mask-image:url('{{eoIcon 'nombre'}}')"></span><span>Contactos y obligaciones</span></h3>
+    {{#if editable}}
+    <prose-mirror name="system.contactos" toggled value="{{system.contactos}}">{{{enriched.contactos}}}</prose-mirror>
+    {{else}}<div class="eo-rich">{{{enriched.contactos}}}</div>{{/if}}
+  </section>
+
+  {{!-- PSIÓNICA --}}
+  <section class="eo-tab {{tabs.psionica.cssClass}}" data-tab="psionica">
+    {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="poder" title="Poderes psiónicos" type="poder"}}
+    {{#if system.usos.psionicaBloqueada}}<p class="eo-tag aviso">No puede volver a utilizar sus poderes durante 24 horas.
+      {{#if editable}}<label><input type="checkbox" name="system.usos.psionicaBloqueada" {{checked system.usos.psionicaBloqueada}}/> bloqueo</label>{{/if}}</p>{{/if}}
+    <ol class="eo-list">
+      {{#each items.poder as |p|}}
+      {{#> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=p}}
+        <a class="eo-btn-mini" data-action="tirar" data-kind="psionica" data-item-id="{{p.id}}" data-tooltip="Usar (DETERMINACIÓN)"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'determinacion'}}');mask-image:url('{{eoIcon 'determinacion'}}')"></span></a>
+      {{/"systems/enlaoscuridad/templates/parts/item-row.hbs"}}
+      {{/each}}
+    </ol>
+    <div class="eo-regla"><p>El usuario hace una tirada de DETERMINACIÓN. Con un resultado de 7-9, encaja 1 herida y, con un 6 o menos, encaja 2 heridas y no puede volver a utilizar sus poderes durante 24 horas. Quien tiene poderes psiónicos los pierde cuando cambia de funda corporal.</p></div>
+  </section>
+
+  {{!-- NOTAS --}}
+  <section class="eo-tab {{tabs.notas.cssClass}}" data-tab="notas">
+    <h3 class="eo-section-title"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'personaje'}}');mask-image:url('{{eoIcon 'personaje'}}')"></span><span>Biografía</span></h3>
+    {{#if editable}}<prose-mirror name="system.biografia" toggled value="{{system.biografia}}">{{{enriched.biografia}}}</prose-mirror>
+    {{else}}<div class="eo-rich">{{{enriched.biografia}}}</div>{{/if}}
+    <h3 class="eo-section-title"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'tabla'}}');mask-image:url('{{eoIcon 'tabla'}}')"></span><span>Notas</span></h3>
+    {{#if editable}}<prose-mirror name="system.notas" toggled value="{{system.notas}}">{{{enriched.notas}}}</prose-mirror>
+    {{else}}<div class="eo-rich">{{{enriched.notas}}}</div>{{/if}}
+  </section>
+</div>

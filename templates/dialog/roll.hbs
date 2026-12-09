@@ -1,0 +1,42 @@
+<div class="eo-form eo-roll-dialog">
+  {{#if incoming}}<p class="eo-incoming full"><i class="fa-solid fa-triangle-exclamation"></i> {{incoming.fuente}} ({{incoming.heridas}} heridas)</p>{{/if}}
+  {{#unless (eoEq kind "iar")}}
+  <label>Atributo</label>
+  <select name="attr">{{#each atributos}}<option value="{{key}}" {{#if selected}}selected{{/if}}>{{label}} ({{eoSigned bono}})</option>{{/each}}</select>
+  {{/unless}}
+  {{#if (or (eoEq kind "atributo") (eoEq kind "ataque") (eoEq kind "reaccion"))}}
+  <label>Tipo de tirada</label>
+  <select name="tier">
+    <option value="simple" {{#if (eoEq tier "simple")}}selected{{/if}}>Simple: 7+ éxito / 6- complicación</option>
+    <option value="combate" {{#if (eoEq tier "combate")}}selected{{/if}}>Combate: 10+ / 7-9 / 6-</option>
+  </select>
+  {{else}}<input type="hidden" name="tier" value="{{tier}}"/>{{/if}}
+
+  {{#if especialidades.length}}
+  <label>Especialidad (+2)</label>
+  <select name="espId"><option value="">— Ninguna relacionada —</option>{{#each especialidades}}<option value="{{id}}">{{name}}</option>{{/each}}</select>
+  {{/if}}
+
+  {{#if mostrarArmas}}
+  <label>Arma</label>
+  <select name="armaId">
+    <option value="" {{#if (eoEq armaId "")}}selected{{/if}}>— Sin ataque —</option>
+    <option value="manos" {{#if (eoEq armaId "manos")}}selected{{/if}}>Manos desnudas ({{manos}} {{#if (eoEq manos 1)}}herida{{else}}heridas{{/if}})</option>
+    {{#each armas}}<option value="{{id}}" {{#if (eoEq id ../armaId)}}selected{{/if}}>{{name}} ({{heridas}}{{#if temporales}} temp.{{/if}})</option>{{/each}}
+  </select>
+  {{#if targets}}<p class="eo-hint full"><i class="fa-solid fa-crosshairs"></i> Objetivos: {{targets}}</p>{{/if}}
+  {{#if interfaz}}<label>Interfaz de combate</label><label class="eo-checkline"><input type="checkbox" name="interfaz" checked/> +1 a la tirada de ataque</label>{{/if}}
+  {{/if}}
+
+  <label>Modificador</label>
+  <input type="number" name="mod" value="{{mod}}" step="1"/>
+  <label>Orden táctica</label>
+  <label class="eo-checkline"><input type="checkbox" name="tactico"/> Sigo al pie de la letra la orden de un aliado con Táctico</label>
+
+  <label class="full eo-sub">Definir los desafíos</label>
+  <label>Lo que buscas</label><input type="text" name="objetivo" placeholder="Si tengo éxito..."/>
+  <label>Lo que arriesgas</label><input type="text" name="riesgo" placeholder="Con 6 o menos..."/>
+
+  {{#if agotado}}<p class="eo-tag aviso full">Agotado (5 niveles de estrés): no hay bonificador de atributo.</p>{{/if}}
+  {{#if malaPostura}}<p class="eo-tag aviso full">Mala postura: el Director indica la penalización de esta tirada (usa el modificador).</p>{{/if}}
+</div>

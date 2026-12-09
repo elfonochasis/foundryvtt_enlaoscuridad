@@ -1,0 +1,5 @@
+<div class="eo-form">
+  <p class="full">Los personajes ganan de 1 a 3 PE al final de cada partida según sus acciones y el ritmo de progresión. También se recuperan los talentos de un uso por partida.</p>
+  {{#each pcs}}<label>{{name}}</label>
+  <select name="pe-{{id}}"><option value="0">0 PE</option><option value="1" selected>1 PE</option><option value="2">2 PE</option><option value="3">3 PE</option></select>{{/each}}
+</div>

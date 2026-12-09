@@ -1,0 +1,9 @@
+<div class="eo-card eo-ataque">
+  <header><img src="{{img}}" alt=""/><div class="eo-card-titles"><h3>{{atacante}} ataca</h3><small>{{arma}} · {{heridas}} heridas{{#if temporales}} temporales{{/if}}</small></div></header>
+  <p class="eo-nota">¿Cómo reacciona tu personaje? Define lo que quieres conseguir y tira el atributo adecuado.</p>
+  <div class="eo-card-buttons">
+    {{#each objetivos}}
+    <button type="button" data-eo-action="reaccionar" data-actor="{{uuid}}" data-eo-owner="{{uuid}}"><img src="{{img}}" alt=""/> Reaccionar: {{name}} <small>(prot. {{prot}})</small></button>
+    {{/each}}
+  </div>
+</div>

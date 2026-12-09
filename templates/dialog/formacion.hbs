@@ -1,0 +1,8 @@
+<div class="eo-form">
+  <p class="full eo-sub">{{nombre}}</p>
+  {{#each fijas}}<label>Especialidad</label><span class="eo-valor">{{this}}</span>{{/each}}
+  {{#each libres}}<label>Especialidad apropiada</label><input type="text" name="libre{{this}}" list="eo-sug" placeholder="Elige o escribe"/>{{/each}}
+  <datalist id="eo-sug">{{#each sugerencias}}<option value="{{this}}"></option>{{/each}}</datalist>
+  {{#if sugerencias.length}}<p class="eo-hint full">Ejemplos del manual: {{eoJoin sugerencias ", "}}.</p>{{/if}}
+  <p class="eo-hint full">Si lo deseas, describe también un contacto que tengas en la organización (pestaña Experiencia → Contactos).</p>
+</div>

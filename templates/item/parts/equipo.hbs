@@ -1,0 +1,4 @@
+<label>Cantidad</label><input type="number" name="system.cantidad" value="{{system.cantidad}}" min="0"/>
+<label>Coste</label><select name="system.coste">{{selectOptions costeOpts selected=system.coste}}</select>
+<label>Botiquín</label><input type="checkbox" name="system.botiquin" {{checked system.botiquin}}/>
+{{#if system.botiquin}}<label>Heridas que cura</label><input type="number" name="system.cura" value="{{system.cura}}" min="0" data-tooltip="0 = regla general"/>{{/if}}

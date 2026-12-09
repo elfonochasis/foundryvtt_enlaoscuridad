@@ -1,0 +1,76 @@
+<div class="eo-card eo-roll nivel-{{res.clase}}">
+  <header>
+    <span class="eo-ico grande" style="-webkit-mask-image:url('{{icon}}');mask-image:url('{{icon}}')"></span>
+    <div class="eo-card-titles">
+      <h3>{{titulo}}</h3>
+      <small>{{actor.name}}{{#if vehiculo}} · {{vehiculo}}{{/if}}{{#if f.arma}} · {{f.arma.name}} ({{f.arma.heridas}} heridas{{#if f.arma.temporales}} temporales{{/if}}){{/if}}</small>
+    </div>
+  </header>
+
+  {{#if (or f.objetivo f.riesgo)}}
+  <div class="eo-desafio">
+    {{#if f.objetivo}}<p><span>Busca</span>{{f.objetivo}}</p>{{/if}}
+    {{#if f.riesgo}}<p><span>Arriesga</span>{{f.riesgo}}</p>{{/if}}
+  </div>
+  {{/if}}
+  {{#if incoming}}<p class="eo-incoming"><i class="fa-solid fa-triangle-exclamation"></i> Reacciona a {{incoming.fuente}} ({{incoming.heridas}} heridas{{#if incoming.temporales}} temporales{{/if}})</p>{{/if}}
+
+  <div class="eo-tirada">
+    <div class="eo-dados">
+      {{#each dados}}<span class="eo-dado v{{v}}{{#if uno}} uno{{/if}}{{#if nuevo}} nuevo{{/if}}">{{v}}</span>{{/each}}
+    </div>
+    <div class="eo-desglose">
+      {{#each desglose}}<span class="{{#if tachado}}tachado{{/if}}">{{label}} {{eoSigned v}}</span>{{/each}}
+      {{#if f.agotado}}<span class="aviso">Agotado: sin bonificador</span>{{/if}}
+    </div>
+    <div class="eo-total">{{f.total}}</div>
+  </div>
+
+  <div class="eo-resultado">
+    <strong>{{res.label}}</strong>
+    <p>{{{res.texto}}}</p>
+    {{#each reglas}}<p class="eo-nota">{{{texto}}}</p>{{/each}}
+    {{#if f.repetidos}}<p class="eo-nota">Se han vuelto a tirar los 1.</p>{{/if}}
+    {{#if f.suerte}}<p class="eo-nota">¡Maldito suertudo! Dados lanzados de nuevo.</p>{{/if}}
+  </div>
+
+  {{#if targets.length}}<p class="eo-objetivos"><i class="fa-solid fa-crosshairs"></i> {{#each targets}}{{name}} (prot. {{prot}}){{#unless @last}}, {{/unless}}{{/each}}</p>{{/if}}
+
+  <div class="eo-card-buttons">
+    {{#if puedeRepetirUnos}}<button type="button" data-eo-action="repetir-unos" data-eo-owner="{{f.actorUuid}}"><i class="fa-solid fa-dice-one"></i> Repetir los 1 <small>({{fuentesUnos}})</small></button>{{/if}}
+    {{#if puedeSuerte}}<button type="button" data-eo-action="suerte" data-eo-owner="{{f.actorUuid}}"><i class="fa-solid fa-clover"></i> ¡Maldito suertudo!</button>{{/if}}
+
+    {{#if exitoArma}}
+      <button type="button" data-eo-action="herir-objetivos" data-eo-gm><i class="fa-solid fa-burst"></i> Herir objetivo ({{f.arma.heridas}})</button>
+      <button type="button" data-eo-action="herir-objetivos" data-ignorar="1" data-eo-gm><i class="fa-solid fa-shield-slash"></i> Ignorando protección</button>
+    {{/if}}
+
+    {{#if estresPendiente}}
+      <button type="button" data-eo-action="estres" data-n="1" data-eo-gm>+1 estrés</button>
+      <button type="button" data-eo-action="estres" data-n="2" data-eo-gm>+2 estrés</button>
+      <button type="button" data-eo-action="estres" data-n="3" data-eo-gm>+3 estrés</button>
+    {{/if}}
+
+    {{#if sufre}}
+      <div class="eo-consecuencias" data-eo-gm>
+        <span>Consecuencia:</span>
+        <button type="button" data-eo-action="herida-pj"><i class="fa-solid fa-droplet"></i> Herida{{#if incoming}} ({{incoming.heridas}}){{/if}}</button>
+        <button type="button" data-eo-action="estres" data-n="1"><i class="fa-solid fa-brain"></i> Estrés</button>
+        <button type="button" data-eo-action="mala-postura"><i class="fa-solid fa-person-falling"></i> Mala postura</button>
+        <button type="button" data-eo-action="bala-perdida"><i class="fa-solid fa-person-rifle"></i> Bala perdida</button>
+      </div>
+    {{/if}}
+    {{#if (and vehiculo (or (eoEq f.nivel "bajo") (eoEq f.nivel "medio")))}}{{#unless (eoEq f.kind "reparar")}}
+      <button type="button" data-eo-action="herida-pj" data-eo-gm><i class="fa-solid fa-car-burst"></i> Heridas al vehículo</button>
+    {{/unless}}{{/if}}
+    {{#if (and f.arma f.arma.consecuencias.length)}}<p class="eo-nota">Consecuencias del arma: {{#each f.arma.consecuencias}}{{this}}{{#unless @last}} · {{/unless}}{{/each}}</p>{{/if}}
+
+    {{#if consecuenciasNave}}
+      <div class="eo-consecuencias" data-eo-gm>
+        <span>Marcar en esta nave:</span>
+        {{#each consecuenciasNave}}{{#unless (or (eoEq k "tripulantesHeridos") (eoEq k "huye"))}}<button type="button" data-eo-action="nave-consecuencia" data-k="{{k}}">{{v}}</button>{{/unless}}{{/each}}
+      </div>
+      <ul class="eo-lista-reglas">{{#each consecuenciasNave}}<li>{{v}}</li>{{/each}}</ul>
+    {{/if}}
+  </div>
+</div>

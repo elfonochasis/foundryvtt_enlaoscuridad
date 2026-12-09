@@ -1,0 +1,7 @@
+<div class="eo-form">
+  <p class="full">Heridas actuales: <strong>{{heridas.value}}</strong>{{#if heridas.temporales}} (+{{heridas.temporales}} temporales){{/if}}</p>
+  <label class="full eo-checkline"><input type="radio" name="modo" value="todas" {{#if medico}}checked{{/if}}/> Botiquín de urgencia con formación médica: elimina todas las heridas recibidas en una hora</label>
+  <label class="full eo-checkline"><input type="radio" name="modo" value="dos" {{#unless medico}}checked{{/unless}}/> Botiquín sin formación médica: elimina 2 heridas (el resto solo puede curarlas un médico)</label>
+  <label class="full eo-checkline"><input type="radio" name="modo" value="otra"/> Otra cantidad (p. ej., botiquín que cura 1 herida)</label>
+  <label>Cantidad</label><input type="number" name="cantidad" value="1" min="0"/>
+</div>

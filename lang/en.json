@@ -1,0 +1,226 @@
+{
+  "TYPES": {
+    "Actor": {
+      "personaje": "Personaje",
+      "pnj": "PNJ / Antagonista",
+      "vehiculo": "Vehículo",
+      "nave": "Nave espacial"
+    },
+    "Item": {
+      "origen": "Origen",
+      "formacion": "Formación",
+      "talento": "Talento",
+      "especialidad": "Especialidad",
+      "funda": "Funda",
+      "mejora": "Mejora",
+      "arma": "Arma",
+      "proteccion": "Protección",
+      "equipo": "Equipamiento",
+      "poder": "Poder psiónico",
+      "armaVehiculo": "Armamento de vehículo"
+    }
+  },
+  "EO": {
+    "Ajustes": {
+      "autoEstados": "Estados automáticos en los tokens",
+      "autoEstadosHint": "Marca automáticamente «Agotado», «Mala postura», «Cede» y «Muerto» según las heridas y el estrés."
+    },
+    "Arma": { "manosDesnudas": "Manos desnudas" },
+    "ArmaVehiculo": { "ilimitada": "Nunca se queda sin munición", "usos": "usos" },
+    "Ataque": { "reaccionTitulo": "Reaccionar a {atacante}" },
+    "Atributo": {
+      "cuerpo": "Cuerpo",
+      "determinacion": "Determinación",
+      "memoria": "Memoria",
+      "tecnologia": "Tecnología",
+      "violencia": "Violencia"
+    },
+    "Avance": {
+      "atributo": "+1 en un atributo",
+      "especialidad": "Una nueva especialización",
+      "talento": "Un nuevo talento",
+      "atributosMax": "Todos los atributos están al máximo (3).",
+      "chat": "{nombre} gasta 3 PE: {detalle}.",
+      "elegirAtributo": "Atributo que aumenta (máximo: 3)",
+      "faltanPE": "Necesitas 3 PE para elegir una opción.",
+      "maximo": "Esta opción ya se ha elegido tres veces.",
+      "nuevaEspecialidad": "Nueva especialidad",
+      "titulo": "Experiencia"
+    },
+    "Aviso": {
+      "finCombate": "{nombre}: heridas temporales eliminadas.",
+      "objetivoPJ": "Marca como objetivo a uno o varios personajes jugadores.",
+      "origenAplicado": "Origen {origen}: talento {talento} añadido.",
+      "sinActor": "Selecciona un token o asigna un personaje a tu usuario.",
+      "sinAtributos": "Este actor no tiene atributos.",
+      "sinObjetivos": "No hay objetivos marcados.",
+      "sinPJ": "Elige al menos un personaje.",
+      "soloDJ": "Solo el Director de Juego puede abrir este panel.",
+      "suerteUsada": "¡Maldito suertudo! ya se ha usado en esta partida.",
+      "tablaNoEncontrada": "No se encuentra la tabla en el compendio.",
+      "tipoNoPermitido": "Este actor no admite objetos de tipo {tipo}."
+    },
+    "Bienvenida": {
+      "titulo": "Bienvenido a EN LA OSCURIDAD",
+      "texto": "<p>Sistema versión <strong>{version}</strong>.</p><ul><li>Abre el <strong>Panel del Director</strong> (icono del ojo en los controles de token o en el directorio de actores).</li><li>Arrastra <strong>orígenes, formaciones y fundas</strong> de los compendios a la hoja del personaje.</li><li>Comando rápido: <code>/eo memoria</code>, <code>/eo estres</code>, <code>/eo relax</code>, <code>/eo panel</code>.</li><li>Los PNJ no tiran: marca a los PJ como objetivo y usa el icono de ataque del arma del PNJ.</li><li>Las reglas completas y la aventura <em>Centinela</em> están en los compendios.</li></ul>"
+    },
+    "Chat": {
+      "estresGanado": "{nombre} gana {n} nivel(es) de estrés.",
+      "heridasAplicadas": "{nombre} recibe {cantidad} herida(s) {tipo} − protección {prot} = <strong>{efectivas}</strong>."
+    },
+    "Clave": { "ninguna": "— Sin automatización —" },
+    "Comun": {
+      "aplicar": "Aplicar",
+      "borrar": "Borrar",
+      "borrarConfirmar": "¿Borrar {nombre}?",
+      "cancelar": "Cancelar",
+      "nuevo": "Nuevo: {tipo}"
+    },
+    "Consecuencia": {
+      "herida": "Herida",
+      "heridaA": "Heridas a {nombre}",
+      "heridaTexto": "El objetivo es herido (el arma del atacante determina el número de heridas recibidas; se contabiliza el daño de una sola arma, incluso si varios PNJ atacaron al personaje).",
+      "balaPerdida": "Bala perdida",
+      "balaPerdidaTexto": "El objetivo hiere a uno de sus amigos, un no combatiente, o daña una pieza importante de equipo.",
+      "ignora": "Ignora las protecciones",
+      "ignoraTexto": "¡Como su nombre indica!",
+      "malaPostura": "Mala postura",
+      "malaPosturaTexto": "El objetivo sufrirá una penalización a su próxima tirada o se encontrará imposibilitado para atacar directamente a un adversario a elección del atacante.",
+      "estres": "Estrés",
+      "estresTexto": "El objetivo sufre 1 nivel de estrés."
+    },
+    "Coste": { "ninguno": "—", "ilegal": "Ilegal", "restringido": "Restringido" },
+    "Credito": { "minimo": "Mínimo", "estandar": "Estándar", "alto": "Alto", "muyAlto": "Muy alto" },
+    "Curar": {
+      "curar": "Curar",
+      "titulo": "Curación",
+      "resultado": "{nombre} elimina {n} herida(s)."
+    },
+    "Director": {
+      "label": "Director de Juego",
+      "panel": "Panel del Director",
+      "combateTerminado": "Combate terminado: heridas temporales eliminadas.",
+      "diaNuevo": "Nuevo día: los personajes pueden volver a relajarse.",
+      "nuevaPartida": "Fin de partida",
+      "pnjRapido": "PNJ rápido",
+      "usosRecuperados": "<p>Talentos de un uso por partida recuperados.</p>"
+    },
+    "Estado": { "agotado": "Agotado / quebrado", "cede": "Cede (deja de luchar)", "malaPostura": "Mala postura" },
+    "Estres": {
+      "label": "Estrés",
+      "tirada": "Tirada de estrés",
+      "agotado": "Quinto nivel de estrés: psicológicamente agotado, no puede beneficiarse de los bonificadores de atributo.",
+      "gana": "Gana estrés",
+      "ganaTexto": "Un resultado de 7 o menos provoca que gane de 1 nivel de estrés (miente a un superior, fracasa en una tarea simple…) a 3 niveles (violencia extrema, arriesga su vida o la de otro…).",
+      "niveles": "El Director elige cuántos niveles: de 1 a 3 según la situación.",
+      "resiste": "Resiste",
+      "resisteTexto": "El personaje mantiene su equilibrio psicológico."
+    },
+    "Funda": { "origen": "Cuerpo de origen" },
+    "Heridas": {
+      "label": "Heridas",
+      "temporales": "Temporales",
+      "temporalesMin": "temporales",
+      "una": "herida",
+      "varias": "heridas",
+      "muerto": "Muerto.",
+      "muertoPJ": "Una herida de más: muere en el acto y, en alguna parte, una copia de seguridad será descargada en una nueva funda…"
+    },
+    "Hojas": {
+      "personaje": "Hoja de personaje (En la oscuridad)",
+      "pnj": "Hoja de PNJ (En la oscuridad)",
+      "vehiculo": "Hoja de vehículo (En la oscuridad)",
+      "nave": "Hoja de nave (En la oscuridad)",
+      "item": "Hoja de objeto (En la oscuridad)"
+    },
+    "Mejora": { "combate": "Mejora de combate", "fisica": "Mejora física", "neurologica": "Mejora neurológica" },
+    "Mejoras": { "interfaz": "Interfaz de combate" },
+    "Nave": {
+      "iar": "IAR",
+      "tirada": "Combate espacial",
+      "consecuencia": "Consecuencia en la nave",
+      "alto": "10 o más",
+      "altoTexto": "La acción de la nave tiene éxito. Los jugadores pueden elegir dos consecuencias de la lista y aplicarlas a la nave enemiga (o una consecuencia sobre dos naves diferentes si lo desean).",
+      "medio": "7-9",
+      "medioTexto": "La acción de la nave tiene éxito, pero sufre una consecuencia negativa (elegida por los jugadores) de la lista.",
+      "bajo": "6 o menos",
+      "bajoTexto": "La nave de los personajes es severamente dañada. Sufre dos de las consecuencias (elegidas por el Director de Juego), y una de ellas no es reparable si se trata de una avería.",
+      "regla": "<p>Si los personajes se encuentran en una nave espacial inmersa en un combate, su suerte va a depender de la IAR de a bordo. Uno de los jugadores lanza 2D6 y añade la puntuación de la IAR, de +1 (nave de transporte) a +3 (fragata del Cuerpo Diplomático). Solo las naves del Cuerpo Diplomático están armadas.</p>"
+    },
+    "Pnj": {
+      "cede": "Ha sufrido 2 heridas: la mayor parte de las personas cesa de luchar.",
+      "quebrado": "5 niveles de estrés: el PNJ cede inmediatamente (puede «quebrarse» en un interrogatorio)."
+    },
+    "Proteccion": { "label": "Protección" },
+    "Psionica": {
+      "label": "Psiónica",
+      "aviso": "El usuario de poderes psiónicos hace una tirada de DETERMINACIÓN. Con 7-9 encaja 1 herida; con 6 o menos encaja 2 heridas y no puede volver a utilizar sus poderes durante 24 horas.",
+      "bloqueada": "No puede volver a utilizar sus poderes durante 24 horas.",
+      "alto": "Poder utilizado",
+      "altoTexto": "El poder funciona sin coste para el usuario.",
+      "medio": "Poder utilizado · 1 herida",
+      "medioTexto": "El usuario encaja 1 herida (aplicada automáticamente).",
+      "bajo": "2 heridas · 24 h sin poderes",
+      "bajoTexto": "El usuario encaja 2 heridas y no puede volver a utilizar sus poderes durante 24 horas (aplicado automáticamente)."
+    },
+    "Relax": {
+      "titulo": "Relajarse",
+      "yaHoy": "El personaje ya ha hecho su tirada de relajación de hoy (una sola tirada por día). ¿Tirar de todos modos?",
+      "exito": "Elimina 2 niveles de estrés",
+      "exitoTexto": "Con un 7 o más, elimina 2 niveles de estrés y hace un descubrimiento interesante sobre la problemática en curso.",
+      "fallo": "Elimina 1 nivel de estrés",
+      "falloTexto": "Con un 6 o menos, el personaje elimina 1 nivel de estrés y tiene un enfrentamiento con alguien.",
+      "eliminado": "Niveles de estrés eliminados: <strong>{n}</strong>."
+    },
+    "Resultado": {
+      "exito": "Éxito",
+      "exitoTexto": "El jugador consigue lo que quiere.",
+      "complicacion": "Complicación",
+      "complicacionTexto": "El Director de Juego va a complicar la vida del personaje: no significa necesariamente un fracaso, sino un giro interesante.",
+      "excepcional": "10 o más · Éxito ejemplar",
+      "excepcionalTexto": "El personaje tiene éxito en su acción de forma ejemplar y puede elegir una consecuencia suplementaria.",
+      "extraTexto": "Consecuencia suplementaria: herir a un segundo objetivo o, si lo desea, al mismo objetivo una segunda vez.",
+      "parcial": "7-9 · Éxito con consecuencia",
+      "parcialTexto": "El PJ tiene éxito en su acción, pero sufre una consecuencia.",
+      "consecuencia": "6 o menos · Consecuencia",
+      "consecuenciaTexto": "El personaje sufre una consecuencia."
+    },
+    "Tabs": {
+      "perfil": "Perfil",
+      "equipo": "Equipo",
+      "experiencia": "Experiencia",
+      "psionica": "Psiónica",
+      "notas": "Notas",
+      "vehiculo": "Vehículo",
+      "nave": "Nave"
+    },
+    "Talento": { "origen": "Talento de origen", "experiencia": "Talento de experiencia" },
+    "Talentos": {
+      "curiosidad": "Curiosidad científica",
+      "maestro": "Maestro",
+      "tactico": "Táctico",
+      "veterano": "Veterano"
+    },
+    "Tirada": {
+      "titulo": "Tirada de {nombre}",
+      "tirar": "Tirar 2D6",
+      "simple": "Tirada simple (7+)",
+      "combate": "Acción en combate (6- / 7-9 / 10+)",
+      "modificador": "Modificador"
+    },
+    "Vehiculo": {
+      "destruido": "El vehículo ha encajado más heridas de las que puede soportar: destruido.",
+      "sinPiloto": "El vehículo no tiene piloto: arrastra un personaje a su hoja o asigna un personaje a tu usuario.",
+      "sinUsos": "Ese armamento no tiene usos restantes.",
+      "reparar": "Reparar avería",
+      "repararTurnos": "Reparación: {n} turno(s)",
+      "repararTexto": "Mientras el piloto intenta reparar su vehículo, se le considera a merced del enemigo (a menos que haya presente un copiloto para encargarse).",
+      "alto": "10 o más",
+      "altoTexto": "La acción del piloto tiene éxito. Puede elegir dos consecuencias (para dos armamentos diferentes si así lo desea) y aplicarlas al vehículo enemigo (o una consecuencia a dos vehículos diferentes), o reemplazarlas por una única: propulsión fuera de servicio, supervivencia dañada o armamento no operativo.",
+      "medio": "7-9",
+      "medioTexto": "La acción del piloto tiene éxito pero, de todos modos, sufre una consecuencia asociada al arma enemiga utilizada.",
+      "bajo": "6 o menos",
+      "bajoTexto": "El vehículo es dañado severamente. Sufre dos consecuencias (elegidas por el Director de Juego), y una de ellas no es reparable si se trata de una avería. El jugador puede elegir eyectarse o abandonar el vehículo."
+    }
+  }
+}

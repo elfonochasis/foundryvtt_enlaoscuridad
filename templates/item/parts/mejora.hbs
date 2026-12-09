@@ -1,0 +1,5 @@
+<label>Categoría</label><select name="system.categoria">{{selectOptions categoriaOpts selected=system.categoria}}</select>
+<label>Automatización</label><select name="system.clave">{{selectOptions claveOpts selected=system.clave}}</select>
+<label>Heridas que inflige</label><input type="number" name="system.heridas" value="{{system.heridas}}" min="0"/>
+{{#if item.actor}}<label>Funda</label><select name="system.fundaId"><option value="">—</option>{{#each fundas}}<option value="{{id}}" {{#if (eoEq id ../system.fundaId)}}selected{{/if}}>{{name}}</option>{{/each}}</select>{{/if}}
+<p class="eo-hint full">Si una mejora aporta un bonificador a una tirada de dados, este siempre será +1.</p>

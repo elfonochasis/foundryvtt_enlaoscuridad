@@ -1,0 +1,19 @@
+<div class="eo-scroll">
+  <header class="eo-head compacta item">
+    <div class="eo-portrait-wrap"><img class="eo-portrait" src="{{item.img}}" alt="" data-action="editarImagen"/></div>
+    <div class="eo-head-main">
+      <div class="eo-kicker">{{tipo}}</div>
+      <input class="eo-name" type="text" name="name" value="{{item.name}}"/>
+      <div class="eo-item-acciones"><a data-action="aChat"><i class="fa-solid fa-comment"></i> Mostrar en el chat</a></div>
+    </div>
+  </header>
+  <section class="eo-item-body">
+    <div class="eo-form">
+      {{> (lookup this "partial")}}
+    </div>
+    <h3 class="eo-section-title"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'tabla'}}');mask-image:url('{{eoIcon 'tabla'}}')"></span><span>Descripción</span></h3>
+    {{#if editable}}<prose-mirror name="system.descripcion" toggled value="{{system.descripcion}}">{{{descripcion}}}</prose-mirror>
+    {{else}}<div class="eo-rich">{{{descripcion}}}</div>{{/if}}
+    {{#if system.fuente}}<p class="eo-hint">Fuente: {{system.fuente}}</p>{{/if}}
+  </section>
+</div>

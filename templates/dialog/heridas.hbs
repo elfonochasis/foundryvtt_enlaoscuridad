@@ -1,0 +1,8 @@
+<div class="eo-form">
+  <label>Heridas</label><input type="number" name="valor" value="{{valor}}" min="0" max="10" autofocus/>
+  {{#if mostrarOpciones}}
+  <label>Temporales</label><label class="eo-checkline"><input type="checkbox" name="temporales" {{checked temporales}}/> Desaparecen al final del combate</label>
+  <label>Ignorar protección</label><label class="eo-checkline"><input type="checkbox" name="ignorar" {{checked ignorar}}/> Consecuencia «Ignora las protecciones»</label>
+  {{/if}}
+  <p class="eo-hint full">La protección se resta a las heridas recibidas (lo que puede llevar ese total a 0).</p>
+</div>

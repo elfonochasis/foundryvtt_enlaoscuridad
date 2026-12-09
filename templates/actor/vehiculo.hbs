@@ -1,0 +1,81 @@
+<div class="eo-scroll">
+  <header class="eo-head compacta">
+    <div class="eo-portrait-wrap">
+      <img class="eo-portrait" src="{{actor.img}}" alt="{{actor.name}}" data-action="editarImagen"/>
+      {{#if system.destruido}}<div class="eo-sello muerto">Destruido</div>{{/if}}
+    </div>
+    <div class="eo-head-main">
+      <div class="eo-kicker">Vehículo · robot de combate</div>
+      <input class="eo-name" type="text" name="name" value="{{actor.name}}" placeholder="Nombre"/>
+      <div class="eo-head-grid">
+        <label>Categoría</label>
+        <select name="system.categoria" data-dtype="Number">{{selectOptions categorias selected=system.categoria}}</select>
+        <label>Piloto</label>
+        <div class="eo-field-row eo-piloto">
+          {{#if piloto}}<img src="{{piloto.img}}" alt=""/><a data-action="abrirPiloto">{{piloto.name}}</a>
+            {{#if editable}}<a data-action="quitarPiloto" data-tooltip="Quitar piloto"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+          {{else}}<span class="eo-empty">Arrastra un personaje (por defecto: tu personaje)</span>{{/if}}
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="eo-bar">
+    <div class="eo-bar-block" data-tooltip="Protecciones experimentales o extraterrestres: de 1 a 2 puntos"><span class="eo-bar-label">Blindaje</span>
+      <input class="eo-bar-num-input" type="number" name="system.proteccion" value="{{system.proteccion}}" min="0" max="2"/></div>
+    <div class="eo-bar-block"><span class="eo-bar-label">Heridas</span>
+      {{> "systems/enlaoscuridad/templates/parts/pips.hbs" pips=heridasPips track="heridas"}}</div>
+    <div class="eo-bar-block" data-tooltip="5 puntos de equipamiento + hasta 2 de mejoras"><span class="eo-bar-label">Equipo</span>
+      <span class="eo-bar-num {{#if puntosExcedidos}}aviso{{/if}}">{{puntos.usados}}/{{puntos.max}}</span>
+      <input class="eo-mini" type="number" name="system.mejoras" value="{{system.mejoras}}" min="0" max="2" data-tooltip="Puntos de mejora (máx. 2)"/></div>
+  </section>
+
+  {{#if pilotoAttrs}}
+  <section class="eo-quick">
+    <button type="button" data-action="tirar" data-kind="vehiculo" data-attr="violencia"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'violencia'}}');mask-image:url('{{eoIcon 'violencia'}}')"></span>Atacar</button>
+    <button type="button" data-action="tirar" data-kind="vehiculo" data-attr="tecnologia"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'tecnologia'}}');mask-image:url('{{eoIcon 'tecnologia'}}')"></span>Contramedidas</button>
+    <button type="button" data-action="tirar" data-kind="vehiculo" data-attr="determinacion"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'determinacion'}}');mask-image:url('{{eoIcon 'determinacion'}}')"></span>Disuadir</button>
+    <button type="button" data-action="tirar" data-kind="vehiculo" data-attr="cuerpo"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'dados'}}');mask-image:url('{{eoIcon 'dados'}}')"></span>Otra acción</button>
+    <button type="button" data-action="tirar" data-kind="reparar"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'curar'}}');mask-image:url('{{eoIcon 'curar'}}')"></span>Reparar avería</button>
+  </section>
+  {{else}}
+  <section class="eo-quick">
+    <button type="button" data-action="tirar" data-kind="vehiculo" data-attr="violencia"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'violencia'}}');mask-image:url('{{eoIcon 'violencia'}}')"></span>Atacar</button>
+    <button type="button" data-action="tirar" data-kind="reparar"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'curar'}}');mask-image:url('{{eoIcon 'curar'}}')"></span>Reparar avería</button>
+    <button type="button" data-action="aplicarHeridas"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'heridas'}}');mask-image:url('{{eoIcon 'heridas'}}')"></span>Aplicar heridas</button>
+  </section>
+  {{/if}}
+
+  <nav class="eo-tabs">
+    {{#each tabs}}<a class="eo-tab-link {{cssClass}}" data-eo-tab="{{id}}"><span class="eo-ico" style="-webkit-mask-image:url('{{icon}}');mask-image:url('{{icon}}')"></span>{{label}}</a>{{/each}}
+  </nav>
+
+  <section class="eo-tab {{tabs.perfil.cssClass}}" data-tab="perfil">
+    {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="arma-vehiculo" title="Armamento (cada punto = un uso)" type="armaVehiculo"}}
+    <ol class="eo-list">
+      {{#each armas as |w|}}
+      {{#> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=w.item}}
+        {{#unless w.item.system.ilimitada}}<div class="eo-pips eo-pips-usos">{{#each w.usos}}<span class="eo-pip {{#if llena}}llena{{/if}}" data-action="pip" data-track="usos" data-i="{{i}}"></span>{{/each}}</div>{{/unless}}
+        <a class="eo-btn-mini" data-action="tirar" data-kind="vehiculo" data-attr="{{#if (eoEq w.item.system.heridas 0)}}tecnologia{{else}}violencia{{/if}}" data-item-id="{{w.item.id}}" data-tooltip="Usar"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'dados'}}');mask-image:url('{{eoIcon 'dados'}}')"></span></a>
+      {{/"systems/enlaoscuridad/templates/parts/item-row.hbs"}}
+      {{else}}<li class="eo-empty">Reparte 5 puntos de equipamiento entre los armamentos (arrastra desde el compendio).</li>
+      {{/each}}
+    </ol>
+
+    <h3 class="eo-section-title"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'muerte'}}');mask-image:url('{{eoIcon 'muerte'}}')"></span><span>Averías</span></h3>
+    <div class="eo-checks">
+      {{#each averias}}<label class="eo-checkline"><input type="checkbox" name="system.averias.{{k}}" {{checked on}}/> {{v}}</label>{{/each}}
+    </div>
+    <div class="eo-regla">
+      <p><strong>6 o menos:</strong> el vehículo es dañado severamente. Sufre dos consecuencias (elegidas por el Director de Juego), y una de ellas no es reparable si se trata de una avería. El jugador puede elegir eyectarse o abandonar el vehículo si tiene la posibilidad.</p>
+      <p><strong>7-9:</strong> la acción del piloto tiene éxito pero, de todos modos, sufre una consecuencia asociada al arma enemiga utilizada.</p>
+      <p><strong>10 o más:</strong> la acción del piloto tiene éxito. El jugador puede elegir dos consecuencias (para dos armamentos diferentes si así lo desea) y aplicarlas al vehículo enemigo (o una consecuencia a dos vehículos diferentes). Puede reemplazarlas por una única: sistema de propulsión fuera de servicio, sistemas de supervivencia dañados o armamento no operativo.</p>
+      <p><strong>Reparar</strong> una avería en combate lleva un turno completo con 10 o más en TECNOLOGÍA (2 turnos con 7-9, 3 con 6 o menos). Mientras, el piloto está a merced del enemigo (salvo copiloto).</p>
+    </div>
+  </section>
+
+  <section class="eo-tab {{tabs.notas.cssClass}}" data-tab="notas">
+    {{#if editable}}<prose-mirror name="system.descripcion" toggled value="{{system.descripcion}}">{{{enriched.descripcion}}}</prose-mirror>
+    {{else}}<div class="eo-rich">{{{enriched.descripcion}}}</div>{{/if}}
+  </section>
+</div>

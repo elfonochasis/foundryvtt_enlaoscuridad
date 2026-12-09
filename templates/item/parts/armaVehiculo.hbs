@@ -1,0 +1,4 @@
+<label>Usos (puntos)</label><div class="eo-field-row"><input type="number" name="system.usos.value" value="{{system.usos.value}}" min="0"/> / <input type="number" name="system.usos.max" value="{{system.usos.max}}" min="0"/></div>
+<label>Nunca se queda sin munición</label><input type="checkbox" name="system.ilimitada" {{checked system.ilimitada}}/>
+<label>Heridas</label><input type="number" name="system.heridas" value="{{system.heridas}}" min="0" max="5"/>
+<label>Consecuencias</label><textarea name="system.consecuenciasTexto" rows="3" placeholder="Una por línea">{{eoJoin system.consecuencias}}</textarea>

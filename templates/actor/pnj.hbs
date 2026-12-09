@@ -1,0 +1,60 @@
+<div class="eo-scroll">
+  <header class="eo-head compacta">
+    <div class="eo-portrait-wrap">
+      <img class="eo-portrait" src="{{actor.img}}" alt="{{actor.name}}" data-action="editarImagen"/>
+      {{#if system.muerto}}<div class="eo-sello muerto">Muerto</div>{{else if system.quebrado}}<div class="eo-sello agotado">Quebrado</div>{{else if system.cede}}<div class="eo-sello cede">Cede</div>{{/if}}
+    </div>
+    <div class="eo-head-main">
+      <div class="eo-kicker">Antagonista</div>
+      <input class="eo-name" type="text" name="name" value="{{actor.name}}" placeholder="Nombre"/>
+      <div class="eo-head-grid">
+        <label>Armamento</label><input type="text" name="system.armamento" value="{{system.armamento}}"/>
+        <label>Funda</label><input type="text" name="system.funda" value="{{system.funda}}"/>
+      </div>
+    </div>
+  </header>
+
+  <section class="eo-bar">
+    <div class="eo-bar-block"><span class="eo-bar-label">Protección</span>
+      <input class="eo-bar-num-input" type="number" name="system.proteccion" value="{{system.proteccion}}" min="0"/></div>
+    <div class="eo-bar-block"><span class="eo-bar-label">Heridas</span>
+      {{> "systems/enlaoscuridad/templates/parts/pips.hbs" pips=heridasPips track="heridas"}}</div>
+    <div class="eo-bar-block"><span class="eo-bar-label">Estrés</span>
+      {{> "systems/enlaoscuridad/templates/parts/pips.hbs" pips=estresPips track="estres"}}</div>
+  </section>
+
+  <section class="eo-quick">
+    <button type="button" data-action="aplicarHeridas"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'heridas'}}');mask-image:url('{{eoIcon 'heridas'}}')"></span>Aplicar heridas</button>
+    <button type="button" data-action="finCombate"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'fin-combate'}}');mask-image:url('{{eoIcon 'fin-combate'}}')"></span>Fin combate</button>
+  </section>
+  <p class="eo-hint centro">La mayor parte de las personas cesa de luchar tras sufrir 2 heridas. Con 5 niveles de estrés, el PNJ cede inmediatamente.</p>
+
+  <nav class="eo-tabs">
+    {{#each tabs}}<a class="eo-tab-link {{cssClass}}" data-eo-tab="{{id}}"><span class="eo-ico" style="-webkit-mask-image:url('{{icon}}');mask-image:url('{{icon}}')"></span>{{label}}</a>{{/each}}
+  </nav>
+
+  <section class="eo-tab {{tabs.perfil.cssClass}}" data-tab="perfil">
+    {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="arma" title="Armas" type="arma"}}
+    <ol class="eo-list">
+      {{#each armas as |w|}}
+      {{#> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=w}}
+        <a class="eo-btn-mini" data-action="atacarPNJ" data-tooltip="Atacar a los PJ marcados como objetivo"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'violencia'}}');mask-image:url('{{eoIcon 'violencia'}}')"></span></a>
+      {{/"systems/enlaoscuridad/templates/parts/item-row.hbs"}}
+      {{else}}<li class="eo-empty">Sin armas.</li>
+      {{/each}}
+    </ol>
+    {{#if otros.length}}
+    <h3 class="eo-section-title"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'equipo'}}');mask-image:url('{{eoIcon 'equipo'}}')"></span><span>Otros</span></h3>
+    <ol class="eo-list">{{#each otros as |o|}}{{> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=o}}{{/each}}</ol>
+    {{/if}}
+    <h3 class="eo-section-title"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'pnj'}}');mask-image:url('{{eoIcon 'pnj'}}')"></span><span>Descripción</span></h3>
+    {{#if editable}}<prose-mirror name="system.descripcion" toggled value="{{system.descripcion}}">{{{enriched.descripcion}}}</prose-mirror>
+    {{else}}<div class="eo-rich">{{{enriched.descripcion}}}</div>{{/if}}
+    <div class="eo-regla"><p>El Director no tira dados: describe la acción del PNJ y pide al jugador una tirada para reaccionar. Marca a los PJ como objetivo y pulsa el icono de ataque de un arma.</p></div>
+  </section>
+
+  <section class="eo-tab {{tabs.notas.cssClass}}" data-tab="notas">
+    {{#if editable}}<prose-mirror name="system.notas" toggled value="{{system.notas}}">{{{enriched.notas}}}</prose-mirror>
+    {{else}}<div class="eo-rich">{{{enriched.notas}}}</div>{{/if}}
+  </section>
+</div>

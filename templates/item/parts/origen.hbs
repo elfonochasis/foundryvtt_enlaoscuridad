@@ -1,0 +1,5 @@
+<label>Talento</label><input type="text" name="system.talento.nombre" value="{{system.talento.nombre}}"/>
+<label>Automatización</label><select name="system.talento.clave">{{selectOptions claveOpts selected=system.talento.clave}}</select>
+<label class="full">Efecto del talento</label>
+<div class="full">{{#if editable}}<prose-mirror name="system.talento.descripcion" toggled value="{{system.talento.descripcion}}">{{{talentoDescripcion}}}</prose-mirror>{{else}}{{{talentoDescripcion}}}{{/if}}</div>
+<p class="eo-hint full">Arrastra este origen a una hoja de personaje: se anotará el origen y se añadirá su talento.</p>

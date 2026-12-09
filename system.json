@@ -1,0 +1,350 @@
+{
+  "id": "enlaoscuridad",
+  "title": "En la oscuridad",
+  "description": "Sistema no oficial para jugar a EN LA OSCURIDAD (Kobayashi, The Hills Press): ciencia ficción transhumanista con fundas corporales, portales extraterrestres y vestigios alienígenas. 2D6 + atributo, solo tiran los jugadores.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "elfonochasis",
+      "url": "https://github.com/elfonochasis"
+    }
+  ],
+  "url": "https://github.com/elfonochasis/foundryvtt_enlaoscuridad",
+  "manifest": "https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/system.json",
+  "download": "https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/download/enlaoscuridad.zip",
+  "readme": "README.md",
+  "esmodules": [
+    "module/enlaoscuridad.mjs"
+  ],
+  "styles": [
+    "styles/enlaoscuridad.css"
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "personaje": {
+        "htmlFields": [
+          "biografia",
+          "contactos",
+          "notas"
+        ]
+      },
+      "pnj": {
+        "htmlFields": [
+          "descripcion",
+          "notas"
+        ]
+      },
+      "vehiculo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "nave": {
+        "htmlFields": [
+          "descripcion",
+          "tripulacion"
+        ]
+      }
+    },
+    "Item": {
+      "origen": {
+        "htmlFields": [
+          "descripcion",
+          "talento.descripcion"
+        ]
+      },
+      "formacion": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "talento": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "especialidad": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "funda": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "mejora": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "arma": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "proteccion": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "equipo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "poder": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "armaVehiculo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      }
+    }
+  },
+  "packs": [
+    {
+      "name": "origenes",
+      "label": "Orígenes",
+      "path": "packs/origenes",
+      "type": "Item",
+      "system": "enlaoscuridad",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "formaciones",
+      "label": "Formaciones",
+      "path": "packs/formaciones",
+      "type": "Item",
+      "system": "enlaoscuridad",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "talentos",
+      "label": "Talentos",
+      "path": "packs/talentos",
+      "type": "Item",
+      "system": "enlaoscuridad",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "fundas",
+      "label": "Fundas",
+      "path": "packs/fundas",
+      "type": "Item",
+      "system": "enlaoscuridad",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "mejoras",
+      "label": "Mejoras de funda",
+      "path": "packs/mejoras",
+      "type": "Item",
+      "system": "enlaoscuridad",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "equipo",
+      "label": "Equipamiento y armas",
+      "path": "packs/equipo",
+      "type": "Item",
+      "system": "enlaoscuridad",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "psionica",
+      "label": "Poderes psiónicos",
+      "path": "packs/psionica",
+      "type": "Item",
+      "system": "enlaoscuridad",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "armas-vehiculo",
+      "label": "Armamento de vehículos",
+      "path": "packs/armas-vehiculo",
+      "type": "Item",
+      "system": "enlaoscuridad",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "bestiario",
+      "label": "Bestiario y vehículos",
+      "path": "packs/bestiario",
+      "type": "Actor",
+      "system": "enlaoscuridad",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "tablas",
+      "label": "Tablas aleatorias",
+      "path": "packs/tablas",
+      "type": "RollTable",
+      "system": "enlaoscuridad",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "manual",
+      "label": "Manual: reglas y universo",
+      "path": "packs/manual",
+      "type": "JournalEntry",
+      "system": "enlaoscuridad",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "centinela",
+      "label": "Aventura: Centinela",
+      "path": "packs/centinela",
+      "type": "JournalEntry",
+      "system": "enlaoscuridad",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "escenas",
+      "label": "Escenas de Centinela",
+      "path": "packs/escenas",
+      "type": "Scene",
+      "system": "enlaoscuridad",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "En la oscuridad",
+      "sorting": "m",
+      "color": "#1b1726",
+      "packs": [],
+      "folders": [
+        {
+          "name": "Personajes",
+          "sorting": "m",
+          "color": "#2b2540",
+          "packs": [
+            "origenes",
+            "formaciones",
+            "fundas",
+            "mejoras",
+            "talentos"
+          ]
+        },
+        {
+          "name": "Equipo",
+          "sorting": "m",
+          "color": "#1c2c33",
+          "packs": [
+            "equipo",
+            "psionica",
+            "armas-vehiculo"
+          ]
+        },
+        {
+          "name": "Director de Juego",
+          "sorting": "m",
+          "color": "#3a1820",
+          "packs": [
+            "manual",
+            "bestiario",
+            "tablas",
+            "centinela",
+            "escenas"
+          ]
+        }
+      ]
+    }
+  ],
+  "grid": {
+    "type": 1,
+    "distance": 1.5,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "heridas",
+  "secondaryTokenAttribute": "estres",
+  "initiative": "@iniciativa",
+  "background": "assets/ui/portada.webp",
+  "socket": false,
+  "flags": {
+    "hotReload": {
+      "extensions": [
+        "css",
+        "hbs",
+        "json"
+      ],
+      "paths": [
+        "styles",
+        "templates",
+        "lang"
+      ]
+    }
+  }
+}

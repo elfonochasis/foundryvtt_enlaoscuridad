@@ -1,0 +1,6 @@
+<div class="eo-card eo-peticion">
+  <header><span class="eo-ico grande" style="-webkit-mask-image:url('{{icon}}');mask-image:url('{{icon}}')"></span><div class="eo-card-titles"><h3>Tirada de {{label}}</h3><small>{{tier}}{{#if titulo}} · {{titulo}}{{/if}}</small></div></header>
+  <div class="eo-card-buttons">
+    {{#each actores}}<button type="button" data-eo-action="pedida" data-actor="{{uuid}}" data-eo-owner="{{uuid}}"><img src="{{img}}" alt=""/> {{name}}</button>{{/each}}
+  </div>
+</div>

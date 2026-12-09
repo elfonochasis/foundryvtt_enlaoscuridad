@@ -1,0 +1,7 @@
+<label>CUERPO</label><input type="number" name="system.cuerpo" value="{{system.cuerpo}}" min="0" max="3"/>
+<label>Modelos</label><input type="text" name="system.modelos" value="{{system.modelos}}"/>
+<label>Mejoras</label><textarea name="system.mejorasTexto" rows="3" placeholder="Una por línea">{{eoJoin system.mejoras}}</textarea>
+<label>Coste</label><select name="system.coste">{{selectOptions costeOpts selected=system.coste}}</select>
+<label>Cuerpo de origen</label><input type="checkbox" name="system.esOrigen" {{checked system.esOrigen}}/>
+{{#if item.actor}}<label>Equipada</label><input type="checkbox" name="system.equipada" {{checked system.equipada}}/>{{/if}}
+<p class="eo-hint full">Al arrastrarla a un personaje se equipa y se añaden sus mejoras desde el compendio.</p>

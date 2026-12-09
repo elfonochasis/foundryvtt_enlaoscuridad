@@ -1,0 +1,4 @@
+<h3 class="eo-section-title"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon icon}}');mask-image:url('{{eoIcon icon}}')"></span><span>{{title}}</span>
+  {{#if (and @root.editable type)}}<a class="eo-add" data-action="itemCrear" data-type="{{type}}" {{#if tipo}}data-tipo="{{tipo}}"{{/if}} data-tooltip="Añadir"><i class="fa-solid fa-plus"></i></a>{{/if}}
+  {{#if pack}}<a class="eo-add" data-action="abrirCompendio" data-pack="{{pack}}" data-tooltip="Abrir compendio"><i class="fa-solid fa-book-atlas"></i></a>{{/if}}
+</h3>

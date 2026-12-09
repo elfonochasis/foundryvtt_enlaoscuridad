@@ -1,0 +1,86 @@
+<div class="eo-scroll eo-director-body">
+  <section>
+    <h3 class="eo-section-title"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'personaje'}}');mask-image:url('{{eoIcon 'personaje'}}')"></span><span>Personajes jugadores</span></h3>
+    <ol class="eo-party">
+      {{#each pcs}}
+      <li class="eo-party-row{{#if muerto}} muerto{{/if}}" data-uuid="{{uuid}}">
+        <img src="{{a.img}}" alt="" data-action="abrir" data-tooltip="Abrir hoja"/>
+        <div class="eo-party-name">
+          <strong data-action="abrir">{{a.name}}</strong>
+          <small>{{funda}}{{#if jugador}} · {{jugador}}{{/if}}</small>
+          <div class="eo-party-tags">
+            {{#if agotado}}<span class="eo-tag aviso">Agotado</span>{{/if}}
+            {{#if relax}}<span class="eo-tag">Ya se relajó hoy</span>{{/if}}
+            {{#if a.system.usos.malaPostura}}<span class="eo-tag aviso">Mala postura</span>{{/if}}
+          </div>
+        </div>
+        <div class="eo-party-stat"><span class="eo-bar-label">Prot.</span><span class="eo-bar-num">{{prot}}</span></div>
+        <div class="eo-party-stat"><span class="eo-bar-label">Heridas</span>
+          <div class="eo-pips">{{#each heridas}}<span class="eo-pip {{estado}}{{#if letal}} letal{{/if}}" data-action="pip" data-track="heridas" data-i="{{i}}"></span>{{/each}}</div></div>
+        <div class="eo-party-stat"><span class="eo-bar-label">Estrés</span>
+          <div class="eo-pips">{{#each estres}}<span class="eo-pip {{estado}}" data-action="pip" data-track="estres" data-i="{{i}}"></span>{{/each}}</div></div>
+        <div class="eo-party-stat"><span class="eo-bar-label">PE</span><span class="eo-bar-num">{{pe}}</span>
+          <a class="eo-add" data-action="darPE" data-n="1" data-tooltip="+1 PE"><i class="fa-solid fa-plus"></i></a></div>
+      </li>
+      {{else}}<li class="eo-empty">No hay personajes jugadores.</li>
+      {{/each}}
+    </ol>
+  </section>
+
+  <section>
+    <h3 class="eo-section-title"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'peticion'}}');mask-image:url('{{eoIcon 'peticion'}}')"></span><span>Pedir una tirada</span></h3>
+    <form class="eo-pedir eo-form" onsubmit="return false;">
+      <label>Tirada</label>
+      <select name="attr">{{#each atributos}}<option value="{{k}}">{{label}}</option>{{/each}}<option value="estres">Estrés (DETERMINACIÓN)</option></select>
+      <label>Tipo</label>
+      <select name="tier"><option value="simple">Simple (7+)</option><option value="combate">Combate (10+ / 7-9 / 6-)</option></select>
+      <label>Situación</label><input type="text" name="titulo" placeholder="Opcional: qué está en juego"/>
+      <label>Personajes</label>
+      <div class="eo-pcs-check">{{#each pcs}}<label class="eo-checkline"><input type="checkbox" name="pj" value="{{uuid}}" checked/> {{a.name}}</label>{{/each}}</div>
+      <button type="button" class="full" data-action="pedir"><i class="fa-solid fa-dice"></i> Enviar petición al chat</button>
+    </form>
+  </section>
+
+  <section>
+    <h3 class="eo-section-title"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'director'}}');mask-image:url('{{eoIcon 'director'}}')"></span><span>Gestión de la mesa</span></h3>
+    <div class="eo-quick">
+      <button type="button" data-action="finCombate" data-tooltip="Elimina las heridas temporales de todos y cierra el encuentro"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'fin-combate'}}');mask-image:url('{{eoIcon 'fin-combate'}}')"></span>Fin del combate</button>
+      <button type="button" data-action="nuevoDia" data-tooltip="Permite de nuevo relajarse y recupera la psiónica bloqueada 24 h"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'dia'}}');mask-image:url('{{eoIcon 'dia'}}')"></span>Nuevo día</button>
+      <button type="button" data-action="nuevaPartida" data-tooltip="Reparte PE y recupera talentos de un uso por partida"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'pe'}}');mask-image:url('{{eoIcon 'pe'}}')"></span>Fin de partida</button>
+    </div>
+  </section>
+
+  {{#if pnjs.length}}
+  <section>
+    <h3 class="eo-section-title"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'pnj'}}');mask-image:url('{{eoIcon 'pnj'}}')"></span><span>PNJ en la escena</span></h3>
+    <ol class="eo-party">
+      {{#each pnjs}}
+      <li class="eo-party-row{{#if a.system.muerto}} muerto{{/if}}" data-uuid="{{uuid}}">
+        <img src="{{a.img}}" alt="" data-action="abrir"/>
+        <div class="eo-party-name"><strong data-action="abrir">{{name}}</strong>
+          <div class="eo-party-tags">{{#if cede}}<span class="eo-tag aviso">Cede</span>{{/if}}{{#if quebrado}}<span class="eo-tag aviso">Quebrado</span>{{/if}}</div></div>
+        <div class="eo-party-stat"><span class="eo-bar-label">Prot.</span><span class="eo-bar-num">{{prot}}</span></div>
+        <div class="eo-party-stat"><span class="eo-bar-label">Heridas</span>
+          <div class="eo-pips">{{#each heridas}}<span class="eo-pip {{estado}}{{#if letal}} letal{{/if}}" data-action="pip" data-track="heridas" data-i="{{i}}"></span>{{/each}}</div></div>
+        <div class="eo-party-stat"><span class="eo-bar-label">Estrés</span>
+          <div class="eo-pips">{{#each estres}}<span class="eo-pip {{estado}}" data-action="pip" data-track="estres" data-i="{{i}}"></span>{{/each}}</div></div>
+      </li>
+      {{/each}}
+    </ol>
+  </section>
+  {{/if}}
+
+  <section>
+    <h3 class="eo-section-title"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'tabla'}}');mask-image:url('{{eoIcon 'tabla'}}')"></span><span>Tablas e inspiración</span></h3>
+    <div class="eo-tablas">
+      {{#each tablas}}<button type="button" data-action="tabla" data-tabla="{{id}}"><i class="fa-solid fa-dice-d20"></i> {{label}}</button>{{/each}}
+      <button type="button" data-action="pnjRapido" data-genero="m"><i class="fa-solid fa-user"></i> PNJ rápido (m)</button>
+      <button type="button" data-action="pnjRapido" data-genero="f"><i class="fa-solid fa-user"></i> PNJ rápido (f)</button>
+    </div>
+    <div class="eo-quick">
+      <button type="button" data-action="compendio" data-pack="bestiario"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'pnj'}}');mask-image:url('{{eoIcon 'pnj'}}')"></span>Bestiario</button>
+      <button type="button" data-action="compendio" data-pack="manual"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'tabla'}}');mask-image:url('{{eoIcon 'tabla'}}')"></span>Manual</button>
+      <button type="button" data-action="compendio" data-pack="centinela"><span class="eo-ico" style="-webkit-mask-image:url('{{eoIcon 'cambio'}}');mask-image:url('{{eoIcon 'cambio'}}')"></span>Centinela</button>
+    </div>
+  </section>
+</div>

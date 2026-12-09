@@ -1,0 +1,4 @@
+<label>Tipo</label><select name="system.tipo">{{selectOptions tipoTalentoOpts selected=system.tipo}}</select>
+<label>Automatización</label><select name="system.clave">{{selectOptions claveOpts selected=system.clave}}</select>
+<label>Una vez por partida</label><input type="checkbox" name="system.porPartida" {{checked system.porPartida}}/>
+{{#if system.porPartida}}<label>Usado</label><input type="checkbox" name="system.usado" {{checked system.usado}}/>{{/if}}
