@@ -1,0 +1,30 @@
+{
+  "_id": "P2FdPK3Ae0aXA8v8",
+  "_key": "!items!P2FdPK3Ae0aXA8v8",
+  "name": "IA a la fuga",
+  "type": "origen",
+  "img": "systems/enlaoscuridad/assets/icons/items/o-ia.svg",
+  "system": {
+    "descripcion": "<p>Eres una inteligencia artificial que ha logrado descargarse en una funda humana. ¿Tus creadores te están buscando? ¿O eres el sujeto de un experimento?</p>",
+    "fuente": "En la oscuridad, pág. 8-11",
+    "talento": {
+      "nombre": "Vínculo con las máquinas",
+      "clave": "",
+      "descripcion": "<p>El personaje puede entrar directamente en contacto con las IAR y las redes de información sin tener que pasar por un terminal físico.</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

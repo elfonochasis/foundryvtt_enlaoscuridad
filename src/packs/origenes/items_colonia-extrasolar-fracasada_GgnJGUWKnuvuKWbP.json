@@ -1,0 +1,30 @@
+{
+  "_id": "GgnJGUWKnuvuKWbP",
+  "_key": "!items!GgnJGUWKnuvuKWbP",
+  "name": "Colonia extrasolar fracasada",
+  "type": "origen",
+  "img": "systems/enlaoscuridad/assets/icons/items/o-colonia-fracasada.svg",
+  "system": {
+    "descripcion": "<p>No todas las tentativas de colonización se saldan con éxito. Se reduce la financiación y el material llega con cuentagotas, pero algunos colonos no abandonan fácilmente.</p>",
+    "fuente": "En la oscuridad, pág. 8-11",
+    "talento": {
+      "nombre": "Sistema D",
+      "clave": "",
+      "descripcion": "<p>Una tirada de TECNOLOGÍA con éxito indica que el personaje lleva consigo el equipo que podría necesitar o que consigue recuperarlo de su entorno.</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

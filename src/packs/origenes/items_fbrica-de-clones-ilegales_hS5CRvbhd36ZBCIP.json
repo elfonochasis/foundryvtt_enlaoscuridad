@@ -1,0 +1,30 @@
+{
+  "_id": "hS5CRvbhd36ZBCIP",
+  "_key": "!items!hS5CRvbhd36ZBCIP",
+  "name": "Fábrica de clones ilegales",
+  "type": "origen",
+  "img": "systems/enlaoscuridad/assets/icons/items/o-clones.svg",
+  "system": {
+    "descripcion": "<p>Eres el clon de un individuo que no conoces. Sin embargo, posees un indicio sobre su identidad (además de su apariencia física): el recuerdo de un lugar, de un rostro o de su muerte (a elección del jugador).</p>",
+    "fuente": "En la oscuridad, pág. 8-11",
+    "talento": {
+      "nombre": "Flashback",
+      "clave": "",
+      "descripcion": "<p>Con una tirada de MEMORIA con éxito, el personaje puede acceder a los recuerdos del original. Con un resultado de 6 o menos, el original obtiene información sobre su copia.</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

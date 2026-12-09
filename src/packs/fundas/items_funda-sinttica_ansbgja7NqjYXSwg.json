@@ -1,0 +1,31 @@
+{
+  "_id": "ansbgja7NqjYXSwg",
+  "_key": "!items!ansbgja7NqjYXSwg",
+  "name": "Funda sintética",
+  "type": "funda",
+  "img": "systems/enlaoscuridad/assets/icons/items/fu-sintetica.svg",
+  "system": {
+    "descripcion": "<p><em>F5, Double-M</em></p><p>CUERPO: 0. Ninguna mejora. Coste: mínimo. Vivir en una funda sintética no tiene nada de divertido, ya que las corporaciones han procurado que sus posibilidades sean ligeramente inferiores a las del cuerpo original (receptores de gusto y tacto aminorados notablemente).</p><p><em>La descripción de cada funda indica la nueva puntuación de CUERPO del personaje, así como las mejoras de las que está dotada.</em></p>",
+    "fuente": "En la oscuridad, pág. 24-25",
+    "cuerpo": 0,
+    "modelos": "F5, Double-M",
+    "mejoras": [],
+    "coste": "minimo",
+    "equipada": false,
+    "esOrigen": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

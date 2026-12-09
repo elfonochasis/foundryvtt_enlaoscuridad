@@ -1,0 +1,85 @@
+{
+  "_id": "EWPKw9lza0XM5l3v",
+  "_key": "!actors!EWPKw9lza0XM5l3v",
+  "name": "Fleur, oficial de comunicaciones",
+  "type": "pnj",
+  "img": "systems/enlaoscuridad/assets/icons/items/n-civil.svg",
+  "system": {
+    "proteccion": 1,
+    "armamento": "manos desnudas (1 herida)",
+    "funda": "funda deportiva",
+    "heridas": {
+      "value": 0,
+      "temporales": 0,
+      "max": 4
+    },
+    "estres": {
+      "value": 0,
+      "max": 5
+    },
+    "descripcion": "<p><strong>Protección:</strong> 1 · <strong>Armamento:</strong> manos desnudas (1 herida) · <strong>Funda:</strong> funda deportiva</p><p>Hacker en sus ratos libres, Fleur está todavía en su primera vida y ha gastado sus primeros beneficios en la compra de una funda deportiva. Quiere visitar todas las colonias humanas antes de establecerse. Es curiosa, amigable y reacciona muy mal a las amenazas y a la violencia: se cierra completamente y no se expresa más que con monosílabos.</p>",
+    "notas": ""
+  },
+  "items": [
+    {
+      "_id": "cBJzaTYLKx2XWEw4",
+      "name": "Manos desnudas",
+      "type": "arma",
+      "img": "systems/enlaoscuridad/assets/icons/items/a-manos.svg",
+      "system": {
+        "descripcion": "",
+        "fuente": "",
+        "heridas": 1,
+        "temporales": false,
+        "soloFundaCombate": false,
+        "coste": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!actors.items!EWPKw9lza0XM5l3v.cBJzaTYLKx2XWEw4"
+    }
+  ],
+  "effects": [],
+  "folder": "pioq8o2K9Dwkauek",
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Fleur",
+    "img": "systems/enlaoscuridad/assets/icons/items/n-civil.svg",
+    "texture": {
+      "src": "systems/enlaoscuridad/assets/icons/items/n-civil.svg"
+    },
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 30,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "heridas"
+    },
+    "bar2": {
+      "attribute": "estres"
+    }
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

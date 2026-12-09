@@ -1,0 +1,29 @@
+{
+  "_id": "QItTMKQWAvIvgVZi",
+  "_key": "!items!QItTMKQWAvIvgVZi",
+  "name": "Kit de primeros auxilios",
+  "type": "equipo",
+  "img": "systems/enlaoscuridad/assets/icons/items/e-kit.svg",
+  "system": {
+    "descripcion": "<p>El equipo esencial para poder curar a un herido sobre el terreno. Coste: estándar.</p><p>Cualquier botiquín de urgencia permite eliminar todas las heridas recibidas en una hora si la persona que lo utiliza ha recibido formación médica (representada por una especialización pertinente como ¡Médico! o Paramédico). En caso contrario, solo se eliminan 2 heridas y, el resto, solo podrán ser curadas por un médico.</p>",
+    "fuente": "En la oscuridad, pág. 18-23",
+    "cantidad": 1,
+    "coste": "estandar",
+    "botiquin": true,
+    "cura": 0
+  },
+  "effects": [],
+  "folder": "0BRKDF3bDWNDV7sJ",
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

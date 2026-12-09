@@ -1,0 +1,33 @@
+{
+  "_id": "ibOCQhTY9oDdJ0Pp",
+  "_key": "!items!ibOCQhTY9oDdJ0Pp",
+  "name": "Funda de trabajo",
+  "type": "funda",
+  "img": "systems/enlaoscuridad/assets/icons/items/fu-trabajo.svg",
+  "system": {
+    "descripcion": "<p><em>Auroch, Brokk, Yaraman</em></p><p>CUERPO: 1. Sueño reducido. Precio: estándar.</p><p><em>La descripción de cada funda indica la nueva puntuación de CUERPO del personaje, así como las mejoras de las que está dotada.</em></p>",
+    "fuente": "En la oscuridad, pág. 24-25",
+    "cuerpo": 1,
+    "modelos": "Auroch, Brokk, Yaraman",
+    "mejoras": [
+      "Sueño reducido"
+    ],
+    "coste": "estandar",
+    "equipada": false,
+    "esOrigen": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

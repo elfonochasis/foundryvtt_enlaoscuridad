@@ -1,0 +1,30 @@
+{
+  "_id": "oRrNz9HPVYbibNN8",
+  "_key": "!items!oRrNz9HPVYbibNN8",
+  "name": "Familia criminal",
+  "type": "origen",
+  "img": "systems/enlaoscuridad/assets/icons/items/o-criminal.svg",
+  "system": {
+    "descripcion": "<p>Procedes de una organización criminal que se ha expandido por el conjunto de mundos conocidos. Es una familia que puede resultar embarazosa…</p>",
+    "fuente": "En la oscuridad, pág. 8-11",
+    "talento": {
+      "nombre": "Malas compañías",
+      "clave": "",
+      "descripcion": "<p>El personaje es capaz de encontrar contactos criminales allí donde estén presentes con una tirada de MEMORIA con éxito. Con un 6 o menos, estos criminales son hostiles hacia él.</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "bxgKLrC5sN8H9MGx",
+  "_key": "!items!bxgKLrC5sN8H9MGx",
+  "name": "Cambiacuerpos",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-cambiacuerpos.svg",
+  "system": {
+    "descripcion": "<p>+1 al atributo CUERPO de una funda (máximo: +3). Debido a sucesivos reenfundados, el personaje sabe sacar mejor partido de una funda nueva.</p><p><em>Cada uno de estos talentos solo puede ser escogido una vez.</em></p>",
+    "fuente": "En la oscuridad, pág. 32-33",
+    "tipo": "experiencia",
+    "clave": "cambiacuerpos",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "IH4eQgNuR690nmbJ",
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

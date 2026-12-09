@@ -1,0 +1,31 @@
+{
+  "_id": "f9nS18rrxW6zmIuv",
+  "_key": "!items!f9nS18rrxW6zmIuv",
+  "name": "Funda a medida",
+  "type": "funda",
+  "img": "systems/enlaoscuridad/assets/icons/items/fu-medida.svg",
+  "system": {
+    "descripcion": "<p>Encargar la fabricación de una funda a medida requiere tener un nivel de crédito muy alto o un mecenas generoso. El jugador puede entonces beneficiarse de una puntuación de +2 en CUERPO y elegir dos mejoras para su funda.</p><p><em>La descripción de cada funda indica la nueva puntuación de CUERPO del personaje, así como las mejoras de las que está dotada.</em></p>",
+    "fuente": "En la oscuridad, pág. 24-25",
+    "cuerpo": 2,
+    "modelos": "",
+    "mejoras": [],
+    "coste": "muyAlto",
+    "equipada": false,
+    "esOrigen": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

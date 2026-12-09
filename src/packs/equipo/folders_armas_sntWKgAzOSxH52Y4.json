@@ -1,0 +1,19 @@
+{
+  "_id": "sntWKgAzOSxH52Y4",
+  "_key": "!folders!sntWKgAzOSxH52Y4",
+  "name": "Armas",
+  "type": "Item",
+  "sorting": "a",
+  "folder": null,
+  "sort": 1,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

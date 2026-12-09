@@ -1,0 +1,30 @@
+{
+  "_id": "GIUxfjYQRyuDVo3C",
+  "_key": "!items!GIUxfjYQRyuDVo3C",
+  "name": "Zona de desarrollo diferido",
+  "type": "origen",
+  "img": "systems/enlaoscuridad/assets/icons/items/o-zdd.svg",
+  "system": {
+    "descripcion": "<p>Las ZDD son los últimos rincones vergonzosos de la humanidad: zonas desmilitarizadas, guetos, campamentos de refugiados, estaciones espaciales sobreexplotadas…</p>",
+    "fuente": "En la oscuridad, pág. 8-11",
+    "talento": {
+      "nombre": "Depredador",
+      "clave": "",
+      "descripcion": "<p>El personaje es capaz de identificar rápidamente a los individuos incapaces de defenderse o desenvolverse solos, así como a aquellos depredadores presentes en los alrededores.</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "XXVMlVvQ1xH0jRG3",
+  "_key": "!items!XXVMlVvQ1xH0jRG3",
+  "name": "División de Seguros en Espacio Profundo",
+  "type": "formacion",
+  "img": "systems/enlaoscuridad/assets/icons/items/f-seguros.svg",
+  "system": {
+    "descripcion": "<p>El aumento de viajes espaciales no siempre se hace sin riesgo. Dado que el coste de una misión de salvamento puede resultar elevado, las corporaciones han aceptado financiar una nueva agencia independiente: la División de Seguros en Espacio Profundo.</p><p><strong>Especialidades: Dos especialidades apropiadas (Medicina de urgencia, Psicocirugía, Piloto, Mecánico, Ingeniero, Sistemas de seguridad, etc.).</strong></p><p><em>La formación dotará al personaje de dos especialidades. Una especialidad aporta un bonificador de +2 a una tirada de atributo cuando está relacionada con la acción en curso. Si lo desea, el jugador también puede describir un contacto que tenga en la organización.</em></p>",
+    "fuente": "En la oscuridad, pág. 13-16",
+    "especialidades": [],
+    "libres": 2,
+    "sugerencias": [
+      "Medicina de urgencia",
+      "Psicocirugía",
+      "Piloto",
+      "Mecánico",
+      "Ingeniero",
+      "Sistemas de seguridad"
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

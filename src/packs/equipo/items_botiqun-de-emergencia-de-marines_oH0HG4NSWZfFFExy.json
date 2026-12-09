@@ -1,0 +1,29 @@
+{
+  "_id": "oH0HG4NSWZfFFExy",
+  "_key": "!items!oH0HG4NSWZfFFExy",
+  "name": "Botiquín de emergencia de marines",
+  "type": "equipo",
+  "img": "systems/enlaoscuridad/assets/icons/items/e-botiquin.svg",
+  "system": {
+    "descripcion": "<p>Botiquines de emergencia destinados a los marines de la nave (curan 1 herida). Un PJ puede llevar hasta cuatro botiquines.</p>",
+    "fuente": "En la oscuridad, Centinela",
+    "cantidad": 1,
+    "coste": "",
+    "botiquin": true,
+    "cura": 1
+  },
+  "effects": [],
+  "folder": "BfnXGHWN69G47Sf2",
+  "sort": 2600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

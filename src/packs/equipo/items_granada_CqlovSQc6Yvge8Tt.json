@@ -1,0 +1,29 @@
+{
+  "_id": "CqlovSQc6Yvge8Tt",
+  "_key": "!items!CqlovSQc6Yvge8Tt",
+  "name": "Granada",
+  "type": "arma",
+  "img": "systems/enlaoscuridad/assets/icons/items/a-granada.svg",
+  "system": {
+    "descripcion": "<p>Fusiles de asalto, granadas, etc. infligen 3 heridas.</p><p><em>A menos que el Director de Juego se lance a una campaña militar, los personajes no deberían tener acceso a las armas salvo en raras ocasiones. La posesión de la mayoría de armas está estrictamente prohibida fuera de las fuerzas del orden y de los Cuerpos Diplomáticos.</em></p>",
+    "fuente": "En la oscuridad, pág. 18-23",
+    "heridas": 3,
+    "temporales": false,
+    "soloFundaCombate": false,
+    "coste": ""
+  },
+  "effects": [],
+  "folder": "sntWKgAzOSxH52Y4",
+  "sort": 1900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

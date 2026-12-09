@@ -1,0 +1,31 @@
+{
+  "_id": "jBLpXvVkvXtEeSAc",
+  "_key": "!items!jBLpXvVkvXtEeSAc",
+  "name": "Asuntos culturales",
+  "type": "formacion",
+  "img": "systems/enlaoscuridad/assets/icons/items/f-asuntos.svg",
+  "system": {
+    "descripcion": "<p>Este término en apariencia inofensivo designa a los servicios de espionaje de las distintas naciones de la humanidad.</p><p><strong>Especialidades: Infiltración y Engaño.</strong></p><p><em>La formación dotará al personaje de dos especialidades. Una especialidad aporta un bonificador de +2 a una tirada de atributo cuando está relacionada con la acción en curso. Si lo desea, el jugador también puede describir un contacto que tenga en la organización.</em></p>",
+    "fuente": "En la oscuridad, pág. 13-16",
+    "especialidades": [
+      "Infiltración",
+      "Engaño"
+    ],
+    "libres": 0,
+    "sugerencias": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

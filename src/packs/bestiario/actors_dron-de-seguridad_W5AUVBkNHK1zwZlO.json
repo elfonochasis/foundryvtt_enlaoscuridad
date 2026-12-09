@@ -1,0 +1,55 @@
+{
+  "_id": "W5AUVBkNHK1zwZlO",
+  "_key": "!actors!W5AUVBkNHK1zwZlO",
+  "name": "Dron de seguridad",
+  "type": "pnj",
+  "img": "systems/enlaoscuridad/assets/icons/items/n-dron-seguridad.svg",
+  "system": {
+    "proteccion": 2,
+    "armamento": "táser, gases lacrimógenos",
+    "funda": "",
+    "heridas": {
+      "value": 0,
+      "temporales": 0,
+      "max": 4
+    },
+    "estres": {
+      "value": 0,
+      "max": 5
+    },
+    "descripcion": "<p><strong>Protección:</strong> 2</p><p><strong>Armamento:</strong> táser, gases lacrimógenos</p><p>Utilizados por las fuerzas del orden para crear cordones de seguridad o gestionar manifestaciones, los drones de seguridad están equipados con armas no letales.</p><p><em>Cuando un grupo de PNJ ataque a los personajes, no utilices más que las protecciones o armas más representadas en el grupo; no tiene sentido considerar a cada miembro del grupo individualmente.</em></p>",
+    "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "JtFyvbWtC94sURfq",
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Dron de seguridad",
+    "img": "systems/enlaoscuridad/assets/icons/items/n-dron-seguridad.svg",
+    "texture": {
+      "src": "systems/enlaoscuridad/assets/icons/items/n-dron-seguridad.svg"
+    },
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 30,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "heridas"
+    },
+    "bar2": {
+      "attribute": "estres"
+    }
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

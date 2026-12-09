@@ -1,0 +1,443 @@
+{
+  "_id": "nWcfSGjglayTT587",
+  "_key": "!tables!nWcfSGjglayTT587",
+  "name": "Modelos de armas",
+  "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+  "description": "Y un pequeño añadido para embellecer el conjunto…",
+  "results": [
+    {
+      "_id": "bcKsFgmd1M6wmreD",
+      "type": "text",
+      "name": "Baku",
+      "description": "Baku",
+      "text": "Baku",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.bcKsFgmd1M6wmreD"
+    },
+    {
+      "_id": "iD1do3gqSzhkBAbm",
+      "type": "text",
+      "name": "Bulldog",
+      "description": "Bulldog",
+      "text": "Bulldog",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.iD1do3gqSzhkBAbm"
+    },
+    {
+      "_id": "EsOldv5Dp1ALZh7Q",
+      "type": "text",
+      "name": "Chacal",
+      "description": "Chacal",
+      "text": "Chacal",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.EsOldv5Dp1ALZh7Q"
+    },
+    {
+      "_id": "ugM5L0neVBbVPC2O",
+      "type": "text",
+      "name": "Eloko",
+      "description": "Eloko",
+      "text": "Eloko",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.ugM5L0neVBbVPC2O"
+    },
+    {
+      "_id": "bYwBsAVuAUnc1HqO",
+      "type": "text",
+      "name": "Fafnir",
+      "description": "Fafnir",
+      "text": "Fafnir",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.bYwBsAVuAUnc1HqO"
+    },
+    {
+      "_id": "OvTT4CEKVUUSGPl2",
+      "type": "text",
+      "name": "Fugu",
+      "description": "Fugu",
+      "text": "Fugu",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.OvTT4CEKVUUSGPl2"
+    },
+    {
+      "_id": "hC8JdknH553v3ezr",
+      "type": "text",
+      "name": "G5",
+      "description": "G5",
+      "text": "G5",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.hC8JdknH553v3ezr"
+    },
+    {
+      "_id": "4oN2mojQYyBh78nc",
+      "type": "text",
+      "name": "Ghost",
+      "description": "Ghost",
+      "text": "Ghost",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.4oN2mojQYyBh78nc"
+    },
+    {
+      "_id": "CEhhwB7D2a0IlbFj",
+      "type": "text",
+      "name": "Judex",
+      "description": "Judex",
+      "text": "Judex",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.CEhhwB7D2a0IlbFj"
+    },
+    {
+      "_id": "TRaMvjyg4IB6E1xq",
+      "type": "text",
+      "name": "Korshun",
+      "description": "Korshun",
+      "text": "Korshun",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.TRaMvjyg4IB6E1xq"
+    },
+    {
+      "_id": "MDsNioihq9jfiRNC",
+      "type": "text",
+      "name": "Kunti",
+      "description": "Kunti",
+      "text": "Kunti",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.MDsNioihq9jfiRNC"
+    },
+    {
+      "_id": "5CwpEx8Povsxme70",
+      "type": "text",
+      "name": "Lawman",
+      "description": "Lawman",
+      "text": "Lawman",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.5CwpEx8Povsxme70"
+    },
+    {
+      "_id": "rnRxtgCvLbTt68o7",
+      "type": "text",
+      "name": "Model-17",
+      "description": "Model-17",
+      "text": "Model-17",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.rnRxtgCvLbTt68o7"
+    },
+    {
+      "_id": "i73wWenOeejXrCUd",
+      "type": "text",
+      "name": "Serval",
+      "description": "Serval",
+      "text": "Serval",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.i73wWenOeejXrCUd"
+    },
+    {
+      "_id": "RGPhTsFNCTckd8Eo",
+      "type": "text",
+      "name": "Siafu",
+      "description": "Siafu",
+      "text": "Siafu",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.RGPhTsFNCTckd8Eo"
+    },
+    {
+      "_id": "ZiqYXh8l7MeIcL9R",
+      "type": "text",
+      "name": "Tarasque",
+      "description": "Tarasque",
+      "text": "Tarasque",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.ZiqYXh8l7MeIcL9R"
+    },
+    {
+      "_id": "OHA4yQAdfUuxF64B",
+      "type": "text",
+      "name": "Ultima ratio",
+      "description": "Ultima ratio",
+      "text": "Ultima ratio",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.OHA4yQAdfUuxF64B"
+    },
+    {
+      "_id": "bmC59vRgrxwf7nlr",
+      "type": "text",
+      "name": "Volk",
+      "description": "Volk",
+      "text": "Volk",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!nWcfSGjglayTT587.bmC59vRgrxwf7nlr"
+    }
+  ],
+  "formula": "1d18",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "enlaoscuridad": {
+      "id": "arma-modelo"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "_id": "IH4eQgNuR690nmbJ",
+  "_key": "!folders!IH4eQgNuR690nmbJ",
+  "name": "Talentos de experiencia",
+  "type": "Item",
+  "sorting": "a",
+  "folder": null,
+  "sort": 1,
+  "color": "#1c2c33",
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

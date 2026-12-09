@@ -1,0 +1,31 @@
+{
+  "_id": "rXsouTS9ohXZU2rR",
+  "_key": "!items!rXsouTS9ohXZU2rR",
+  "name": "Cuerpo de origen",
+  "type": "funda",
+  "img": "systems/enlaoscuridad/assets/icons/items/fu-origen.svg",
+  "system": {
+    "descripcion": "<p>Generalmente, un personaje comienza su aventura en su cuerpo de origen. Por defecto, este disfruta de una longevidad mayor y es resistente a las enfermedades e infecciones más corrientes. Incluso si tu personaje comienza la aventura en su cuerpo de origen, nadie duda de que acabará descargado en otra funda.</p>",
+    "fuente": "En la oscuridad, pág. 24-25",
+    "cuerpo": 0,
+    "modelos": "",
+    "mejoras": [],
+    "coste": "",
+    "equipada": false,
+    "esOrigen": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "qP6od5hGEiWNILS8",
+  "_key": "!items!qP6od5hGEiWNILS8",
+  "name": "Sangre azul",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-sangre-azul.svg",
+  "system": {
+    "descripcion": "<p>El personaje tiene acceso a lugares (tanto reales como virtuales) prohibidos al común de los mortales.</p>",
+    "fuente": "Origen: Familia influyente",
+    "tipo": "origen",
+    "clave": "",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "PAvwpU9I2TVApdpZ",
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

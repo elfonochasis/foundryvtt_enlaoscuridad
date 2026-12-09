@@ -1,0 +1,29 @@
+{
+  "_id": "PSmovmj1OioHrj0K",
+  "_key": "!items!PSmovmj1OioHrj0K",
+  "name": "Vínculo con las máquinas",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-vinculo.svg",
+  "system": {
+    "descripcion": "<p>El personaje puede entrar directamente en contacto con las IAR y las redes de información sin tener que pasar por un terminal físico.</p>",
+    "fuente": "Origen: IA a la fuga",
+    "tipo": "origen",
+    "clave": "",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "PAvwpU9I2TVApdpZ",
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

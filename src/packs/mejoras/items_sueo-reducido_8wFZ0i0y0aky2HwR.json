@@ -1,0 +1,29 @@
+{
+  "_id": "8wFZ0i0y0aky2HwR",
+  "_key": "!items!8wFZ0i0y0aky2HwR",
+  "name": "Sueño reducido",
+  "type": "mejora",
+  "img": "systems/enlaoscuridad/assets/icons/items/m-sueno.svg",
+  "system": {
+    "descripcion": "<p>Esta funda no necesita más que dos horas de sueño al día.</p><p><em>La mayor parte de las veces, los efectos de una mejora están claramente definidos, pero si crees que puede aportar un bonificador a una tirada de dados, este siempre será +1.</em></p>",
+    "fuente": "En la oscuridad, pág. 25-26",
+    "categoria": "fisica",
+    "clave": "",
+    "heridas": 0,
+    "fundaId": ""
+  },
+  "effects": [],
+  "folder": "25MXJAYNnUgppIvr",
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

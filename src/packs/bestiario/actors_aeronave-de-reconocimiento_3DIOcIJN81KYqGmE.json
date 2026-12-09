@@ -1,0 +1,125 @@
+{
+  "_id": "3DIOcIJN81KYqGmE",
+  "_key": "!actors!3DIOcIJN81KYqGmE",
+  "name": "Aeronave de reconocimiento",
+  "type": "vehiculo",
+  "img": "systems/enlaoscuridad/assets/icons/items/v-aeronave.svg",
+  "system": {
+    "categoria": 3,
+    "heridas": {
+      "value": 0,
+      "max": 3
+    },
+    "proteccion": 0,
+    "mejoras": 0,
+    "averias": {
+      "propulsion": false,
+      "supervivencia": false,
+      "armamento": false
+    },
+    "piloto": "",
+    "descripcion": "<p>Aeronave del segundo ejemplo del Apéndice 2: <em>3 heridas, pertrechada con un equipamiento de guerra electrónica con 4 usos y una ametralladora</em>.</p>"
+  },
+  "items": [
+    {
+      "_id": "Z7mLqRG6GdzWZE1m",
+      "name": "Equipamiento de guerra electrónica",
+      "type": "armaVehiculo",
+      "img": "systems/enlaoscuridad/assets/icons/items/av-guerra.svg",
+      "system": {
+        "descripcion": "<p>Cada punto equivale a un uso.</p>",
+        "fuente": "Apéndice 2",
+        "usos": {
+          "value": 4,
+          "max": 4
+        },
+        "ilimitada": false,
+        "heridas": 0,
+        "consecuencias": [
+          "Interfiere las comunicaciones enemigas.",
+          "Roba datos del enemigo."
+        ]
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!actors.items!3DIOcIJN81KYqGmE.Z7mLqRG6GdzWZE1m"
+    },
+    {
+      "_id": "SAwt0b7Weo8UcBpv",
+      "name": "Ametralladoras pesadas",
+      "type": "armaVehiculo",
+      "img": "systems/enlaoscuridad/assets/icons/items/av-ametralladora.svg",
+      "system": {
+        "descripcion": "<p>Se considera que esta arma se queda sin municiones al final del combate.</p>",
+        "fuente": "Apéndice 2",
+        "usos": {
+          "value": 1,
+          "max": 1
+        },
+        "ilimitada": false,
+        "heridas": 2,
+        "consecuencias": [
+          "Esta arma inflige 2 heridas al objetivo."
+        ]
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!actors.items!3DIOcIJN81KYqGmE.SAwt0b7Weo8UcBpv"
+    }
+  ],
+  "effects": [],
+  "folder": "zUIdPeM20Y2ylnng",
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Aeronave de reconocimiento",
+    "img": "systems/enlaoscuridad/assets/icons/items/v-aeronave.svg",
+    "texture": {
+      "src": "systems/enlaoscuridad/assets/icons/items/v-aeronave.svg"
+    },
+    "actorLink": false,
+    "disposition": 1,
+    "displayName": 30,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "heridas"
+    },
+    "bar2": {
+      "attribute": null
+    }
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

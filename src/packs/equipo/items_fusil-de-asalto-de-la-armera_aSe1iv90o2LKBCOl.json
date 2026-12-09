@@ -1,0 +1,29 @@
+{
+  "_id": "aSe1iv90o2LKBCOl",
+  "_key": "!items!aSe1iv90o2LKBCOl",
+  "name": "Fusil de asalto de la armería",
+  "type": "arma",
+  "img": "systems/enlaoscuridad/assets/icons/items/a-fusil.svg",
+  "system": {
+    "descripcion": "<p>Solo un personaje que posea una funda de combate puede utilizar las armas de fuego que se encuentran en la armería de la <em>Aurora abrupta</em>. Su sistema de reconocimiento de ADN impide que funcionen con cualquier otro tipo de funda.</p>",
+    "fuente": "En la oscuridad, Centinela",
+    "heridas": 3,
+    "temporales": false,
+    "soloFundaCombate": true,
+    "coste": ""
+  },
+  "effects": [],
+  "folder": "BfnXGHWN69G47Sf2",
+  "sort": 2300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

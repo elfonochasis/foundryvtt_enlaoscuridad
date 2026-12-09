@@ -1,0 +1,29 @@
+{
+  "_id": "xcxrX9aW9Mtdq1bE",
+  "_key": "!items!xcxrX9aW9Mtdq1bE",
+  "name": "Maestro",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-maestro.svg",
+  "system": {
+    "descripcion": "<p>Vuelve a tirar los 1 en una tirada de atributo cuando se utilice una especialidad.</p><p><em>Cada uno de estos talentos solo puede ser escogido una vez.</em></p>",
+    "fuente": "En la oscuridad, pág. 32-33",
+    "tipo": "experiencia",
+    "clave": "maestro",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "IH4eQgNuR690nmbJ",
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

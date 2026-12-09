@@ -1,0 +1,35 @@
+{
+  "_id": "nSpFRK9QExeHB77X",
+  "_key": "!items!nSpFRK9QExeHB77X",
+  "name": "Servicios centrales",
+  "type": "formacion",
+  "img": "systems/enlaoscuridad/assets/icons/items/f-centrales.svg",
+  "system": {
+    "descripcion": "<p>El personaje pertenece a los últimos servicios públicos mantenidos en activo por los estados. Se trata, generalmente, de un inspector encargado de velar por el buen funcionamiento de las cosas: condiciones de trabajo, estado de las infraestructuras, cumplimiento de las normas de seguridad, etc.</p><p><strong>Especialidades: Interrogar y una especialidad apropiada (Ingeniería, Seguridad, Derecho, IAR, etc.).</strong></p><p><em>La formación dotará al personaje de dos especialidades. Una especialidad aporta un bonificador de +2 a una tirada de atributo cuando está relacionada con la acción en curso. Si lo desea, el jugador también puede describir un contacto que tenga en la organización.</em></p>",
+    "fuente": "En la oscuridad, pág. 13-16",
+    "especialidades": [
+      "Interrogar"
+    ],
+    "libres": 1,
+    "sugerencias": [
+      "Ingeniería",
+      "Seguridad",
+      "Derecho",
+      "IAR"
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

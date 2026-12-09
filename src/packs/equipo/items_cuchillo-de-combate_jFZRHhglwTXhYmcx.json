@@ -1,0 +1,29 @@
+{
+  "_id": "jFZRHhglwTXhYmcx",
+  "_key": "!items!jFZRHhglwTXhYmcx",
+  "name": "Cuchillo de combate",
+  "type": "arma",
+  "img": "systems/enlaoscuridad/assets/icons/items/a-cuchillo.svg",
+  "system": {
+    "descripcion": "<p>Pistolas, cuchillos, etc. infligen 2 heridas. Los personajes con las formaciones Cuerpo Diplomático, Agencia de Paz Civil y Sombras pueden comenzar el juego con un arma (pistola o cuchillo de combate).</p><p><em>A menos que el Director de Juego se lance a una campaña militar, los personajes no deberían tener acceso a las armas salvo en raras ocasiones. La posesión de la mayoría de armas está estrictamente prohibida fuera de las fuerzas del orden y de los Cuerpos Diplomáticos.</em></p>",
+    "fuente": "En la oscuridad, pág. 18-23",
+    "heridas": 2,
+    "temporales": false,
+    "soloFundaCombate": false,
+    "coste": ""
+  },
+  "effects": [],
+  "folder": "sntWKgAzOSxH52Y4",
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "qoLLgZBUANM9tgad",
+  "_key": "!items!qoLLgZBUANM9tgad",
+  "name": "Telequinesis",
+  "type": "poder",
+  "img": "systems/enlaoscuridad/assets/icons/items/p-telequinesis.svg",
+  "system": {
+    "descripcion": "<p>El usuario puede desplazar los objetos con el pensamiento y, eventualmente, utilizarlos como arma (de 1 a 3 heridas según el tamaño del objeto).</p><p>El usuario de poderes psiónicos hace una tirada de DETERMINACIÓN. Con un resultado de 7-9, encaja 1 herida y, con un 6 o menos, encaja 2 heridas y no puede volver a utilizar sus poderes durante 24 horas.</p><p>Una persona que tiene poderes psiónicos los pierde cuando cambia de funda corporal.</p>",
+    "fuente": "En la oscuridad, Apéndice 3",
+    "heridasMin": 1,
+    "heridasMax": 3
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

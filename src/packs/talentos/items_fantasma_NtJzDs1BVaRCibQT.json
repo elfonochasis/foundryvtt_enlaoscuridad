@@ -1,0 +1,29 @@
+{
+  "_id": "NtJzDs1BVaRCibQT",
+  "_key": "!items!NtJzDs1BVaRCibQT",
+  "name": "Fantasma",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-fantasma.svg",
+  "system": {
+    "descripcion": "<p>Únicamente los servicios de inteligencia gubernamentales podrán encontrar información precisa sobre el personaje. Para el resto del mundo, no es más que un nombre, un apellido y una fecha de nacimiento.</p>",
+    "fuente": "Origen: Comunidad aislacionista",
+    "tipo": "origen",
+    "clave": "",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "PAvwpU9I2TVApdpZ",
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

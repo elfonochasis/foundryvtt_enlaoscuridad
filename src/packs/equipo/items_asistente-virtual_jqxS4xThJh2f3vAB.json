@@ -1,0 +1,29 @@
+{
+  "_id": "jqxS4xThJh2f3vAB",
+  "_key": "!items!jqxS4xThJh2f3vAB",
+  "name": "Asistente virtual",
+  "type": "equipo",
+  "img": "systems/enlaoscuridad/assets/icons/items/e-asistente.svg",
+  "system": {
+    "descripcion": "<p>Una IAR que se encarga de pedir tus comidas, grabar tus emisiones favoritas, gestionar la forma en la que empleas tu tiempo, etc. Coste: estándar.</p>",
+    "fuente": "En la oscuridad, pág. 18-23",
+    "cantidad": 1,
+    "coste": "estandar",
+    "botiquin": false,
+    "cura": 0
+  },
+  "effects": [],
+  "folder": "0BRKDF3bDWNDV7sJ",
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

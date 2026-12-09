@@ -1,0 +1,29 @@
+{
+  "_id": "CEDQZBHiTFrLY4XY",
+  "_key": "!items!CEDQZBHiTFrLY4XY",
+  "name": "Táctico",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-tactico.svg",
+  "system": {
+    "descripcion": "<p>Un aliado que sigue al pie de la letra una orden tuya puede volver a tirar los 1 que obtenga en una tirada de atributo relacionada con tu orden.</p><p><em>Cada uno de estos talentos solo puede ser escogido una vez.</em></p>",
+    "fuente": "En la oscuridad, pág. 32-33",
+    "tipo": "experiencia",
+    "clave": "tactico",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "IH4eQgNuR690nmbJ",
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

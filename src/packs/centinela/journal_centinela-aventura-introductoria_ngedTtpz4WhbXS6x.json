@@ -1,0 +1,203 @@
+{
+  "_id": "ngedTtpz4WhbXS6x",
+  "_key": "!journal!ngedTtpz4WhbXS6x",
+  "name": "Centinela (aventura introductoria)",
+  "folder": null,
+  "sort": 0,
+  "pages": [
+    {
+      "_id": "q7GY9DyZfN3zJEFi",
+      "name": "Sinopsis y prólogo",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "content": "<div class=\"eo-manual\"><h1>CENTINELA</h1><p>Un escenario para <strong class=\"eo-term\">EN LA OSCURIDAD</strong> escrito por Kobayashi.</p><p>Este escenario está pensado para ser jugado en una sesión (en torno a unas 4 horas) con un grupo de 3 a 5 jugadores.</p><h2>Sinopsis</h2><p>Los PJ forman parte de una expedición enviada a investigar una señal extraterrestre, emitida desde un asteroide perdido en los confines de la expansión humana. Se despiertan en fundas que no son las suyas, sin el menor recuerdo de la expedición y a bordo de una nave que está a punto de explotar. Los que consigan escapar serán recogidos por una nave de transporte donde descubrirán que se les busca por terrorismo: se les acusa de ser extremistas religiosos y de haber destruido la nave de la expedición.</p><p>Nuestros héroes deberán averiguar qué ha sucedido exactamente durante los últimos días e intentar probar su inocencia.</p><h2>La ONU, las corporaciones y la xenoarqueología</h2><p>La ONU se ha arrogado un derecho preferente sobre todo descubrimiento xenoarqueológico, con gran perjuicio para las corporaciones. Estas últimas intentan desde hace bastantes años conseguir permiso para reivindicar el derecho de propiedad para la persona (o institución) que primero realice un descubrimiento. La ONU insiste en que todos los descubrimientos conseguidos por la Universidad Terrestre de Xenoarquelogía pasen inmediatamente a ser de dominio público. Una parte de la población, convencida de poder hacer fortuna con el descubrimiento de un artefacto extraterrestre, está por supuesto del lado de las corporaciones. Por su parte, la ONU no presenta todos sus descubrimientos al dominio público; en especial, aquellos que podrían estar asociados a armamento.</p><h2>Prólogo</h2><p>Los PJ forman parte de una expedición de la ONU enviada a investigar una señal extraterrestre. Esta expedición está dirigida por el profesor Ruben Gao, uno de los xenoarqueólogos más conocidos por el público general, autor de más de una veintena de libros de divulgación y algunas novelas de aventuras.</p><p>La consciencia de los 50 pasajeros de la nave ha sido grabada antes de partir y será descargada en una funda prestada una vez alcanzada la fuente de la señal. Las fundas de origen de los integrantes de la expedición están guardadas en una base de las Naciones Unidas. Se trata del procedimiento estándar para este tipo de misiónes, incluso si los riesgos a correr son generalmente mínimos.</p><h2>Implicación de los personajes</h2><p>Sin importar el origen de los personajes, todos tienen una buena razón para estar a bordo: pueden formar parte de la tripulación de la nave, del grupo de investigación, del equipo de seguridad, etc. Un personaje procedente de las Sombras estará allí infiltrado con el objetivo de recopilar la máxima información posible para venderla al mejor postor.</p><p>La nave de la ONU, la Aurora abrupta, una fragata armada del Cuerpo Diplomático, parte de uno de los exoplanetas más alejados del sistema solar y pone rumbo a la fuente de la señal, Saraswati, un asteroide exotroyano situado en órbita de una gigante gaseosa. Los personajes despiertan sobresaltados en lo que inmediatamente saben que es un entorno virtual: una oficina de un blanco inmaculado con ventanas acristaladas que dan a un cielo azul. Tras el escritorio se encuentra un hombre de unos cuarenta años, con aspecto enfermo y febril. Se trata de la IAR de la nave. Tiene el tiempo justo de decirles: <em>“Soy la inteligencia artificial de la nave, he sido contaminada por un virus, tengo el tiempo justo de descargaros antes de…”.</em></p></div>",
+        "format": 1
+      },
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!journal.pages!ngedTtpz4WhbXS6x.q7GY9DyZfN3zJEFi"
+    },
+    {
+      "_id": "ooU3QlpcvbgMkeVp",
+      "name": "1. Despertar difícil",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "content": "<div class=\"eo-manual\"><h2>1. Despertar difícil</h2><p>Los personajes despiertan fuera de sus tubos criogénicos, desnudos y recubiertos de líquido de transporte (un líquido que protege las fundas durante las aceleraciones y desaceleraciones de las naves). Rápidamente, se dan cuenta de que las fundas en las que han sido descargados no son las que estaban previstas. Pide a cada jugador que tire 1D6 y consulta la siguiente tabla:</p><table><thead><tr><th>1D6</th><th>Funda</th></tr></thead><tbody><tr><td>1</td><td>Trabajo</td></tr><tr><td>2</td><td>Negociación</td></tr><tr><td>3-4</td><td>Exploración</td></tr><tr><td>5</td><td>Infiltración</td></tr><tr><td>6</td><td>Combate</td></tr></tbody></table><p>Donde se encuentran, los personajes tienen acceso a un terminal de comunicaciones de la nave que les da acceso a la siguiente información:</p><p>Una cuenta atrás indica que los reactores de la nave están sobrecargados y van a explotar en menos de 15 minutos.</p><p>La IAR de la nave ya no responde.</p><p>Un mapa de la nave.</p><p>Di a tus jugadores que cada uno tiene derecho a ir a registrar <em>una sección</em> de la nave antes de escapar hacia la lanzadera de evacuación. Muéstrales el plano siguiente:</p><img class=\"eo-mapa\" src=\"systems/enlaoscuridad/assets/maps/aurora-abrupta.webp\" alt=\"Aurora abrupta\"/><h3>Leyenda</h3><p><strong class=\"eo-term\">1. Puente principal</strong></p><p><strong class=\"eo-term\">2. Laboratorio de investigación</strong></p><p><strong class=\"eo-term\">3. Armería</strong></p><p><strong class=\"eo-term\">4. Enfermería</strong></p><p><strong class=\"eo-term\">5. Sala de reuniones</strong></p><p><strong class=\"eo-term\">6. Almacén de fundas</strong></p><p><strong class=\"eo-term\">7. Sala de descanso</strong></p><p><strong class=\"eo-term\">8. Puesto de defensa norte</strong></p><p><strong class=\"eo-term\">9. Puesto de defensa sur</strong></p><p><strong class=\"eo-term\">10. Lanzadera de evacuación</strong></p><p><strong class=\"eo-term\">11. Lanzadera de evacuación</strong></p><p><strong class=\"eo-term\">12. Lanzadera de evacuación</strong></p><p><strong class=\"eo-term\">13. Lanzadera de evacuación</strong></p><p><strong class=\"eo-term\">14. Sala del reactor</strong></p><p>Esto es lo que podrán descubrir en cada sección:</p><h3>Puente principal</h3><p>La Aurora abrupta estaba en el camino de vuelta antes de ser saboteada.</p><p>Toda la tripulación fue puesta a dormir para la aceleración del regreso.</p><p>El capitán dio autorización para que las nanofábricas de la nave creasen alcohol “para festejar el descubrimiento del profesor Gao”. El resto del diario de a bordo ha sido borrado.</p><p>Los sensores de la nave indican que el asteroide Saraswati ha sido destruido (y la Aurora abrupta ha utilizado sus armas).</p><h3>Sala de reuniones</h3><p>La mayor parte de los datos han sido borrados. Entre los que quedan está la decisión de hacer público el descubrimiento del profesor Gao una vez llegados a la estación Lakshmi.</p><p>La piedra de Saraswati quedará precintada durante el viaje de vuelta.</p><h3>Armería</h3><p>Falta un arma de mano.</p><p>Un personaje puede transportar un máximo de cinco objetos. Solo un personaje que posea una funda de combate puede utilizar las armas de fuego que se encuentran en la armería: pistola <strong>(2 heridas)</strong> y fusil de asalto <strong>(3 heridas)</strong>. Su sistema de reconocimiento de ADN impide que funcionen con cualquier otro tipo de funda.</p><p>Los siguientes objetos son de libre acceso: trajes de trabajo verde oliva de tejido balístico (+1 de protección) y cuchillos de combate <strong>(2 heridas)</strong>.</p><h3>Laboratorio de investigación</h3><p>Se aprecia claramente que el laboratorio ha sido el lugar de celebración de una fiesta.</p><p>Las memorias del sistema de información del laboratorio han sido vaciadas.</p><p>Un PJ que intente piratear el sistema podrá encontrar un fragmento de comunicación en un lenguaje totalmente desconocido. Podrá ser descifrado una vez que se recupere la piedra de Saraswati.</p><h3>Enfermería</h3><p>El diario de la enfermería indica que todas las personas que regresaron de la expedición en Saraswati gozan de una salud perfecta. No se ha detectado ningún parásito (los PJ habrán participado en la expedición si son xenoarqueólogos, agentes de asuntos culturales, miembros del Cuerpo Diplomático o de la Organización Global de la Salud).</p><p>Un PJ puede encontrar botiquines de emergencia destinados a los marines de la nave (curan 1 herida). Un PJ puede llevar hasta cuatro botiquines.</p><h3>Almacén de fundas</h3><p>En el suelo yacen tantos cuerpos vestidos con ropas de trabajo como el número de PJ. Se trata de las fundas que estaban previstas para ellos (el personaje que hace este descubrimiento gana 1 punto de estrés). Sus pilas corticales han sido destruidas. Las fundas restantes están intactas, pero es imposible descargar a alguien en el tiempo disponible.</p><p>Tras consultar el sistema de información del compartimento de almacenamiento, los PJ pueden descubrir que en total ha habido tantos enfundados como número de PJ más uno. El enfundado adicional se ha hecho en una funda de combate.</p><p>Si piratean el sistema de información del compartimento de almacenamiento, los PJ pueden descubrir que ya ha sido pirateado y que la mayor parte de las medidas de seguridad han sido desactivadas, principalmente las que impedían el enfundado de una misma consciencia en varios cuerpos.</p><h3>Lanzadera de evacuación</h3><p>Todas las lanzaderas han sido saboteadas. Es posible repararlas para que al menos puedan eyectarse, pero quedarán a la deriva. Si todos los PJ han visitado una sección de la nave antes de subir a una lanzadera de evacuación, no tendrán tiempo de proceder a las reparaciones. La lanzadera será eyectada por la explosión y gravemente dañada (pierde oxígeno). Los PJ solo podrán contar con el aire presente en sus trajes. Hay quince trajes en cada lanzadera. Cada traje tiene una autonomía de oxígeno de diez horas.</p><h3>Lanzadera que falta</h3><p>Una persona ha abandonado la nave hace una hora. Un PJ que intente piratear el sistema de seguridad puede descubrir la identidad de la persona que ha abandonado la nave: se trata de la asistente del profesor Ruben Gao, Lillian Gill.</p><p>Una vez hechas sus investigaciones, los PJ evacuan la nave justo antes de que explote. Ahora están a bordo de una lanzadera en mejor o peor estado (ver la sección <strong>Lanzadera de evacuación</strong>) y a la deriva en el espacio…</p></div>",
+        "format": 1
+      },
+      "sort": 119500,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!journal.pages!ngedTtpz4WhbXS6x.ooU3QlpcvbgMkeVp"
+    },
+    {
+      "_id": "DF3hTTd8ODHf76jZ",
+      "name": "2. Mal día",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "content": "<div class=\"eo-manual\"><h2>2. Mal día</h2><p>Si los PJ intentan reparar su lanzadera (para ello es necesario que alguno de los PJ posea habilidades que lo permitan: Mecánico, Ingeniero, Piloto, etc.) y lo consiguen, tendrán una potencia mínima que podrá llevarles hasta la estación Lakshmi en un mes.</p><p>Si un PJ vigila los escáneres de la lanzadera, detectará lo que parece un rompehielos (una nave encargada de transportar bloques de hielo), llamada Convergencia de metal, acercarse a los restos de la Aurora abrupta. Si los PJ intentan contactar, no tendrán respuesta inmediatamente. Finalmente, se oirá una voz femenina: <em>“Muy bien, poneos cómodos, vamos a buscaros”.</em></p><p><strong class=\"eo-term\">LA TRIPULACIÓN DE LA CONVERGENCIA DE METAL</strong></p><p><strong class=\"eo-term\">Anton Veridian, capitán</strong></p><p>Anton ha pasado todas sus vidas (esta es su tercera funda) en la marina mercante. Los reenfundados son caros y Anton sueña con que, un día, pueda pagarse su propio asteroide privado. Nunca ha dudado en hacer contrabando o actuar como carroñero para aumentar sus ganancias.</p><p><em>Protección:</em> 1</p><p><em>Armamento:</em> pistola <strong>(2 heridas)</strong></p><p><em>Funda:</em> funda de trabajo</p><p><strong class=\"eo-term\">Konoko Shiro, ingeniera/mecánica</strong></p><p>Konoko, antaño miembro del Cuerpo Diplomático, es una chica dura a la que no le gusta mucho que la amenacen o la traten como una idiota. En caso de confrontación física no dudará en matar, si es preciso, para salvar su vida o las de sus compañeros.</p><p><em>Protección:</em> 1</p><p><em>Armamento:</em> cuchillo de combate <strong>(2 heridas)</strong></p><p><em>Funda:</em> funda de trabajo</p><p><strong class=\"eo-term\">Basil Topher, explotación minera</strong></p><p>Basil es un antiguo xenoarqueólogo fracasado que fue pillado con las manos en la masa mientras hacía contrabando de artefactos extraterrestres. La Universidad Terrestre de Xenoarqueología lo inhabilitó inmediatamente. Ha mantenido sus contactos en el mundo del contrabandismo y, como Anton, sueña con poder financiar un día su propio proyecto: una expedición xenoarqueológica que le permita vengarse de la universidad.</p><p><em>Protección:</em> 0</p><p><em>Armamento:</em> ninguno (no peleará)</p><p><em>Funda:</em> funda de origen</p><p><strong class=\"eo-term\">Fleur, oficial de comunicaciones</strong></p><p>Hacker en sus ratos libres, Fleur está todavía en su primera vida y ha gastado sus primeros beneficios en la compra de una funda deportiva. Quiere visitar todas las colonias humanas antes de establecerse. Es curiosa, amigable y reacciona muy mal a las amenazas y a la violencia: se cierra completamente y no se expresa más que con monosílabos.</p><p><em>Protección:</em> 1</p><p><em>Armamento:</em> manos desnudas <strong>(1 herida)</strong></p><p><em>Funda:</em> funda deportiva</p><p>El desarrollo de esta parte del escenario dependerá de la actitud de los PJ. Aunque se mezclan en asuntos turbios, Anton y sus compañeros no son asesinos o matones. Aprecian la discreción y están siempre dispuestos a hacer un favor si hay algunos créditos de por medio…</p><p>Por el momento, el objetivo de la tripulación de la Convergencia de metal es recuperar piezas de la Aurora abrupta. Luego, pondrán rumbo a la estación Lakshmi.</p><h3>Noticias de última hora</h3><p>Mientras se aproximan a la estación Lakshmi, Fleur se enchufa a una de las cadenas de información disponibles. El asunto de portada es la destrucción de la Aurora abrupta.</p><p><em>“Ya no hay ninguna duda de que esta tragedia es el resultado de un acto terrorista llevado a cabo por los siguientes individuos</em> [se insertan las caras de las fundas de origen de los PJ, seguidas por un vídeo mostrando las fundas destinadas a los PJ saboteando la nave y reivindicando su acto en nombre de la Facción por la salvaguarda de la humanidad: <em>“Continuar vuestras investigaciones sobre esta raza impía llevará a la humanidad a su perdición”</em>]<em>. La única superviviente de la expedición, la asistente del profesor Gao, Lillian Gill nos relata su calvario”.</em></p><p>Al estar en fundas diferentes, nadie puede sospechar las verdaderas identidades de los PJ. Sin embargo, el ADN de sus fundas corresponde al de miembros de la tripulación de la Aurora abrupta que hoy están oficialmente muertos.</p><p>Queda en manos de los jugadores el definir un plan de acción…</p></div>",
+        "format": 1
+      },
+      "sort": 200,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!journal.pages!ngedTtpz4WhbXS6x.DF3hTTd8ODHf76jZ"
+    },
+    {
+      "_id": "UtTdaYAuk3q75oFL",
+      "name": "3. Recuerdos dolorosos",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "content": "<div class=\"eo-manual\"><h2>3. Recuerdos dolorosos</h2><p>Independientemente de lo ocurrido hasta ahora, el siguiente paso lógico de los PJ será poner rumbo a la estación espacial Lakshmi. De todas maneras, la Convergencia de metal debe reabastecerse y no puede ir mucho más lejos.</p><p>La única persona que puede aportar respuestas a las preguntas de los PJ no es otra que Lillian Gill, pero conseguir acercarse a ella va a ser otro asunto…</p><h3>Lillian Gill</h3><p>Esta es la información que los PJ pueden obtener sobre su objetivo:</p><p>Se convirtió en la asistente de Ruben Gao hace dos años. Encontrar rastro de ella antes de esto es imposible; no se encuentra más que una biografía en la red de la universidad de xenoarqueología y una tirada de piratear con éxito indicará que la página ha sido alterada.</p><p>Lillian Gill se encuentra en alguna parte del barrio residencial corporativo de la estación.</p><p>La última persona que contactó con ella es un periodista de la cadena de información de la estación, Roland Chen.</p><p>Una nave corporativa, la Prudencia inalterable, se ha ofrecido a llevar a Lillian Gill a la Tierra. Si los PJ escarban en esta pista, descubrirán que la Prudencia inalterable está allí para la firma de nuevos tratados comerciales. El contenido de estos tratados es desconocido y la nave es una de las joyas de la flota de la Qing Nia Coms, una corporación especializada en telecomunicaciones. Parece extraño enviar una nave así a la región.</p><p>La partida de Lillian Gill está prevista en un día.</p><h3>La estación Lakshmi</h3><p>Esto es lo que los PJ saben sobre la estación:</p><p>Se trata de un hábitat de tipo cilindro de O’Neill.</p><p>Se construyó hace 50 años a fin de explotar los recursos de materias primas del sistema local.</p><p>Fue financiada al 100% por las corporaciones. Sin embargo, hay una oficina de las Naciones Unidas en ella.</p><p>Cuenta con 5 millones de habitantes.</p><h3>El lado oscuro de la estación</h3><p>Esto es lo que la tripulación de la Convergencia de metal sabe acerca de la estación. Evidentemente, no compartirán la información si los jugadores se han comportado como imbéciles:</p><p>La delincuencia a bordo de la estación está controlada por los yakuzas. Su <em>oyabun</em> (jefe) es Tanaka Oshima.</p><p>Una compañía privada, fácilmente sobornable, garantiza la seguridad en la estación. Su nombre es Cerberus Inc.</p><p>Varios rincones de la estación escapan a la vigilancia de Cerberus Inc.</p><h2>La estación Lakshmi</h2><img class=\"eo-mapa\" src=\"systems/enlaoscuridad/assets/maps/estacion-lakshmi.webp\" alt=\"Estación Lakshmi\"/><h3>Leyenda</h3><p><strong class=\"eo-term\">1. Procesamiento de residuos</strong></p><p><strong class=\"eo-term\">2. Barrio residencial corporativo</strong></p><p><strong class=\"eo-term\">3. Reserva de agua</strong></p><p><strong class=\"eo-term\">4. Motor de rotación</strong></p><p><strong class=\"eo-term\">5. Centro de mando</strong></p><p><strong class=\"eo-term\">6. Refinería</strong></p><p><strong class=\"eo-term\">7. Barrio de alojamientos</strong></p><p><strong class=\"eo-term\">8. Muelles</strong></p><h3>Lillian Gill II</h3><p>Su apartamento del barrio corporativo está custodiado por dos guardias de Cerberus Inc. que la llevarán hasta el muelle a fin de que suba a bordo de la Prudencia inalterable.</p><p><strong class=\"eo-term\">Guardia corporativo</strong></p><p><em>Protección:</em> 1</p><p><em>Armamento:</em> pistola <strong>(2 heridas)</strong> <em>Funda:</em> funda de origen</p><p><strong class=\"eo-term\">Lillian Gill, agente corporativa</strong></p><p><em>Protección:</em> 1</p><p><em>Armamento:</em> manos desnudas <strong>(1 herida)</strong> <em>Funda:</em> funda de combate</p><p>Como ocurre con la segunda parte del escenario, esta parte es bastante abierta: los PJ deben llegar hasta Lillian Gill, pero la forma de conseguirlo no está definida a priori. Escucha todo lo que tus jugadores te digan y evita decirles “no” a cada momento. Déjalos elaborar los planes que deseen, simplemente deben hacer frente a las siguientes dificultades:</p><p>Solo disponen de 24 horas.</p><p>No tienen ningún crédito (pueden alimentarse y alojarse porque se trata de servicios gratuitos, pero eso es todo).</p><p>La oficina local de Naciones Unidas podría estar inclinada a creerles, pero va a necesitar pruebas para hacer frente a las corporaciones. No son más que cinco trabajadores y dos guardias del Cuerpo Diplomático.</p></div>",
+        "format": 1
+      },
+      "sort": 300,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!journal.pages!ngedTtpz4WhbXS6x.UtTdaYAuk3q75oFL"
+    },
+    {
+      "_id": "obxFCmTpnZkGZOwh",
+      "name": "Conclusión",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "content": "<div class=\"eo-manual\"><h2>Conclusión</h2><p>Si los PJ llegan a capturar a Lillian Gill, ella hará lo que pueda para convencerles de que la dejen en paz y les prometerá todo tipo de cosas a tal fin. Sin embargo, Lillian no es más que un agente corporativo (ciertamente muy dotada) que no tiene, de ningún modo, el poder para tomar ese tipo de decisiones. Cuenta con cumplir su misión, es decir, eliminar a todos los posibles testigos de la expedición.</p><h3>¿Qué se ha encontrado en la expedición?</h3><p><em>“El equivalente a una piedra de Rosetta, el medio de descifrar el len guaje utilizado en todas las ruinas xenos que hemos encontrado. La lancé desde mi lanzadera de evacuación; una lanzadera de la Pruden cia inalterable ya la ha recuperado”.</em></p><h3>¿Por qué ocultarlo?</h3><p><em>“Las Naciones Unidas pueden exigir que se les entregue todo descu brimiento xenoarqueológico. Mis patrocinadores no están dispuestos a que eso ocurra con un descubrimiento de este tipo”.</em></p><h3>¡Has matado a todas esas personas!</h3><p><em>“¡Venga ya, nadie ha muerto! Las copias de seguridad de todas esas per sonas han sido descargadas en sus fundas de origen; están todos bien”.</em></p><h3>¿Por qué nosotros?</h3><p><em>“Puede que os cueste creerlo, pero elegí completamente al azar. Tenéis que comprender que no es nada personal”.</em></p><h3>¿Cómo recuperamos nuestras identidades?</h3><p><em>“Encontraremos otros culpables. Haremos creer que hemos podido recuperar una parte del diario de a bordo y vosotros seréis exculpa dos. No quedará más que descargar vuestras copias de seguridad y destruir estas fundas. Así, no tendréis ningún recuerdo de este tris te asunto. Incluso podemos pensar en un pequeño regalo corporativo como prima”.</em></p><h3>Las posibles soluciones</h3><p>La solución más simple sería avisar a la oficina local de Naciones Unidas, que alertará inmediatamente al Comité 1540. Sin embargo, necesitarán pruebas para que los tomen en serio; una grabación del testimonio de Lillian Gill sería esencial.</p><p>A continuación, Naciones Unidas negociará con las corporaciones. Si estas últimas entregan su descubrimiento a la ONU, el público general nunca tendrá conocimiento del papel de las corporaciones en este asunto. Esa no es una buena noticia para los PJ: la tesis del atentado se mantendrá porque proporciona al público una explicación perfectamente plausible a la vez que preserva la imagen de las corporaciones. Puedes aprovechar para proponer a los PJ integrarse en el comité 1540 con nuevas identidades.</p><p>Salir de esta situación sin recurrir a Naciones Unidas es complicado, pero no imposible. Los jugadores pueden mezclarse con los yakuzas (lo que podría tener consecuencias desagradables una vez que hayan dejado de ser útiles) o filtrar lo que saben a la prensa, lo que será la mejor solución si quieren limpiar sus nombres. Eso provocará una crisis mayor entre las corporaciones y la ONU. Las corporaciones denunciarán rápidamente que existe un pequeño grupúsculo actuando en secreto al que condenarán inmediatamente.</p><p>Los PJ que se acuerden, tal vez puedan acceder a la traducción de la señal emitida por el asteroide Saraswati: <em>“Especie 5A salida de la zona de cuarentena. Peligro. Especie 5A salida de la zona de cuarentena”.</em></p></div>",
+        "format": 1
+      },
+      "sort": 400,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!journal.pages!ngedTtpz4WhbXS6x.obxFCmTpnZkGZOwh"
+    },
+    {
+      "_id": "MwliS65MMhyU5RuO",
+      "name": "Plano: Aurora abrupta",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "src": "systems/enlaoscuridad/assets/maps/aurora-abrupta.webp",
+      "image": {
+        "caption": "La Aurora abrupta (Centinela). Cartografía: Adrián Diez."
+      },
+      "sort": 900,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!journal.pages!ngedTtpz4WhbXS6x.MwliS65MMhyU5RuO"
+    },
+    {
+      "_id": "56t7tnIdHI33Dvi9",
+      "name": "Plano: estación Lakshmi",
+      "type": "image",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "src": "systems/enlaoscuridad/assets/maps/estacion-lakshmi.webp",
+      "image": {
+        "caption": "La estación Lakshmi (Centinela). Cartografía: Adrián Diez."
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!journal.pages!ngedTtpz4WhbXS6x.56t7tnIdHI33Dvi9"
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  },
+  "categories": []
+}

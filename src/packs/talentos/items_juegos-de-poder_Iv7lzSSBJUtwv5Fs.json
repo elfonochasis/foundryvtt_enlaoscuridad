@@ -1,0 +1,29 @@
+{
+  "_id": "Iv7lzSSBJUtwv5Fs",
+  "_key": "!items!Iv7lzSSBJUtwv5Fs",
+  "name": "Juegos de poder",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-juegos-poder.svg",
+  "system": {
+    "descripcion": "<p>El personaje comprende rápidamente los juegos de poder que se traman en una pequeña comunidad: quién la dirige, quiénes son los oponentes potenciales y a quién hay que dirigirse para obtener la mejor información.</p>",
+    "fuente": "Origen: Colonia minera",
+    "tipo": "origen",
+    "clave": "",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "PAvwpU9I2TVApdpZ",
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

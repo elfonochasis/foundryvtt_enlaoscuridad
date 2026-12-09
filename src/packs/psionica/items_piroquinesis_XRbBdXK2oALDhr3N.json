@@ -1,0 +1,27 @@
+{
+  "_id": "XRbBdXK2oALDhr3N",
+  "_key": "!items!XRbBdXK2oALDhr3N",
+  "name": "Piroquinesis",
+  "type": "poder",
+  "img": "systems/enlaoscuridad/assets/icons/items/p-piroquinesis.svg",
+  "system": {
+    "descripcion": "<p>El psiónico es capaz de manipular y amplificar un fuego existente (pero no crearlo). Este fuego puede infligir de 1 a 3 heridas según su tamaño.</p><p>El usuario de poderes psiónicos hace una tirada de DETERMINACIÓN. Con un resultado de 7-9, encaja 1 herida y, con un 6 o menos, encaja 2 heridas y no puede volver a utilizar sus poderes durante 24 horas.</p><p>Una persona que tiene poderes psiónicos los pierde cuando cambia de funda corporal.</p>",
+    "fuente": "En la oscuridad, Apéndice 3",
+    "heridasMin": 1,
+    "heridasMax": 3
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

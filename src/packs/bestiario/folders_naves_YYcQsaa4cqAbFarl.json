@@ -1,0 +1,19 @@
+{
+  "_id": "YYcQsaa4cqAbFarl",
+  "_key": "!folders!YYcQsaa4cqAbFarl",
+  "name": "Naves",
+  "type": "Actor",
+  "sorting": "a",
+  "folder": null,
+  "sort": 3,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

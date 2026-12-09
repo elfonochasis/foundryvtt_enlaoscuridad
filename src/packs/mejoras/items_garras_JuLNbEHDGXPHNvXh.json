@@ -1,0 +1,29 @@
+{
+  "_id": "JuLNbEHDGXPHNvXh",
+  "_key": "!items!JuLNbEHDGXPHNvXh",
+  "name": "Garras",
+  "type": "mejora",
+  "img": "systems/enlaoscuridad/assets/icons/items/m-garras.svg",
+  "system": {
+    "descripcion": "<p>Estas garras retráctiles infligen 2 heridas.</p><p><em>El acceso a este tipo de mejoras está normalmente reservado a los Cuerpos Diplomáticos. En el mercado negro ya es otra historia.</em></p><p><em>La mayor parte de las veces, los efectos de una mejora están claramente definidos, pero si crees que puede aportar un bonificador a una tirada de dados, este siempre será +1.</em></p>",
+    "fuente": "En la oscuridad, pág. 25-26",
+    "categoria": "combate",
+    "clave": "",
+    "heridas": 2,
+    "fundaId": ""
+  },
+  "effects": [],
+  "folder": "GRkrprdx1KvnCCv1",
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

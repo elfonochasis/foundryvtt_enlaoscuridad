@@ -1,0 +1,85 @@
+{
+  "_id": "Mwj5dYU0iiep6xdY",
+  "_key": "!actors!Mwj5dYU0iiep6xdY",
+  "name": "Guardián de ruinas extraterrestres",
+  "type": "pnj",
+  "img": "systems/enlaoscuridad/assets/icons/items/n-guardian.svg",
+  "system": {
+    "proteccion": 3,
+    "armamento": "cualquier parte del cuerpo del guardián puede transformarse en un arma según las necesidades de la situación e infligir de 1 a 5 heridas",
+    "funda": "",
+    "heridas": {
+      "value": 0,
+      "temporales": 0,
+      "max": 4
+    },
+    "estres": {
+      "value": 0,
+      "max": 5
+    },
+    "descripcion": "<p><strong>Protección:</strong> 3</p><p><strong>Armamento:</strong> cualquier parte del cuerpo del guardián puede transformarse en un arma según las necesidades de la situación e infligir de 1 a 5 heridas</p><p>El Director de Juego puede explotar este tipo de PNJ de varias maneras. El enfoque clásico consiste en hacer de él un arma olvidada de un antiguo conflicto que, una vez despertada, se dedica a exterminar a todos aquellos que se encuentran en las proximidades: divertido, pero un poco previsible. También puede estar abierto a la conversación (incluso si no comprende a los personajes). Un descubrimiento así corre el riesgo de suscitar muchas codicias y nadie sabe cómo va a reaccionar el guardián si alguien se mete con sus nuevos amigos.</p><p><em>Cuando un grupo de PNJ ataque a los personajes, no utilices más que las protecciones o armas más representadas en el grupo; no tiene sentido considerar a cada miembro del grupo individualmente.</em></p>",
+    "notas": ""
+  },
+  "items": [
+    {
+      "_id": "Scmnt7yRmgM6uZ6L",
+      "name": "Transformación en arma (1 a 5 heridas)",
+      "type": "arma",
+      "img": "systems/enlaoscuridad/assets/icons/items/n-guardian.svg",
+      "system": {
+        "descripcion": "",
+        "fuente": "",
+        "heridas": 1,
+        "temporales": false,
+        "soloFundaCombate": false,
+        "coste": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!actors.items!Mwj5dYU0iiep6xdY.Scmnt7yRmgM6uZ6L"
+    }
+  ],
+  "effects": [],
+  "folder": "JtFyvbWtC94sURfq",
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Guardián de ruinas extraterrestres",
+    "img": "systems/enlaoscuridad/assets/icons/items/n-guardian.svg",
+    "texture": {
+      "src": "systems/enlaoscuridad/assets/icons/items/n-guardian.svg"
+    },
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 30,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "heridas"
+    },
+    "bar2": {
+      "attribute": "estres"
+    }
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

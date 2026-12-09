@@ -1,0 +1,30 @@
+{
+  "_id": "wmLlfZ6mok2bH3nj",
+  "_key": "!items!wmLlfZ6mok2bH3nj",
+  "name": "Medios de comunicación",
+  "type": "formacion",
+  "img": "systems/enlaoscuridad/assets/icons/items/f-medios.svg",
+  "system": {
+    "descripcion": "<p>Periodista independiente, artista adorado o maldito, creador de recuerdos, compositor… Para el público eres un proveedor de información, de distracciones o de sueños; a veces, los tres a la vez.</p><p><strong>Especialidades: Propaganda y una especialidad artística.</strong></p><p><em>La formación dotará al personaje de dos especialidades. Una especialidad aporta un bonificador de +2 a una tirada de atributo cuando está relacionada con la acción en curso. Si lo desea, el jugador también puede describir un contacto que tenga en la organización.</em></p>",
+    "fuente": "En la oscuridad, pág. 13-16",
+    "especialidades": [
+      "Propaganda"
+    ],
+    "libres": 1,
+    "sugerencias": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

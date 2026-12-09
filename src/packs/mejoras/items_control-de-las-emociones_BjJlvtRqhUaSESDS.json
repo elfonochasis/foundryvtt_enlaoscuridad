@@ -1,0 +1,29 @@
+{
+  "_id": "BjJlvtRqhUaSESDS",
+  "_key": "!items!BjJlvtRqhUaSESDS",
+  "name": "Control de las emociones",
+  "type": "mejora",
+  "img": "systems/enlaoscuridad/assets/icons/items/m-emociones.svg",
+  "system": {
+    "descripcion": "<p>Nunca dejas entrever tus emociones.</p><p><em>La mayor parte de las veces, los efectos de una mejora están claramente definidos, pero si crees que puede aportar un bonificador a una tirada de dados, este siempre será +1.</em></p>",
+    "fuente": "En la oscuridad, pág. 25-26",
+    "categoria": "neurologica",
+    "clave": "",
+    "heridas": 0,
+    "fundaId": ""
+  },
+  "effects": [],
+  "folder": "9E041jUStpioCMf5",
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

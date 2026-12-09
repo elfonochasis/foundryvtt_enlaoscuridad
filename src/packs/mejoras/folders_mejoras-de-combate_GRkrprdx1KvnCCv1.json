@@ -1,0 +1,19 @@
+{
+  "_id": "GRkrprdx1KvnCCv1",
+  "_key": "!folders!GRkrprdx1KvnCCv1",
+  "name": "Mejoras de combate",
+  "type": "Item",
+  "sorting": "a",
+  "folder": null,
+  "sort": 0,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

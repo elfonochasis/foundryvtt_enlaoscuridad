@@ -1,0 +1,29 @@
+{
+  "_id": "bKnNrBU8gSyNsJd1",
+  "_key": "!items!bKnNrBU8gSyNsJd1",
+  "name": "Burbuja de supervivencia",
+  "type": "equipo",
+  "img": "systems/enlaoscuridad/assets/icons/items/e-burbuja.svg",
+  "system": {
+    "descripcion": "<p>Para utilizar en el espacio, emisor de señal de emergencia incluido. Coste: estándar.</p>",
+    "fuente": "En la oscuridad, pág. 18-23",
+    "cantidad": 1,
+    "coste": "estandar",
+    "botiquin": false,
+    "cura": 0
+  },
+  "effects": [],
+  "folder": "0BRKDF3bDWNDV7sJ",
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

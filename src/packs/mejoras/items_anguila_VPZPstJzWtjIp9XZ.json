@@ -1,0 +1,29 @@
+{
+  "_id": "VPZPstJzWtjIp9XZ",
+  "_key": "!items!VPZPstJzWtjIp9XZ",
+  "name": "Anguila",
+  "type": "mejora",
+  "img": "systems/enlaoscuridad/assets/icons/items/m-anguila.svg",
+  "system": {
+    "descripcion": "<p>La funda puede generar una descarga eléctrica que inflige 2 heridas. La mayoría de los equipos electrónicos están protegidos contra las sobrecargas, pero para abrir una puerta de ascensor en caso de emergencia…</p><p><em>La mayor parte de las veces, los efectos de una mejora están claramente definidos, pero si crees que puede aportar un bonificador a una tirada de dados, este siempre será +1.</em></p>",
+    "fuente": "En la oscuridad, pág. 25-26",
+    "categoria": "fisica",
+    "clave": "",
+    "heridas": 2,
+    "fundaId": ""
+  },
+  "effects": [],
+  "folder": "25MXJAYNnUgppIvr",
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

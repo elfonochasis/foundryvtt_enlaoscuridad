@@ -1,0 +1,351 @@
+{
+  "_id": "OyhcVicuAJQ7cLDb",
+  "_key": "!tables!OyhcVicuAJQ7cLDb",
+  "name": "Corporaciones",
+  "img": "systems/enlaoscuridad/assets/icons/items/credito.svg",
+  "description": "Varios nombres de corporaciones y su ámbito de actividad.",
+  "results": [
+    {
+      "_id": "GFSt5ckDnHAHv69t",
+      "type": "text",
+      "name": "Hauser labs (farmacéutica)",
+      "description": "Hauser labs (farmacéutica)",
+      "text": "Hauser labs (farmacéutica)",
+      "img": "systems/enlaoscuridad/assets/icons/items/credito.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!OyhcVicuAJQ7cLDb.GFSt5ckDnHAHv69t"
+    },
+    {
+      "_id": "NsEDPUiI13aBFXdM",
+      "type": "text",
+      "name": "Qing Niao Coms (telecomunicaciones)",
+      "description": "Qing Niao Coms (telecomunicaciones)",
+      "text": "Qing Niao Coms (telecomunicaciones)",
+      "img": "systems/enlaoscuridad/assets/icons/items/credito.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!OyhcVicuAJQ7cLDb.NsEDPUiI13aBFXdM"
+    },
+    {
+      "_id": "Tct9KhhQ5ClMB3o5",
+      "type": "text",
+      "name": "Kuiper Logistics (logística)",
+      "description": "Kuiper Logistics (logística)",
+      "text": "Kuiper Logistics (logística)",
+      "img": "systems/enlaoscuridad/assets/icons/items/credito.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!OyhcVicuAJQ7cLDb.Tct9KhhQ5ClMB3o5"
+    },
+    {
+      "_id": "zsXzV46v9ikasmdO",
+      "type": "text",
+      "name": "Janus (seguros)",
+      "description": "Janus (seguros)",
+      "text": "Janus (seguros)",
+      "img": "systems/enlaoscuridad/assets/icons/items/credito.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!OyhcVicuAJQ7cLDb.zsXzV46v9ikasmdO"
+    },
+    {
+      "_id": "fr8I4NXPzHkgwr0R",
+      "type": "text",
+      "name": "New Life (fundas)",
+      "description": "New Life (fundas)",
+      "text": "New Life (fundas)",
+      "img": "systems/enlaoscuridad/assets/icons/items/credito.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!OyhcVicuAJQ7cLDb.fr8I4NXPzHkgwr0R"
+    },
+    {
+      "_id": "xmpd6eegHmi1Dugk",
+      "type": "text",
+      "name": "Sanspace (farmacéutica)",
+      "description": "Sanspace (farmacéutica)",
+      "text": "Sanspace (farmacéutica)",
+      "img": "systems/enlaoscuridad/assets/icons/items/credito.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!OyhcVicuAJQ7cLDb.xmpd6eegHmi1Dugk"
+    },
+    {
+      "_id": "yINrFZmqEaSBibsp",
+      "type": "text",
+      "name": "Blue Planet (agua)",
+      "description": "Blue Planet (agua)",
+      "text": "Blue Planet (agua)",
+      "img": "systems/enlaoscuridad/assets/icons/items/credito.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!OyhcVicuAJQ7cLDb.yINrFZmqEaSBibsp"
+    },
+    {
+      "_id": "xhYA1sbtkwRLlblP",
+      "type": "text",
+      "name": "Pure Inc. (agua)",
+      "description": "Pure Inc. (agua)",
+      "text": "Pure Inc. (agua)",
+      "img": "systems/enlaoscuridad/assets/icons/items/credito.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!OyhcVicuAJQ7cLDb.xhYA1sbtkwRLlblP"
+    },
+    {
+      "_id": "jYvWJLkhZdh51HQF",
+      "type": "text",
+      "name": "Deep Space Coms (telecomunicaciones)",
+      "description": "Deep Space Coms (telecomunicaciones)",
+      "text": "Deep Space Coms (telecomunicaciones)",
+      "img": "systems/enlaoscuridad/assets/icons/items/credito.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!OyhcVicuAJQ7cLDb.jYvWJLkhZdh51HQF"
+    },
+    {
+      "_id": "XKkCKZeC1nTVlSzz",
+      "type": "text",
+      "name": "Renaissance (fundas)",
+      "description": "Renaissance (fundas)",
+      "text": "Renaissance (fundas)",
+      "img": "systems/enlaoscuridad/assets/icons/items/credito.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!OyhcVicuAJQ7cLDb.XKkCKZeC1nTVlSzz"
+    },
+    {
+      "_id": "NjTqBIQHCiGHuZhb",
+      "type": "text",
+      "name": "Gencore (explotación minera)",
+      "description": "Gencore (explotación minera)",
+      "text": "Gencore (explotación minera)",
+      "img": "systems/enlaoscuridad/assets/icons/items/credito.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!OyhcVicuAJQ7cLDb.NjTqBIQHCiGHuZhb"
+    },
+    {
+      "_id": "0UqUMJV6rX0LmA2h",
+      "type": "text",
+      "name": "Delta Space Ways (transporte)",
+      "description": "Delta Space Ways (transporte)",
+      "text": "Delta Space Ways (transporte)",
+      "img": "systems/enlaoscuridad/assets/icons/items/credito.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!OyhcVicuAJQ7cLDb.0UqUMJV6rX0LmA2h"
+    },
+    {
+      "_id": "dBxsIgKTXaK2kfsp",
+      "type": "text",
+      "name": "Andersen Worlds (entretenimiento)",
+      "description": "Andersen Worlds (entretenimiento)",
+      "text": "Andersen Worlds (entretenimiento)",
+      "img": "systems/enlaoscuridad/assets/icons/items/credito.svg",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!OyhcVicuAJQ7cLDb.dBxsIgKTXaK2kfsp"
+    },
+    {
+      "_id": "IZenZkdYQhVLkcCA",
+      "type": "text",
+      "name": "Mendez Group (agricultura)",
+      "description": "Mendez Group (agricultura)",
+      "text": "Mendez Group (agricultura)",
+      "img": "systems/enlaoscuridad/assets/icons/items/credito.svg",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!OyhcVicuAJQ7cLDb.IZenZkdYQhVLkcCA"
+    }
+  ],
+  "formula": "1d14",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "enlaoscuridad": {
+      "id": "corporacion"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "iMBHBSELUTvSNf1s",
+  "_key": "!items!iMBHBSELUTvSNf1s",
+  "name": "Cadete",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-cadete.svg",
+  "system": {
+    "descripcion": "<p>El personaje ha viajado de cuartel en cuartel durante su juventud. Con una tirada de MEMORIA con éxito puede encontrar un contacto perteneciente al Cuerpo Diplomático en la mayor parte de las colonias humanas. Si la tirada fracasa, la persona en cuestión le detesta.</p>",
+    "fuente": "Origen: Tradición militar",
+    "tipo": "origen",
+    "clave": "",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "PAvwpU9I2TVApdpZ",
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

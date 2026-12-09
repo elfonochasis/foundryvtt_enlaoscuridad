@@ -1,0 +1,29 @@
+{
+  "_id": "YeoNn2AiwcrGx0hG",
+  "_key": "!items!YeoNn2AiwcrGx0hG",
+  "name": "Memoria alienígena",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-memoria-alien.svg",
+  "system": {
+    "descripcion": "<p>El personaje es capaz de utilizar con naturalidad los artefactos alienígenas que encuentre (sin embargo, no siempre conoce sus efectos). El PJ deberá haber estado en contacto con un artefacto alienígena al menos una vez antes de tener acceso a este talento.</p><p><em>Cada uno de estos talentos solo puede ser escogido una vez.</em></p>",
+    "fuente": "En la oscuridad, pág. 32-33",
+    "tipo": "experiencia",
+    "clave": "",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "IH4eQgNuR690nmbJ",
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

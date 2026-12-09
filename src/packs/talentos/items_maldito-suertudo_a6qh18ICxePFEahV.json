@@ -1,0 +1,29 @@
+{
+  "_id": "a6qh18ICxePFEahV",
+  "_key": "!items!a6qh18ICxePFEahV",
+  "name": "¡Maldito suertudo!",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-suertudo.svg",
+  "system": {
+    "descripcion": "<p>El jugador puede volver a lanzar los dados (sea cual sea la tirada) una vez por partida.</p><p><em>Cada uno de estos talentos solo puede ser escogido una vez.</em></p>",
+    "fuente": "En la oscuridad, pág. 32-33",
+    "tipo": "experiencia",
+    "clave": "suertudo",
+    "porPartida": true,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "IH4eQgNuR690nmbJ",
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

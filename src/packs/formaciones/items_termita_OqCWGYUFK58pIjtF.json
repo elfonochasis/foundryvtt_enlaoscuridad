@@ -1,0 +1,31 @@
+{
+  "_id": "OqCWGYUFK58pIjtF",
+  "_key": "!items!OqCWGYUFK58pIjtF",
+  "name": "Termita",
+  "type": "formacion",
+  "img": "systems/enlaoscuridad/assets/icons/items/f-termita.svg",
+  "system": {
+    "descripcion": "<p>Los obreros encargados de los trabajos de terraformación reciben el apodo de Termitas. Las condiciones de trabajo son a menudo muy duras, pero te garantizan un lugar destacado en el mundo que estás creando.</p><p><strong>Especialidades: Terraformación y Resistencia.</strong></p><p><em>La formación dotará al personaje de dos especialidades. Una especialidad aporta un bonificador de +2 a una tirada de atributo cuando está relacionada con la acción en curso. Si lo desea, el jugador también puede describir un contacto que tenga en la organización.</em></p>",
+    "fuente": "En la oscuridad, pág. 13-16",
+    "especialidades": [
+      "Terraformación",
+      "Resistencia"
+    ],
+    "libres": 0,
+    "sugerencias": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

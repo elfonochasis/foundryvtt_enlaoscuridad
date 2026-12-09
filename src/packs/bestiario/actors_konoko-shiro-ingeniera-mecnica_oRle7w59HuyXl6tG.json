@@ -1,0 +1,85 @@
+{
+  "_id": "oRle7w59HuyXl6tG",
+  "_key": "!actors!oRle7w59HuyXl6tG",
+  "name": "Konoko Shiro, ingeniera/mecánica",
+  "type": "pnj",
+  "img": "systems/enlaoscuridad/assets/icons/items/n-civil.svg",
+  "system": {
+    "proteccion": 1,
+    "armamento": "cuchillo de combate (2 heridas)",
+    "funda": "funda de trabajo",
+    "heridas": {
+      "value": 0,
+      "temporales": 0,
+      "max": 4
+    },
+    "estres": {
+      "value": 0,
+      "max": 5
+    },
+    "descripcion": "<p><strong>Protección:</strong> 1 · <strong>Armamento:</strong> cuchillo de combate (2 heridas) · <strong>Funda:</strong> funda de trabajo</p><p>Konoko, antaño miembro del Cuerpo Diplomático, es una chica dura a la que no le gusta mucho que la amenacen o la traten como una idiota. En caso de confrontación física no dudará en matar, si es preciso, para salvar su vida o las de sus compañeros.</p>",
+    "notas": ""
+  },
+  "items": [
+    {
+      "_id": "8ZznXqdUK24oBPL7",
+      "name": "Cuchillo de combate",
+      "type": "arma",
+      "img": "systems/enlaoscuridad/assets/icons/items/a-cuchillo.svg",
+      "system": {
+        "descripcion": "",
+        "fuente": "",
+        "heridas": 2,
+        "temporales": false,
+        "soloFundaCombate": false,
+        "coste": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!actors.items!oRle7w59HuyXl6tG.8ZznXqdUK24oBPL7"
+    }
+  ],
+  "effects": [],
+  "folder": "pioq8o2K9Dwkauek",
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Konoko Shiro",
+    "img": "systems/enlaoscuridad/assets/icons/items/n-civil.svg",
+    "texture": {
+      "src": "systems/enlaoscuridad/assets/icons/items/n-civil.svg"
+    },
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 30,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "heridas"
+    },
+    "bar2": {
+      "attribute": "estres"
+    }
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

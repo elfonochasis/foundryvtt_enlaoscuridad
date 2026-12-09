@@ -1,0 +1,28 @@
+{
+  "_id": "WAo6W1HXOONbq8oa",
+  "_key": "!items!WAo6W1HXOONbq8oa",
+  "name": "Coraza de combate",
+  "type": "proteccion",
+  "img": "systems/enlaoscuridad/assets/icons/items/e-coraza.svg",
+  "system": {
+    "descripcion": "<p>Una armadura de combate destinada a las tropas de choque. Completamente aislada y dotada de una radio, un lanzador de cable con garfio y múltiples modos de visión (infrarrojo, nocturno, etc.). Ofrece una protección de 3 puntos. Coste: restringido.</p>",
+    "fuente": "En la oscuridad, pág. 18-23",
+    "valor": 3,
+    "equipada": true,
+    "coste": "restringido"
+  },
+  "effects": [],
+  "folder": "7HTssbL5oIWLSPjM",
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

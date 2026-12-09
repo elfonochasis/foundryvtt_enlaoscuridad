@@ -1,0 +1,29 @@
+{
+  "_id": "XAg8wTlwsdEmVAV8",
+  "_key": "!items!XAg8wTlwsdEmVAV8",
+  "name": "Hueso duro de roer",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-hueso-duro.svg",
+  "system": {
+    "descripcion": "<p>El personaje puede encajar una herida suplementaria.</p><p><em>Cada uno de estos talentos solo puede ser escogido una vez.</em></p>",
+    "fuente": "En la oscuridad, pág. 32-33",
+    "tipo": "experiencia",
+    "clave": "huesoDuro",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "IH4eQgNuR690nmbJ",
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

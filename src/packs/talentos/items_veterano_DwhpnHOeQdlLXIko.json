@@ -1,0 +1,29 @@
+{
+  "_id": "DwhpnHOeQdlLXIko",
+  "_key": "!items!DwhpnHOeQdlLXIko",
+  "name": "Veterano",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-veterano.svg",
+  "system": {
+    "descripcion": "<p>El personaje reduce el número de niveles de estrés recibidos en 1 punto.</p><p><em>Cada uno de estos talentos solo puede ser escogido una vez.</em></p>",
+    "fuente": "En la oscuridad, pág. 32-33",
+    "tipo": "experiencia",
+    "clave": "veterano",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "IH4eQgNuR690nmbJ",
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

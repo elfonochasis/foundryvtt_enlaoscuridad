@@ -1,0 +1,305 @@
+{
+  "_id": "sD4oH8UlpnWqfQ9I",
+  "_key": "!tables!sD4oH8UlpnWqfQ9I",
+  "name": "Origen",
+  "img": "systems/enlaoscuridad/assets/icons/items/origen.svg",
+  "description": "Si los jugadores crean sus personajes juntos, el autor aconseja que cojan un origen al azar.",
+  "results": [
+    {
+      "_id": "xvaK8UejTRBw5WB9",
+      "type": "text",
+      "name": "Colonia extrasolar fracasada",
+      "description": "Colonia extrasolar fracasada",
+      "text": "Colonia extrasolar fracasada",
+      "img": "systems/enlaoscuridad/assets/icons/items/origen.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!sD4oH8UlpnWqfQ9I.xvaK8UejTRBw5WB9"
+    },
+    {
+      "_id": "6YeFlg2LQy2CUDV8",
+      "type": "text",
+      "name": "Colonia minera",
+      "description": "Colonia minera",
+      "text": "Colonia minera",
+      "img": "systems/enlaoscuridad/assets/icons/items/origen.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!sD4oH8UlpnWqfQ9I.6YeFlg2LQy2CUDV8"
+    },
+    {
+      "_id": "fzySft4FJp0NsDUL",
+      "type": "text",
+      "name": "Comunidad aislacionista",
+      "description": "Comunidad aislacionista",
+      "text": "Comunidad aislacionista",
+      "img": "systems/enlaoscuridad/assets/icons/items/origen.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!sD4oH8UlpnWqfQ9I.fzySft4FJp0NsDUL"
+    },
+    {
+      "_id": "HaMwKRmJ0ayfqbBe",
+      "type": "text",
+      "name": "Estación espacial",
+      "description": "Estación espacial",
+      "text": "Estación espacial",
+      "img": "systems/enlaoscuridad/assets/icons/items/origen.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!sD4oH8UlpnWqfQ9I.HaMwKRmJ0ayfqbBe"
+    },
+    {
+      "_id": "dXs2Wg8kyWnbSF7D",
+      "type": "text",
+      "name": "Fábrica de clones ilegales",
+      "description": "Fábrica de clones ilegales",
+      "text": "Fábrica de clones ilegales",
+      "img": "systems/enlaoscuridad/assets/icons/items/origen.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!sD4oH8UlpnWqfQ9I.dXs2Wg8kyWnbSF7D"
+    },
+    {
+      "_id": "DRevmbftCc9jCCiS",
+      "type": "text",
+      "name": "Familia de colonos independentistas",
+      "description": "Familia de colonos independentistas",
+      "text": "Familia de colonos independentistas",
+      "img": "systems/enlaoscuridad/assets/icons/items/origen.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!sD4oH8UlpnWqfQ9I.DRevmbftCc9jCCiS"
+    },
+    {
+      "_id": "n5s8VMsw7YQeZ9E5",
+      "type": "text",
+      "name": "Familia criminal",
+      "description": "Familia criminal",
+      "text": "Familia criminal",
+      "img": "systems/enlaoscuridad/assets/icons/items/origen.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!sD4oH8UlpnWqfQ9I.n5s8VMsw7YQeZ9E5"
+    },
+    {
+      "_id": "Woz7kuBbrvrjs8xv",
+      "type": "text",
+      "name": "Familia de científicos",
+      "description": "Familia de científicos",
+      "text": "Familia de científicos",
+      "img": "systems/enlaoscuridad/assets/icons/items/origen.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!sD4oH8UlpnWqfQ9I.Woz7kuBbrvrjs8xv"
+    },
+    {
+      "_id": "8GbOG35wiudeJj5X",
+      "type": "text",
+      "name": "Familia influyente",
+      "description": "Familia influyente",
+      "text": "Familia influyente",
+      "img": "systems/enlaoscuridad/assets/icons/items/origen.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!sD4oH8UlpnWqfQ9I.8GbOG35wiudeJj5X"
+    },
+    {
+      "_id": "KPur1YxyeWiCEAWO",
+      "type": "text",
+      "name": "IA a la fuga",
+      "description": "IA a la fuga",
+      "text": "IA a la fuga",
+      "img": "systems/enlaoscuridad/assets/icons/items/origen.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!sD4oH8UlpnWqfQ9I.KPur1YxyeWiCEAWO"
+    },
+    {
+      "_id": "arjalxApKuVDnGBF",
+      "type": "text",
+      "name": "Tradición militar",
+      "description": "Tradición militar",
+      "text": "Tradición militar",
+      "img": "systems/enlaoscuridad/assets/icons/items/origen.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!sD4oH8UlpnWqfQ9I.arjalxApKuVDnGBF"
+    },
+    {
+      "_id": "yaCkhTI1eM8jsdHA",
+      "type": "text",
+      "name": "Zona de desarrollo diferido",
+      "description": "Zona de desarrollo diferido",
+      "text": "Zona de desarrollo diferido",
+      "img": "systems/enlaoscuridad/assets/icons/items/origen.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!sD4oH8UlpnWqfQ9I.yaCkhTI1eM8jsdHA"
+    }
+  ],
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "enlaoscuridad": {
+      "id": "origen"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

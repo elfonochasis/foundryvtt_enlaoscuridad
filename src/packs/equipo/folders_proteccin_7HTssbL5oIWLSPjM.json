@@ -1,0 +1,19 @@
+{
+  "_id": "7HTssbL5oIWLSPjM",
+  "_key": "!folders!7HTssbL5oIWLSPjM",
+  "name": "Protección",
+  "type": "Item",
+  "sorting": "a",
+  "folder": null,
+  "sort": 2,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

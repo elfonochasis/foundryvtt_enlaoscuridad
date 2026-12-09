@@ -1,0 +1,29 @@
+{
+  "_id": "OfRxU6wX6PpnLilE",
+  "_key": "!items!OfRxU6wX6PpnLilE",
+  "name": "Fotosíntesis",
+  "type": "mejora",
+  "img": "systems/enlaoscuridad/assets/icons/items/m-fotosintesis.svg",
+  "system": {
+    "descripcion": "<p>Las necesidades de alimento y agua de la funda se reducen en un tercio.</p><p><em>La mayor parte de las veces, los efectos de una mejora están claramente definidos, pero si crees que puede aportar un bonificador a una tirada de dados, este siempre será +1.</em></p>",
+    "fuente": "En la oscuridad, pág. 25-26",
+    "categoria": "fisica",
+    "clave": "",
+    "heridas": 0,
+    "fundaId": ""
+  },
+  "effects": [],
+  "folder": "25MXJAYNnUgppIvr",
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "SG6vqnhXkPY2MBI8",
+  "_key": "!items!SG6vqnhXkPY2MBI8",
+  "name": "Telepatía",
+  "type": "poder",
+  "img": "systems/enlaoscuridad/assets/icons/items/p-telepatia.svg",
+  "system": {
+    "descripcion": "<p>El usuario de este poder puede acceder a pensamientos superficiales de otros. Si intenta obtener datos específicos, inflige 1 herida a su objetivo por información encontrada.</p><p>El usuario de poderes psiónicos hace una tirada de DETERMINACIÓN. Con un resultado de 7-9, encaja 1 herida y, con un 6 o menos, encaja 2 heridas y no puede volver a utilizar sus poderes durante 24 horas.</p><p>Una persona que tiene poderes psiónicos los pierde cuando cambia de funda corporal.</p>",
+    "fuente": "En la oscuridad, Apéndice 3",
+    "heridasMin": 0,
+    "heridasMax": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

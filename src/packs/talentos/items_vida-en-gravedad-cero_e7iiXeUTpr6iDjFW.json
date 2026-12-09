@@ -1,0 +1,29 @@
+{
+  "_id": "e7iiXeUTpr6iDjFW",
+  "_key": "!items!e7iiXeUTpr6iDjFW",
+  "name": "Vida en gravedad cero",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-gravedad.svg",
+  "system": {
+    "descripcion": "<p>El personaje soporta perfectamente las condiciones de vivir en gravedad cero.</p>",
+    "fuente": "Origen: Estación espacial",
+    "tipo": "origen",
+    "clave": "",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "PAvwpU9I2TVApdpZ",
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

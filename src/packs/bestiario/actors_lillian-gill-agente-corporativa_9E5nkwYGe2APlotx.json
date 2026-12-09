@@ -1,0 +1,85 @@
+{
+  "_id": "9E5nkwYGe2APlotx",
+  "_key": "!actors!9E5nkwYGe2APlotx",
+  "name": "Lillian Gill, agente corporativa",
+  "type": "pnj",
+  "img": "systems/enlaoscuridad/assets/icons/items/n-asuntos.svg",
+  "system": {
+    "proteccion": 1,
+    "armamento": "manos desnudas (1 herida)",
+    "funda": "funda de combate",
+    "heridas": {
+      "value": 0,
+      "temporales": 0,
+      "max": 4
+    },
+    "estres": {
+      "value": 0,
+      "max": 5
+    },
+    "descripcion": "<p><strong>Protección:</strong> 1 · <strong>Armamento:</strong> manos desnudas (1 herida) · <strong>Funda:</strong> funda de combate</p><p>Se convirtió en la asistente de Ruben Gao hace dos años. Encontrar rastro de ella antes de esto es imposible. Lillian no es más que un agente corporativo (ciertamente muy dotada) que no tiene, de ningún modo, el poder para tomar decisiones. Cuenta con cumplir su misión, es decir, eliminar a todos los posibles testigos de la expedición.</p>",
+    "notas": ""
+  },
+  "items": [
+    {
+      "_id": "GcLZ22cSEAw7wN2H",
+      "name": "Manos desnudas",
+      "type": "arma",
+      "img": "systems/enlaoscuridad/assets/icons/items/a-manos.svg",
+      "system": {
+        "descripcion": "",
+        "fuente": "",
+        "heridas": 1,
+        "temporales": false,
+        "soloFundaCombate": false,
+        "coste": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!actors.items!9E5nkwYGe2APlotx.GcLZ22cSEAw7wN2H"
+    }
+  ],
+  "effects": [],
+  "folder": "pioq8o2K9Dwkauek",
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Lillian Gill",
+    "img": "systems/enlaoscuridad/assets/icons/items/n-asuntos.svg",
+    "texture": {
+      "src": "systems/enlaoscuridad/assets/icons/items/n-asuntos.svg"
+    },
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 30,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "heridas"
+    },
+    "bar2": {
+      "attribute": "estres"
+    }
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

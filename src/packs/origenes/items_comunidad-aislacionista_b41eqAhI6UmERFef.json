@@ -1,0 +1,30 @@
+{
+  "_id": "b41eqAhI6UmERFef",
+  "_key": "!items!b41eqAhI6UmERFef",
+  "name": "Comunidad aislacionista",
+  "type": "origen",
+  "img": "systems/enlaoscuridad/assets/icons/items/o-aislacionista.svg",
+  "system": {
+    "descripcion": "<p>Tus padres eligieron aislarse del resto de la humanidad por convicciones políticas o religiosas. ¿Por qué razón ha abandonado el personaje su comunidad? ¿Lo ha hecho por voluntad propia o ha sido excluido?</p>",
+    "fuente": "En la oscuridad, pág. 8-11",
+    "talento": {
+      "nombre": "Fantasma",
+      "clave": "",
+      "descripcion": "<p>Únicamente los servicios de inteligencia gubernamentales podrán encontrar información precisa sobre el personaje. Para el resto del mundo, no es más que un nombre, un apellido y una fecha de nacimiento.</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

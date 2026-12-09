@@ -1,0 +1,443 @@
+{
+  "_id": "7maKI4jrLz32OfGt",
+  "_key": "!tables!7maKI4jrLz32OfGt",
+  "name": "Nombres femeninos",
+  "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+  "description": "Para la mayoría de los PNJ puede ser suficiente con un nombre.",
+  "results": [
+    {
+      "_id": "DKtPA9dhLVVdpAPs",
+      "type": "text",
+      "name": "Adanna",
+      "description": "Adanna",
+      "text": "Adanna",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.DKtPA9dhLVVdpAPs"
+    },
+    {
+      "_id": "Wb6HLx8S4tfny9x9",
+      "type": "text",
+      "name": "Anaru",
+      "description": "Anaru",
+      "text": "Anaru",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.Wb6HLx8S4tfny9x9"
+    },
+    {
+      "_id": "XoO29Cddm03cEHr3",
+      "type": "text",
+      "name": "Aroha",
+      "description": "Aroha",
+      "text": "Aroha",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.XoO29Cddm03cEHr3"
+    },
+    {
+      "_id": "9CNBYicKhqyFeJWI",
+      "type": "text",
+      "name": "Chandra",
+      "description": "Chandra",
+      "text": "Chandra",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.9CNBYicKhqyFeJWI"
+    },
+    {
+      "_id": "wjdnyiuF5MZm65WN",
+      "type": "text",
+      "name": "Dionisia",
+      "description": "Dionisia",
+      "text": "Dionisia",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.wjdnyiuF5MZm65WN"
+    },
+    {
+      "_id": "ejHY8eR37OvNQh20",
+      "type": "text",
+      "name": "Dubaku",
+      "description": "Dubaku",
+      "text": "Dubaku",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.ejHY8eR37OvNQh20"
+    },
+    {
+      "_id": "bLav3O9GbXWsF4yg",
+      "type": "text",
+      "name": "Éleonore",
+      "description": "Éleonore",
+      "text": "Éleonore",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.bLav3O9GbXWsF4yg"
+    },
+    {
+      "_id": "sIHj07ZXdAH3A9ID",
+      "type": "text",
+      "name": "Fadila",
+      "description": "Fadila",
+      "text": "Fadila",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.sIHj07ZXdAH3A9ID"
+    },
+    {
+      "_id": "1uWx4KpLGdKYLOHE",
+      "type": "text",
+      "name": "Galya",
+      "description": "Galya",
+      "text": "Galya",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.1uWx4KpLGdKYLOHE"
+    },
+    {
+      "_id": "qC1iDW5tF6hkHBH1",
+      "type": "text",
+      "name": "Inga",
+      "description": "Inga",
+      "text": "Inga",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.qC1iDW5tF6hkHBH1"
+    },
+    {
+      "_id": "1Q5XYCVm84L90zSi",
+      "type": "text",
+      "name": "Jayanti",
+      "description": "Jayanti",
+      "text": "Jayanti",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.1Q5XYCVm84L90zSi"
+    },
+    {
+      "_id": "GCzcUuGSUSgzdYbF",
+      "type": "text",
+      "name": "Lorraine",
+      "description": "Lorraine",
+      "text": "Lorraine",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.GCzcUuGSUSgzdYbF"
+    },
+    {
+      "_id": "xUfGJKnQHQmrTHfW",
+      "type": "text",
+      "name": "Maata",
+      "description": "Maata",
+      "text": "Maata",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.xUfGJKnQHQmrTHfW"
+    },
+    {
+      "_id": "zmoArXPjpenrwZIr",
+      "type": "text",
+      "name": "Magda",
+      "description": "Magda",
+      "text": "Magda",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.zmoArXPjpenrwZIr"
+    },
+    {
+      "_id": "Ky1kEI56Ex4UTviz",
+      "type": "text",
+      "name": "Rachel",
+      "description": "Rachel",
+      "text": "Rachel",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.Ky1kEI56Ex4UTviz"
+    },
+    {
+      "_id": "A2yhIIgfr388FJZr",
+      "type": "text",
+      "name": "Su-Jin",
+      "description": "Su-Jin",
+      "text": "Su-Jin",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.A2yhIIgfr388FJZr"
+    },
+    {
+      "_id": "TyppDG5DmI4KOJwu",
+      "type": "text",
+      "name": "Wangari",
+      "description": "Wangari",
+      "text": "Wangari",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.TyppDG5DmI4KOJwu"
+    },
+    {
+      "_id": "y9Q2pimVC7HG8RQ7",
+      "type": "text",
+      "name": "Young-Sook",
+      "description": "Young-Sook",
+      "text": "Young-Sook",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!7maKI4jrLz32OfGt.y9Q2pimVC7HG8RQ7"
+    }
+  ],
+  "formula": "1d18",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "enlaoscuridad": {
+      "id": "nombre-femenino"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

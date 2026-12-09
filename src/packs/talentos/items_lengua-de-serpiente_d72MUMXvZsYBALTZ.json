@@ -1,0 +1,29 @@
+{
+  "_id": "d72MUMXvZsYBALTZ",
+  "_key": "!items!d72MUMXvZsYBALTZ",
+  "name": "Lengua de serpiente",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-lengua.svg",
+  "system": {
+    "descripcion": "<p>El interlocutor del personaje cree una mentira descarada y no se da cuenta de su error hasta una hora más tarde. Utilizable una vez por partida.</p><p><em>Cada uno de estos talentos solo puede ser escogido una vez.</em></p>",
+    "fuente": "En la oscuridad, pág. 32-33",
+    "tipo": "experiencia",
+    "clave": "lenguaSerpiente",
+    "porPartida": true,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "IH4eQgNuR690nmbJ",
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

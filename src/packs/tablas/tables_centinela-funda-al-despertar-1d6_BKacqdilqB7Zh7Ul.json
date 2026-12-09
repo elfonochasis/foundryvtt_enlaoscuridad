@@ -1,0 +1,144 @@
+{
+  "_id": "BKacqdilqB7Zh7Ul",
+  "_key": "!tables!BKacqdilqB7Zh7Ul",
+  "name": "Centinela: funda al despertar (1D6)",
+  "img": "systems/enlaoscuridad/assets/icons/items/funda.svg",
+  "description": "Despertar difícil: pide a cada jugador que tire 1D6 y consulta esta tabla.",
+  "results": [
+    {
+      "_id": "2EpTsNNi3asMMYBc",
+      "type": "text",
+      "name": "Funda de trabajo",
+      "description": "Funda de trabajo",
+      "text": "Funda de trabajo",
+      "img": "systems/enlaoscuridad/assets/icons/items/funda.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!BKacqdilqB7Zh7Ul.2EpTsNNi3asMMYBc"
+    },
+    {
+      "_id": "hzFtOwWNchmsGEMV",
+      "type": "text",
+      "name": "Funda de negociación",
+      "description": "Funda de negociación",
+      "text": "Funda de negociación",
+      "img": "systems/enlaoscuridad/assets/icons/items/funda.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!BKacqdilqB7Zh7Ul.hzFtOwWNchmsGEMV"
+    },
+    {
+      "_id": "TUJZ3kz7TCrOqpul",
+      "type": "text",
+      "name": "Funda de exploración",
+      "description": "Funda de exploración",
+      "text": "Funda de exploración",
+      "img": "systems/enlaoscuridad/assets/icons/items/funda.svg",
+      "weight": 2,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!BKacqdilqB7Zh7Ul.TUJZ3kz7TCrOqpul"
+    },
+    {
+      "_id": "c9bBUUbDb3G8uLfD",
+      "type": "text",
+      "name": "Funda de infiltración",
+      "description": "Funda de infiltración",
+      "text": "Funda de infiltración",
+      "img": "systems/enlaoscuridad/assets/icons/items/funda.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!BKacqdilqB7Zh7Ul.c9bBUUbDb3G8uLfD"
+    },
+    {
+      "_id": "lqJU7GfFlO5dzqPQ",
+      "type": "text",
+      "name": "Funda de combate",
+      "description": "Funda de combate",
+      "text": "Funda de combate",
+      "img": "systems/enlaoscuridad/assets/icons/items/funda.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!BKacqdilqB7Zh7Ul.lqJU7GfFlO5dzqPQ"
+    }
+  ],
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "enlaoscuridad": {
+      "id": "centinela-funda"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

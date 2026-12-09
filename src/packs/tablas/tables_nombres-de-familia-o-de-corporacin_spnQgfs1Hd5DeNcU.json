@@ -1,0 +1,857 @@
+{
+  "_id": "spnQgfs1Hd5DeNcU",
+  "_key": "!tables!spnQgfs1Hd5DeNcU",
+  "name": "Nombres de familia (o de corporación)",
+  "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+  "description": "Los apellidos de familia son utilizados generalmente en el Cuerpo Diplomático y la clase dirigente.",
+  "results": [
+    {
+      "_id": "xB4cFyl4sYwkSWo5",
+      "type": "text",
+      "name": "Bazaine",
+      "description": "Bazaine",
+      "text": "Bazaine",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.xB4cFyl4sYwkSWo5"
+    },
+    {
+      "_id": "A1b6lwFPWQBcoA6t",
+      "type": "text",
+      "name": "Clancey",
+      "description": "Clancey",
+      "text": "Clancey",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.A1b6lwFPWQBcoA6t"
+    },
+    {
+      "_id": "Jlhivxsr2u1OcuSC",
+      "type": "text",
+      "name": "Damato",
+      "description": "Damato",
+      "text": "Damato",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.Jlhivxsr2u1OcuSC"
+    },
+    {
+      "_id": "RqnsyCS697PyTwO7",
+      "type": "text",
+      "name": "Denton",
+      "description": "Denton",
+      "text": "Denton",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.RqnsyCS697PyTwO7"
+    },
+    {
+      "_id": "crUkdcM0P6BlaASJ",
+      "type": "text",
+      "name": "Dewar",
+      "description": "Dewar",
+      "text": "Dewar",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.crUkdcM0P6BlaASJ"
+    },
+    {
+      "_id": "S8zixdaWPw2pshu3",
+      "type": "text",
+      "name": "El-Mashad",
+      "description": "El-Mashad",
+      "text": "El-Mashad",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.S8zixdaWPw2pshu3"
+    },
+    {
+      "_id": "Swj8RsoVic3JuWE7",
+      "type": "text",
+      "name": "Filipenko",
+      "description": "Filipenko",
+      "text": "Filipenko",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.Swj8RsoVic3JuWE7"
+    },
+    {
+      "_id": "CMuSIhg18Dt1749Q",
+      "type": "text",
+      "name": "Gaskill",
+      "description": "Gaskill",
+      "text": "Gaskill",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.CMuSIhg18Dt1749Q"
+    },
+    {
+      "_id": "OYEBRlEwYkzRb4oX",
+      "type": "text",
+      "name": "Hansen",
+      "description": "Hansen",
+      "text": "Hansen",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.OYEBRlEwYkzRb4oX"
+    },
+    {
+      "_id": "IisKboXIWfE3XmMj",
+      "type": "text",
+      "name": "Hudak",
+      "description": "Hudak",
+      "text": "Hudak",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.IisKboXIWfE3XmMj"
+    },
+    {
+      "_id": "y1qK9WrWwCxKOhm3",
+      "type": "text",
+      "name": "Kamitani",
+      "description": "Kamitani",
+      "text": "Kamitani",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.y1qK9WrWwCxKOhm3"
+    },
+    {
+      "_id": "zWeuGzthggVx30qJ",
+      "type": "text",
+      "name": "Kassem",
+      "description": "Kassem",
+      "text": "Kassem",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.zWeuGzthggVx30qJ"
+    },
+    {
+      "_id": "RB8hHMQQcqzKCCAN",
+      "type": "text",
+      "name": "Kuroda",
+      "description": "Kuroda",
+      "text": "Kuroda",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.RB8hHMQQcqzKCCAN"
+    },
+    {
+      "_id": "sSQObzMMQNQ0jLvH",
+      "type": "text",
+      "name": "Obermaier",
+      "description": "Obermaier",
+      "text": "Obermaier",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.sSQObzMMQNQ0jLvH"
+    },
+    {
+      "_id": "W7ExkAh1id5tUjs1",
+      "type": "text",
+      "name": "Perelman",
+      "description": "Perelman",
+      "text": "Perelman",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.W7ExkAh1id5tUjs1"
+    },
+    {
+      "_id": "4G25Bb1Jf0Lc5YTe",
+      "type": "text",
+      "name": "Shumsha",
+      "description": "Shumsha",
+      "text": "Shumsha",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.4G25Bb1Jf0Lc5YTe"
+    },
+    {
+      "_id": "FZ7G0YKdjuyCnlrH",
+      "type": "text",
+      "name": "Wener",
+      "description": "Wener",
+      "text": "Wener",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.FZ7G0YKdjuyCnlrH"
+    },
+    {
+      "_id": "79S3B4zNqbztMItm",
+      "type": "text",
+      "name": "Wilmanski",
+      "description": "Wilmanski",
+      "text": "Wilmanski",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.79S3B4zNqbztMItm"
+    },
+    {
+      "_id": "EIZllpvXZGZoCdGw",
+      "type": "text",
+      "name": "Calvisius",
+      "description": "Calvisius",
+      "text": "Calvisius",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.EIZllpvXZGZoCdGw"
+    },
+    {
+      "_id": "QKx81fim2yKNRjQA",
+      "type": "text",
+      "name": "Cullen",
+      "description": "Cullen",
+      "text": "Cullen",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.QKx81fim2yKNRjQA"
+    },
+    {
+      "_id": "pviPVQAXAoClBOgt",
+      "type": "text",
+      "name": "Demikhov",
+      "description": "Demikhov",
+      "text": "Demikhov",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.pviPVQAXAoClBOgt"
+    },
+    {
+      "_id": "gba2aFuDFlSe6YRe",
+      "type": "text",
+      "name": "Deomkan",
+      "description": "Deomkan",
+      "text": "Deomkan",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.gba2aFuDFlSe6YRe"
+    },
+    {
+      "_id": "SpynrDaNPkKjVDMw",
+      "type": "text",
+      "name": "Drysdale",
+      "description": "Drysdale",
+      "text": "Drysdale",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.SpynrDaNPkKjVDMw"
+    },
+    {
+      "_id": "EUJrGliPtFEsWtPL",
+      "type": "text",
+      "name": "Fauchard",
+      "description": "Fauchard",
+      "text": "Fauchard",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.EUJrGliPtFEsWtPL"
+    },
+    {
+      "_id": "lLhd3juzE8ByhbNT",
+      "type": "text",
+      "name": "Gaolian",
+      "description": "Gaolian",
+      "text": "Gaolian",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.lLhd3juzE8ByhbNT"
+    },
+    {
+      "_id": "4UeypDeexwOSkEwD",
+      "type": "text",
+      "name": "Gaudernack",
+      "description": "Gaudernack",
+      "text": "Gaudernack",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        26,
+        26
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.4UeypDeexwOSkEwD"
+    },
+    {
+      "_id": "7JhuxzE61nNi1rKC",
+      "type": "text",
+      "name": "Holmsen",
+      "description": "Holmsen",
+      "text": "Holmsen",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.7JhuxzE61nNi1rKC"
+    },
+    {
+      "_id": "ii80mzfRdeKmx04V",
+      "type": "text",
+      "name": "Kamal",
+      "description": "Kamal",
+      "text": "Kamal",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        28,
+        28
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.ii80mzfRdeKmx04V"
+    },
+    {
+      "_id": "hhC3BGOd4sXFjV6c",
+      "type": "text",
+      "name": "Kane",
+      "description": "Kane",
+      "text": "Kane",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.hhC3BGOd4sXFjV6c"
+    },
+    {
+      "_id": "5MkI2lZh3smswuY6",
+      "type": "text",
+      "name": "Kopans",
+      "description": "Kopans",
+      "text": "Kopans",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.5MkI2lZh3smswuY6"
+    },
+    {
+      "_id": "Dqj2eqmcsB0KL7U4",
+      "type": "text",
+      "name": "Langmuir",
+      "description": "Langmuir",
+      "text": "Langmuir",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.Dqj2eqmcsB0KL7U4"
+    },
+    {
+      "_id": "nrLFQqUIcEWQfweT",
+      "type": "text",
+      "name": "Peijan",
+      "description": "Peijan",
+      "text": "Peijan",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.nrLFQqUIcEWQfweT"
+    },
+    {
+      "_id": "8GDM3It2jGfq8JQt",
+      "type": "text",
+      "name": "Pettigrew",
+      "description": "Pettigrew",
+      "text": "Pettigrew",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.8GDM3It2jGfq8JQt"
+    },
+    {
+      "_id": "v70SSCzV73Hggze5",
+      "type": "text",
+      "name": "Tsujimura",
+      "description": "Tsujimura",
+      "text": "Tsujimura",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.v70SSCzV73Hggze5"
+    },
+    {
+      "_id": "cvZD6oyjE4Rcmoh3",
+      "type": "text",
+      "name": "Wenhao",
+      "description": "Wenhao",
+      "text": "Wenhao",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        35,
+        35
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.cvZD6oyjE4Rcmoh3"
+    },
+    {
+      "_id": "nTonnNrWBmusPnzi",
+      "type": "text",
+      "name": "Yildirim",
+      "description": "Yildirim",
+      "text": "Yildirim",
+      "img": "systems/enlaoscuridad/assets/icons/items/nombre.svg",
+      "weight": 1,
+      "range": [
+        36,
+        36
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!spnQgfs1Hd5DeNcU.nTonnNrWBmusPnzi"
+    }
+  ],
+  "formula": "1d36",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "enlaoscuridad": {
+      "id": "apellido"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

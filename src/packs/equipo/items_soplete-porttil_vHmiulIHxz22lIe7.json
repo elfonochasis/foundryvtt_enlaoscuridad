@@ -1,0 +1,29 @@
+{
+  "_id": "vHmiulIHxz22lIe7",
+  "_key": "!items!vHmiulIHxz22lIe7",
+  "name": "Soplete portátil",
+  "type": "equipo",
+  "img": "systems/enlaoscuridad/assets/icons/items/e-soplete.svg",
+  "system": {
+    "descripcion": "<p>Sí, como en la película <em>Alien</em>. Algún jugador pensará en ella, seguro. Coste: mínimo.</p>",
+    "fuente": "En la oscuridad, pág. 18-23",
+    "cantidad": 1,
+    "coste": "minimo",
+    "botiquin": false,
+    "cura": 0
+  },
+  "effects": [],
+  "folder": "0BRKDF3bDWNDV7sJ",
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

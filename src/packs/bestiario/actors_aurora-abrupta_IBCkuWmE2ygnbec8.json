@@ -1,0 +1,54 @@
+{
+  "_id": "IBCkuWmE2ygnbec8",
+  "_key": "!actors!IBCkuWmE2ygnbec8",
+  "name": "Aurora abrupta",
+  "type": "nave",
+  "img": "systems/enlaoscuridad/assets/icons/items/nv-fragata.svg",
+  "system": {
+    "iar": 3,
+    "armada": true,
+    "clase": "Fragata armada del Cuerpo Diplomático",
+    "consecuencias": {
+      "sinComunicaciones": false,
+      "propulsion": false,
+      "supervivencia": false,
+      "armamento": false,
+      "datosPirateados": false,
+      "abordada": false
+    },
+    "tripulacion": "",
+    "descripcion": "<p>La nave de la ONU de la aventura <em>Centinela</em>: una fragata armada del Cuerpo Diplomático. Las naves son dirigidas por IAR; la IAR de una fragata del Cuerpo Diplomático aporta +3.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": "YYcQsaa4cqAbFarl",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Aurora abrupta",
+    "img": "systems/enlaoscuridad/assets/icons/items/nv-fragata.svg",
+    "texture": {
+      "src": "systems/enlaoscuridad/assets/icons/items/nv-fragata.svg"
+    },
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 30,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": null
+    },
+    "bar2": {
+      "attribute": null
+    }
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

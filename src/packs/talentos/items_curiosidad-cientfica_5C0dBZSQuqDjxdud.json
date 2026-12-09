@@ -1,0 +1,29 @@
+{
+  "_id": "5C0dBZSQuqDjxdud",
+  "_key": "!items!5C0dBZSQuqDjxdud",
+  "name": "Curiosidad científica",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-curiosidad.svg",
+  "system": {
+    "descripcion": "<p>El personaje puede volver a lanzar los 1 obtenidos en una tirada de MEMORIA.</p>",
+    "fuente": "Origen: Familia de científicos",
+    "tipo": "origen",
+    "clave": "curiosidadCientifica",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "PAvwpU9I2TVApdpZ",
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

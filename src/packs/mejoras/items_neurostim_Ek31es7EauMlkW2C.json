@@ -1,0 +1,29 @@
+{
+  "_id": "Ek31es7EauMlkW2C",
+  "_key": "!items!Ek31es7EauMlkW2C",
+  "name": "Neurostim",
+  "type": "mejora",
+  "img": "systems/enlaoscuridad/assets/icons/items/m-neurostim.svg",
+  "system": {
+    "descripcion": "<p>Un personaje que disfruta de esta mejora nunca puede ser sorprendido.</p><p><em>El acceso a este tipo de mejoras está normalmente reservado a los Cuerpos Diplomáticos. En el mercado negro ya es otra historia.</em></p><p><em>La mayor parte de las veces, los efectos de una mejora están claramente definidos, pero si crees que puede aportar un bonificador a una tirada de dados, este siempre será +1.</em></p>",
+    "fuente": "En la oscuridad, pág. 25-26",
+    "categoria": "combate",
+    "clave": "neurostim",
+    "heridas": 0,
+    "fundaId": ""
+  },
+  "effects": [],
+  "folder": "GRkrprdx1KvnCCv1",
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

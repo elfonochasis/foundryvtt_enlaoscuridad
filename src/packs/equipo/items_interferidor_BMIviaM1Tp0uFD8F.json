@@ -1,0 +1,29 @@
+{
+  "_id": "BMIviaM1Tp0uFD8F",
+  "_key": "!items!BMIviaM1Tp0uFD8F",
+  "name": "Interferidor",
+  "type": "equipo",
+  "img": "systems/enlaoscuridad/assets/icons/items/e-interferidor.svg",
+  "system": {
+    "descripcion": "<p>Tu imagen no puede ser grabada por las cámaras de vigilancia. Coste: ilegal.</p>",
+    "fuente": "En la oscuridad, pág. 18-23",
+    "cantidad": 1,
+    "coste": "ilegal",
+    "botiquin": false,
+    "cura": 0
+  },
+  "effects": [],
+  "folder": "0BRKDF3bDWNDV7sJ",
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

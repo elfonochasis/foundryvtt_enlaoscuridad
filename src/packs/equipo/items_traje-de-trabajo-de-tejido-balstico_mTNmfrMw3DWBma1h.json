@@ -1,0 +1,28 @@
+{
+  "_id": "mTNmfrMw3DWBma1h",
+  "_key": "!items!mTNmfrMw3DWBma1h",
+  "name": "Traje de trabajo de tejido balístico",
+  "type": "proteccion",
+  "img": "systems/enlaoscuridad/assets/icons/items/e-traje-balistico.svg",
+  "system": {
+    "descripcion": "<p>Trajes de trabajo verde oliva de tejido balístico (+1 de protección), de libre acceso en la armería de la <em>Aurora abrupta</em>.</p>",
+    "fuente": "En la oscuridad, Centinela",
+    "valor": 1,
+    "equipada": true,
+    "coste": ""
+  },
+  "effects": [],
+  "folder": "BfnXGHWN69G47Sf2",
+  "sort": 2500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

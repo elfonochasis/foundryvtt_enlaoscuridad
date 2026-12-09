@@ -1,0 +1,28 @@
+{
+  "_id": "vV4TIdoZA94xveCb",
+  "_key": "!items!vV4TIdoZA94xveCb",
+  "name": "Ropa reforzada",
+  "type": "proteccion",
+  "img": "systems/enlaoscuridad/assets/icons/items/e-ropa.svg",
+  "system": {
+    "descripcion": "<p>A modo de protección, cada personaje puede recibir ropa reforzada que disminuye los daños en 1 herida.</p>",
+    "fuente": "En la oscuridad, pág. 18-23",
+    "valor": 1,
+    "equipada": true,
+    "coste": ""
+  },
+  "effects": [],
+  "folder": "7HTssbL5oIWLSPjM",
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

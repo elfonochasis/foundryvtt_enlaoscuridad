@@ -1,0 +1,29 @@
+{
+  "_id": "ORrPOGyIsscyrrxy",
+  "_key": "!items!ORrPOGyIsscyrrxy",
+  "name": "Droga de combate",
+  "type": "equipo",
+  "img": "systems/enlaoscuridad/assets/icons/items/e-droga.svg",
+  "system": {
+    "descripcion": "<p>Es una droga que permite al consumidor permanecer despierto durante 72 horas. Al acabar ese período, el usuario colapsa y duerme durante 24 horas. Coste: ilegal.</p>",
+    "fuente": "En la oscuridad, pág. 18-23",
+    "cantidad": 1,
+    "coste": "ilegal",
+    "botiquin": false,
+    "cura": 0
+  },
+  "effects": [],
+  "folder": "0BRKDF3bDWNDV7sJ",
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

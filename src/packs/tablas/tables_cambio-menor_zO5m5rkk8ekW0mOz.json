@@ -1,0 +1,305 @@
+{
+  "_id": "zO5m5rkk8ekW0mOz",
+  "_key": "!tables!zO5m5rkk8ekW0mOz",
+  "name": "Cambio menor",
+  "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+  "description": "La naturaleza del cambio (pág. 36).",
+  "results": [
+    {
+      "_id": "PSnuwbOEFdevWGME",
+      "type": "text",
+      "name": "Asesinato de un activista político",
+      "description": "Asesinato de un activista político",
+      "text": "Asesinato de un activista político",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!zO5m5rkk8ekW0mOz.PSnuwbOEFdevWGME"
+    },
+    {
+      "_id": "VbalR1i6wtgzKRjL",
+      "type": "text",
+      "name": "Ataque terrorista",
+      "description": "Ataque terrorista",
+      "text": "Ataque terrorista",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!zO5m5rkk8ekW0mOz.VbalR1i6wtgzKRjL"
+    },
+    {
+      "_id": "RPBNmxgOqoihm9gS",
+      "type": "text",
+      "name": "Desaparición de un científico",
+      "description": "Desaparición de un científico",
+      "text": "Desaparición de un científico",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!zO5m5rkk8ekW0mOz.RPBNmxgOqoihm9gS"
+    },
+    {
+      "_id": "x3cdZ003NtRtIOQS",
+      "type": "text",
+      "name": "Desaparición de una nave",
+      "description": "Desaparición de una nave",
+      "text": "Desaparición de una nave",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!zO5m5rkk8ekW0mOz.x3cdZ003NtRtIOQS"
+    },
+    {
+      "_id": "KfQJ15Lswvy9wbGS",
+      "type": "text",
+      "name": "Descubrimiento de un nuevo portal",
+      "description": "Descubrimiento de un nuevo portal",
+      "text": "Descubrimiento de un nuevo portal",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!zO5m5rkk8ekW0mOz.KfQJ15Lswvy9wbGS"
+    },
+    {
+      "_id": "P1ZDCzBWi2oLGvba",
+      "type": "text",
+      "name": "Embargo",
+      "description": "Embargo",
+      "text": "Embargo",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!zO5m5rkk8ekW0mOz.P1ZDCzBWi2oLGvba"
+    },
+    {
+      "_id": "j4KPS4nvhMntPJa0",
+      "type": "text",
+      "name": "Fuga de una prisión virtual",
+      "description": "Fuga de una prisión virtual",
+      "text": "Fuga de una prisión virtual",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!zO5m5rkk8ekW0mOz.j4KPS4nvhMntPJa0"
+    },
+    {
+      "_id": "jNncGJ2Froo5OlDu",
+      "type": "text",
+      "name": "Golpe de estado",
+      "description": "Golpe de estado",
+      "text": "Golpe de estado",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!zO5m5rkk8ekW0mOz.jNncGJ2Froo5OlDu"
+    },
+    {
+      "_id": "cQ60MtqgNZ5hxfvx",
+      "type": "text",
+      "name": "Pirateo de fundas corporales",
+      "description": "Pirateo de fundas corporales",
+      "text": "Pirateo de fundas corporales",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!zO5m5rkk8ekW0mOz.cQ60MtqgNZ5hxfvx"
+    },
+    {
+      "_id": "AfEL0DJtCOCjgI99",
+      "type": "text",
+      "name": "Revelaciones de corrupción",
+      "description": "Revelaciones de corrupción",
+      "text": "Revelaciones de corrupción",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!zO5m5rkk8ekW0mOz.AfEL0DJtCOCjgI99"
+    },
+    {
+      "_id": "GVqoogwmRjS9kf5I",
+      "type": "text",
+      "name": "Revuelta de una IAR",
+      "description": "Revuelta de una IAR",
+      "text": "Revuelta de una IAR",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!zO5m5rkk8ekW0mOz.GVqoogwmRjS9kf5I"
+    },
+    {
+      "_id": "oU6id4NjNjdqs9iJ",
+      "type": "text",
+      "name": "Revuelta popular",
+      "description": "Revuelta popular",
+      "text": "Revuelta popular",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!zO5m5rkk8ekW0mOz.oU6id4NjNjdqs9iJ"
+    }
+  ],
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "enlaoscuridad": {
+      "id": "cambio-menor"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

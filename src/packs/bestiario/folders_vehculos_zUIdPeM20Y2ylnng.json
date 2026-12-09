@@ -1,0 +1,19 @@
+{
+  "_id": "zUIdPeM20Y2ylnng",
+  "_key": "!folders!zUIdPeM20Y2ylnng",
+  "name": "Vehículos",
+  "type": "Actor",
+  "sorting": "a",
+  "folder": null,
+  "sort": 2,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

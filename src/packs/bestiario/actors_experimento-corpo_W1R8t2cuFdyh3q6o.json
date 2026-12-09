@@ -1,0 +1,55 @@
+{
+  "_id": "W1R8t2cuFdyh3q6o",
+  "_key": "!actors!W1R8t2cuFdyh3q6o",
+  "name": "Experimento corpo",
+  "type": "pnj",
+  "img": "systems/enlaoscuridad/assets/icons/items/n-experimento.svg",
+  "system": {
+    "proteccion": 0,
+    "armamento": "poderes psiónicos",
+    "funda": "",
+    "heridas": {
+      "value": 0,
+      "temporales": 0,
+      "max": 4
+    },
+    "estres": {
+      "value": 0,
+      "max": 5
+    },
+    "descripcion": "<p><strong>Protección:</strong> 0</p><p><strong>Armamento:</strong> poderes psiónicos</p><p>Un experimento llevado a cabo sobre un humano usando trazas de ADN extraterrestre. El sujeto está en contacto permanente con inteligencias que es incapaz de comprender y que poco a poco van a volverlo loco, a menos que vengan a buscarlo…</p><p><em>Cuando un grupo de PNJ ataque a los personajes, no utilices más que las protecciones o armas más representadas en el grupo; no tiene sentido considerar a cada miembro del grupo individualmente.</em></p>",
+    "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "JtFyvbWtC94sURfq",
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Experimento corpo",
+    "img": "systems/enlaoscuridad/assets/icons/items/n-experimento.svg",
+    "texture": {
+      "src": "systems/enlaoscuridad/assets/icons/items/n-experimento.svg"
+    },
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 30,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "heridas"
+    },
+    "bar2": {
+      "attribute": "estres"
+    }
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

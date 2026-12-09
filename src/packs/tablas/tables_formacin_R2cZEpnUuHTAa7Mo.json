@@ -1,0 +1,328 @@
+{
+  "_id": "R2cZEpnUuHTAa7Mo",
+  "_key": "!tables!R2cZEpnUuHTAa7Mo",
+  "name": "Formación",
+  "img": "systems/enlaoscuridad/assets/icons/items/formacion.svg",
+  "description": "Si los jugadores crean sus personajes juntos, el autor aconseja que cojan una formación al azar.",
+  "results": [
+    {
+      "_id": "hj6wyJ6pApj7m1xT",
+      "type": "text",
+      "name": "Agencia de Paz Civil",
+      "description": "Agencia de Paz Civil",
+      "text": "Agencia de Paz Civil",
+      "img": "systems/enlaoscuridad/assets/icons/items/formacion.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!R2cZEpnUuHTAa7Mo.hj6wyJ6pApj7m1xT"
+    },
+    {
+      "_id": "jDcmcnQhkxSeEgIj",
+      "type": "text",
+      "name": "Asuntos culturales",
+      "description": "Asuntos culturales",
+      "text": "Asuntos culturales",
+      "img": "systems/enlaoscuridad/assets/icons/items/formacion.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!R2cZEpnUuHTAa7Mo.jDcmcnQhkxSeEgIj"
+    },
+    {
+      "_id": "TYTWu9lhZVDAxpZT",
+      "type": "text",
+      "name": "Cuerpo Diplomático",
+      "description": "Cuerpo Diplomático",
+      "text": "Cuerpo Diplomático",
+      "img": "systems/enlaoscuridad/assets/icons/items/formacion.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!R2cZEpnUuHTAa7Mo.TYTWu9lhZVDAxpZT"
+    },
+    {
+      "_id": "1Esyv5B7fASPdQRW",
+      "type": "text",
+      "name": "Dirigente",
+      "description": "Dirigente",
+      "text": "Dirigente",
+      "img": "systems/enlaoscuridad/assets/icons/items/formacion.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!R2cZEpnUuHTAa7Mo.1Esyv5B7fASPdQRW"
+    },
+    {
+      "_id": "nYlElKfbOWmpxlMA",
+      "type": "text",
+      "name": "División de Seguros en Espacio Profundo",
+      "description": "División de Seguros en Espacio Profundo",
+      "text": "División de Seguros en Espacio Profundo",
+      "img": "systems/enlaoscuridad/assets/icons/items/formacion.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!R2cZEpnUuHTAa7Mo.nYlElKfbOWmpxlMA"
+    },
+    {
+      "_id": "hAK7crGh6QhDbjUx",
+      "type": "text",
+      "name": "Instituto de Exploración Extrasolar",
+      "description": "Instituto de Exploración Extrasolar",
+      "text": "Instituto de Exploración Extrasolar",
+      "img": "systems/enlaoscuridad/assets/icons/items/formacion.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!R2cZEpnUuHTAa7Mo.hAK7crGh6QhDbjUx"
+    },
+    {
+      "_id": "S2xt8ONg5EVfShdC",
+      "type": "text",
+      "name": "Marina mercante",
+      "description": "Marina mercante",
+      "text": "Marina mercante",
+      "img": "systems/enlaoscuridad/assets/icons/items/formacion.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!R2cZEpnUuHTAa7Mo.S2xt8ONg5EVfShdC"
+    },
+    {
+      "_id": "4Y2CXBhrF68N0pCh",
+      "type": "text",
+      "name": "Medios de comunicación",
+      "description": "Medios de comunicación",
+      "text": "Medios de comunicación",
+      "img": "systems/enlaoscuridad/assets/icons/items/formacion.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!R2cZEpnUuHTAa7Mo.4Y2CXBhrF68N0pCh"
+    },
+    {
+      "_id": "0c7lsfg2K8iY0nrU",
+      "type": "text",
+      "name": "Organización Global de la Salud",
+      "description": "Organización Global de la Salud",
+      "text": "Organización Global de la Salud",
+      "img": "systems/enlaoscuridad/assets/icons/items/formacion.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!R2cZEpnUuHTAa7Mo.0c7lsfg2K8iY0nrU"
+    },
+    {
+      "_id": "wSkFEv5CgIF43vV2",
+      "type": "text",
+      "name": "Servicios centrales",
+      "description": "Servicios centrales",
+      "text": "Servicios centrales",
+      "img": "systems/enlaoscuridad/assets/icons/items/formacion.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!R2cZEpnUuHTAa7Mo.wSkFEv5CgIF43vV2"
+    },
+    {
+      "_id": "31ZAPWw5VupPcOxL",
+      "type": "text",
+      "name": "Sombras",
+      "description": "Sombras",
+      "text": "Sombras",
+      "img": "systems/enlaoscuridad/assets/icons/items/formacion.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!R2cZEpnUuHTAa7Mo.31ZAPWw5VupPcOxL"
+    },
+    {
+      "_id": "zn4EzM1OJHgrpUO0",
+      "type": "text",
+      "name": "Termita",
+      "description": "Termita",
+      "text": "Termita",
+      "img": "systems/enlaoscuridad/assets/icons/items/formacion.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!R2cZEpnUuHTAa7Mo.zn4EzM1OJHgrpUO0"
+    },
+    {
+      "_id": "G9oCSwRwFShkPwh1",
+      "type": "text",
+      "name": "Universidad de Xenoarqueología",
+      "description": "Universidad de Xenoarqueología",
+      "text": "Universidad de Xenoarqueología",
+      "img": "systems/enlaoscuridad/assets/icons/items/formacion.svg",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!R2cZEpnUuHTAa7Mo.G9oCSwRwFShkPwh1"
+    }
+  ],
+  "formula": "1d13",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "enlaoscuridad": {
+      "id": "formacion"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "_id": "uQTs2HopeNrrofEu",
+  "_key": "!actors!uQTs2HopeNrrofEu",
+  "name": "Matón",
+  "type": "pnj",
+  "img": "systems/enlaoscuridad/assets/icons/items/n-maton.svg",
+  "system": {
+    "proteccion": 0,
+    "armamento": "cuchillo (1 herida) o palanca (2 heridas)",
+    "funda": "",
+    "heridas": {
+      "value": 0,
+      "temporales": 0,
+      "max": 4
+    },
+    "estres": {
+      "value": 0,
+      "max": 5
+    },
+    "descripcion": "<p><strong>Protección:</strong> 0</p><p><strong>Armamento:</strong> cuchillo (1 herida) o palanca (2 heridas)</p><p>Sin importar la agresividad del PNJ (desde el pequeño delincuente al militante independentista), no tiene acceso más que a armas cuerpo a cuerpo rudimentarias. No dudará en dar una paliza a un personaje pero, seguramente, no seguirá hasta matarlo.</p><p><em>Cuando un grupo de PNJ ataque a los personajes, no utilices más que las protecciones o armas más representadas en el grupo; no tiene sentido considerar a cada miembro del grupo individualmente.</em></p>",
+    "notas": ""
+  },
+  "items": [
+    {
+      "_id": "PlXh0VytamROkcis",
+      "name": "Cuchillo",
+      "type": "arma",
+      "img": "systems/enlaoscuridad/assets/icons/items/a-cuchillo.svg",
+      "system": {
+        "descripcion": "",
+        "fuente": "",
+        "heridas": 1,
+        "temporales": false,
+        "soloFundaCombate": false,
+        "coste": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!actors.items!uQTs2HopeNrrofEu.PlXh0VytamROkcis"
+    },
+    {
+      "_id": "88FZR1sc6B5SPSGq",
+      "name": "Palanca",
+      "type": "arma",
+      "img": "systems/enlaoscuridad/assets/icons/items/a-palanca.svg",
+      "system": {
+        "descripcion": "",
+        "fuente": "",
+        "heridas": 2,
+        "temporales": false,
+        "soloFundaCombate": false,
+        "coste": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!actors.items!uQTs2HopeNrrofEu.88FZR1sc6B5SPSGq"
+    }
+  ],
+  "effects": [],
+  "folder": "JtFyvbWtC94sURfq",
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Matón",
+    "img": "systems/enlaoscuridad/assets/icons/items/n-maton.svg",
+    "texture": {
+      "src": "systems/enlaoscuridad/assets/icons/items/n-maton.svg"
+    },
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 30,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "heridas"
+    },
+    "bar2": {
+      "attribute": "estres"
+    }
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

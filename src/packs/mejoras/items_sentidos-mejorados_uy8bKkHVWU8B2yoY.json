@@ -1,0 +1,29 @@
+{
+  "_id": "uy8bKkHVWU8B2yoY",
+  "_key": "!items!uy8bKkHVWU8B2yoY",
+  "name": "Sentidos mejorados",
+  "type": "mejora",
+  "img": "systems/enlaoscuridad/assets/icons/items/m-sentidos.svg",
+  "system": {
+    "descripcion": "<p>Los sentidos del personaje son más agudos: puede ver en la penumbra y oír y ver dos veces más lejos que un humano normal. Su olfato y sentido del gusto también están mejorados.</p><p><em>La mayor parte de las veces, los efectos de una mejora están claramente definidos, pero si crees que puede aportar un bonificador a una tirada de dados, este siempre será +1.</em></p>",
+    "fuente": "En la oscuridad, pág. 25-26",
+    "categoria": "fisica",
+    "clave": "",
+    "heridas": 0,
+    "fundaId": ""
+  },
+  "effects": [],
+  "folder": "25MXJAYNnUgppIvr",
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "ZULVX1MefrX9XuxZ",
+  "_key": "!items!ZULVX1MefrX9XuxZ",
+  "name": "Familia de científicos",
+  "type": "origen",
+  "img": "systems/enlaoscuridad/assets/icons/items/o-cientificos.svg",
+  "system": {
+    "descripcion": "<p>El personaje ha crecido en un medio intelectualmente estimulante. Tal vez ha conservado una mente analítica y el gusto por lo maravilloso.</p>",
+    "fuente": "En la oscuridad, pág. 8-11",
+    "talento": {
+      "nombre": "Curiosidad científica",
+      "clave": "curiosidadCientifica",
+      "descripcion": "<p>El personaje puede volver a lanzar los 1 obtenidos en una tirada de MEMORIA.</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

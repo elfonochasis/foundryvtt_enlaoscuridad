@@ -1,0 +1,29 @@
+{
+  "_id": "0UaaQ6nd3UBWWV62",
+  "_key": "!items!0UaaQ6nd3UBWWV62",
+  "name": "Flashback",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-flashback.svg",
+  "system": {
+    "descripcion": "<p>Con una tirada de MEMORIA con éxito, el personaje puede acceder a los recuerdos del original. Con un resultado de 6 o menos, el original obtiene información sobre su copia.</p>",
+    "fuente": "Origen: Fábrica de clones ilegales",
+    "tipo": "origen",
+    "clave": "",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "PAvwpU9I2TVApdpZ",
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

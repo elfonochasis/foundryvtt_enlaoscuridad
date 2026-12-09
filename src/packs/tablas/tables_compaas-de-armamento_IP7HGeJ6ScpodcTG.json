@@ -1,0 +1,236 @@
+{
+  "_id": "IP7HGeJ6ScpodcTG",
+  "_key": "!tables!IP7HGeJ6ScpodcTG",
+  "name": "Compañías de armamento",
+  "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+  "description": "Algunas compañías de armamento…",
+  "results": [
+    {
+      "_id": "lLuuU1eWXsTwBIRy",
+      "type": "text",
+      "name": "Armscore",
+      "description": "Armscore",
+      "text": "Armscore",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!IP7HGeJ6ScpodcTG.lLuuU1eWXsTwBIRy"
+    },
+    {
+      "_id": "FRWy3P5V5ZjOE3kt",
+      "type": "text",
+      "name": "Beltek",
+      "description": "Beltek",
+      "text": "Beltek",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!IP7HGeJ6ScpodcTG.FRWy3P5V5ZjOE3kt"
+    },
+    {
+      "_id": "2odXDy5D04CtqIYk",
+      "type": "text",
+      "name": "BFG",
+      "description": "BFG",
+      "text": "BFG",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!IP7HGeJ6ScpodcTG.2odXDy5D04CtqIYk"
+    },
+    {
+      "_id": "21QZ89Ohs7xOZKTV",
+      "type": "text",
+      "name": "Deimos Industries",
+      "description": "Deimos Industries",
+      "text": "Deimos Industries",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!IP7HGeJ6ScpodcTG.21QZ89Ohs7xOZKTV"
+    },
+    {
+      "_id": "bSUMGLc6c3VDLZFA",
+      "type": "text",
+      "name": "Hexter",
+      "description": "Hexter",
+      "text": "Hexter",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!IP7HGeJ6ScpodcTG.bSUMGLc6c3VDLZFA"
+    },
+    {
+      "_id": "GjrZuFU14DQY80cI",
+      "type": "text",
+      "name": "Jager",
+      "description": "Jager",
+      "text": "Jager",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!IP7HGeJ6ScpodcTG.GjrZuFU14DQY80cI"
+    },
+    {
+      "_id": "iVYHcIfojFKttlNg",
+      "type": "text",
+      "name": "LMG",
+      "description": "LMG",
+      "text": "LMG",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!IP7HGeJ6ScpodcTG.iVYHcIfojFKttlNg"
+    },
+    {
+      "_id": "ugddmIr8co5YcYvK",
+      "type": "text",
+      "name": "Orbital Arms",
+      "description": "Orbital Arms",
+      "text": "Orbital Arms",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!IP7HGeJ6ScpodcTG.ugddmIr8co5YcYvK"
+    },
+    {
+      "_id": "M1XDfwgZEj7Y1QQD",
+      "type": "text",
+      "name": "Titan Gewerth",
+      "description": "Titan Gewerth",
+      "text": "Titan Gewerth",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!IP7HGeJ6ScpodcTG.M1XDfwgZEj7Y1QQD"
+    }
+  ],
+  "formula": "1d9",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "enlaoscuridad": {
+      "id": "arma-compania"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

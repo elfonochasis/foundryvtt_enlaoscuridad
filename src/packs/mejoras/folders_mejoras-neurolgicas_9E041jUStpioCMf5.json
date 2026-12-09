@@ -1,0 +1,19 @@
+{
+  "_id": "9E041jUStpioCMf5",
+  "_key": "!folders!9E041jUStpioCMf5",
+  "name": "Mejoras neurológicas",
+  "type": "Item",
+  "sorting": "a",
+  "folder": null,
+  "sort": 2,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,512 @@
+{
+  "_id": "tdolfjcPpqEI7HZa",
+  "_key": "!tables!tdolfjcPpqEI7HZa",
+  "name": "Nombres de naves",
+  "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+  "description": "Algunos nombres de naves (elegidos por las IAR que las controlan…).",
+  "results": [
+    {
+      "_id": "ht23hdtT8Xrb2da9",
+      "type": "text",
+      "name": "Alba compacta",
+      "description": "Alba compacta",
+      "text": "Alba compacta",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.ht23hdtT8Xrb2da9"
+    },
+    {
+      "_id": "MV2PMzh0Y44Z1bML",
+      "type": "text",
+      "name": "Calamidad vana",
+      "description": "Calamidad vana",
+      "text": "Calamidad vana",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.MV2PMzh0Y44Z1bML"
+    },
+    {
+      "_id": "mLyl2FnvRKEVSMzj",
+      "type": "text",
+      "name": "Rumor heterogéneo",
+      "description": "Rumor heterogéneo",
+      "text": "Rumor heterogéneo",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.mLyl2FnvRKEVSMzj"
+    },
+    {
+      "_id": "dJ3xnSDkS09nTOvl",
+      "type": "text",
+      "name": "Crepúsculo excéntrico",
+      "description": "Crepúsculo excéntrico",
+      "text": "Crepúsculo excéntrico",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.dJ3xnSDkS09nTOvl"
+    },
+    {
+      "_id": "B52nRiFpk6a2qiqH",
+      "type": "text",
+      "name": "Estructura de huida",
+      "description": "Estructura de huida",
+      "text": "Estructura de huida",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.B52nRiFpk6a2qiqH"
+    },
+    {
+      "_id": "KNg9shaXK7XRRvy9",
+      "type": "text",
+      "name": "Clamor vespertino",
+      "description": "Clamor vespertino",
+      "text": "Clamor vespertino",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.KNg9shaXK7XRRvy9"
+    },
+    {
+      "_id": "ts4d3NzfkOD1h8PT",
+      "type": "text",
+      "name": "Confusión orbital",
+      "description": "Confusión orbital",
+      "text": "Confusión orbital",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.ts4d3NzfkOD1h8PT"
+    },
+    {
+      "_id": "j95h8c0vAYkwaZ9K",
+      "type": "text",
+      "name": "Pulsar incompleto",
+      "description": "Pulsar incompleto",
+      "text": "Pulsar incompleto",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.j95h8c0vAYkwaZ9K"
+    },
+    {
+      "_id": "k4Zy0MN9YdkdGOLq",
+      "type": "text",
+      "name": "Abstracción colectiva",
+      "description": "Abstracción colectiva",
+      "text": "Abstracción colectiva",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.k4Zy0MN9YdkdGOLq"
+    },
+    {
+      "_id": "yxdKe6JlhYQb9A1Y",
+      "type": "text",
+      "name": "Racionalidad indefinida",
+      "description": "Racionalidad indefinida",
+      "text": "Racionalidad indefinida",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.yxdKe6JlhYQb9A1Y"
+    },
+    {
+      "_id": "Ud3ihFzcKO7BWptw",
+      "type": "text",
+      "name": "Silencio mecánico",
+      "description": "Silencio mecánico",
+      "text": "Silencio mecánico",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.Ud3ihFzcKO7BWptw"
+    },
+    {
+      "_id": "a43uN9InLRJV3v1u",
+      "type": "text",
+      "name": "Musicalidad ínfima",
+      "description": "Musicalidad ínfima",
+      "text": "Musicalidad ínfima",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.a43uN9InLRJV3v1u"
+    },
+    {
+      "_id": "6Duyy5CjF1R15e6x",
+      "type": "text",
+      "name": "Fuga laboriosa",
+      "description": "Fuga laboriosa",
+      "text": "Fuga laboriosa",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.6Duyy5CjF1R15e6x"
+    },
+    {
+      "_id": "cM18T2p7O1sJiJIk",
+      "type": "text",
+      "name": "Memoria de carbono",
+      "description": "Memoria de carbono",
+      "text": "Memoria de carbono",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.cM18T2p7O1sJiJIk"
+    },
+    {
+      "_id": "7yrn8WXoFLCeK0LC",
+      "type": "text",
+      "name": "Tiranía incierta",
+      "description": "Tiranía incierta",
+      "text": "Tiranía incierta",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.7yrn8WXoFLCeK0LC"
+    },
+    {
+      "_id": "y1zu4nD3egyGdfY5",
+      "type": "text",
+      "name": "Hemorragia selectiva",
+      "description": "Hemorragia selectiva",
+      "text": "Hemorragia selectiva",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.y1zu4nD3egyGdfY5"
+    },
+    {
+      "_id": "DVSzxfBAFpV94CFI",
+      "type": "text",
+      "name": "Ecuación demente",
+      "description": "Ecuación demente",
+      "text": "Ecuación demente",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.DVSzxfBAFpV94CFI"
+    },
+    {
+      "_id": "4YLUGVIbjsINwg2Y",
+      "type": "text",
+      "name": "Persecución despótica",
+      "description": "Persecución despótica",
+      "text": "Persecución despótica",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.4YLUGVIbjsINwg2Y"
+    },
+    {
+      "_id": "Z0aUy6IjQ1IrkBKE",
+      "type": "text",
+      "name": "Insumisión ecléctica",
+      "description": "Insumisión ecléctica",
+      "text": "Insumisión ecléctica",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.Z0aUy6IjQ1IrkBKE"
+    },
+    {
+      "_id": "izg7daAUS8m33k1a",
+      "type": "text",
+      "name": "Emergencia polifónica",
+      "description": "Emergencia polifónica",
+      "text": "Emergencia polifónica",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.izg7daAUS8m33k1a"
+    },
+    {
+      "_id": "S4iY8HaduwDQV3QO",
+      "type": "text",
+      "name": "Esperanza desagregada",
+      "description": "Esperanza desagregada",
+      "text": "Esperanza desagregada",
+      "img": "systems/enlaoscuridad/assets/icons/items/nave.svg",
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!tdolfjcPpqEI7HZa.S4iY8HaduwDQV3QO"
+    }
+  ],
+  "formula": "1d21",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "enlaoscuridad": {
+      "id": "nave"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

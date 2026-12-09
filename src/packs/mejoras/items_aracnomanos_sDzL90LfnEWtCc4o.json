@@ -1,0 +1,29 @@
+{
+  "_id": "sDzL90LfnEWtCc4o",
+  "_key": "!items!sDzL90LfnEWtCc4o",
+  "name": "Aracnomanos",
+  "type": "mejora",
+  "img": "systems/enlaoscuridad/assets/icons/items/m-aracno.svg",
+  "system": {
+    "descripcion": "<p>El personaje puede aferrarse a cualquier superficie sólida (incluso lisa) con las palmas de sus manos.</p><p><em>La mayor parte de las veces, los efectos de una mejora están claramente definidos, pero si crees que puede aportar un bonificador a una tirada de dados, este siempre será +1.</em></p>",
+    "fuente": "En la oscuridad, pág. 25-26",
+    "categoria": "fisica",
+    "clave": "",
+    "heridas": 0,
+    "fundaId": ""
+  },
+  "effects": [],
+  "folder": "25MXJAYNnUgppIvr",
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "_id": "9cxCONQhPoxLZYdK",
+  "_key": "!actors!9cxCONQhPoxLZYdK",
+  "name": "Basil Topher, explotación minera",
+  "type": "pnj",
+  "img": "systems/enlaoscuridad/assets/icons/items/n-civil.svg",
+  "system": {
+    "proteccion": 0,
+    "armamento": "ninguno (no peleará)",
+    "funda": "funda de origen",
+    "heridas": {
+      "value": 0,
+      "temporales": 0,
+      "max": 4
+    },
+    "estres": {
+      "value": 0,
+      "max": 5
+    },
+    "descripcion": "<p><strong>Protección:</strong> 0 · <strong>Armamento:</strong> ninguno (no peleará) · <strong>Funda:</strong> funda de origen</p><p>Basil es un antiguo xenoarqueólogo fracasado que fue pillado con las manos en la masa mientras hacía contrabando de artefactos extraterrestres. La Universidad Terrestre de Xenoarqueología lo inhabilitó inmediatamente. Ha mantenido sus contactos en el mundo del contrabandismo y, como Anton, sueña con poder financiar un día su propio proyecto: una expedición xenoarqueológica que le permita vengarse de la universidad.</p>",
+    "notas": ""
+  },
+  "items": [],
+  "effects": [],
+  "folder": "pioq8o2K9Dwkauek",
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Basil Topher",
+    "img": "systems/enlaoscuridad/assets/icons/items/n-civil.svg",
+    "texture": {
+      "src": "systems/enlaoscuridad/assets/icons/items/n-civil.svg"
+    },
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 30,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "heridas"
+    },
+    "bar2": {
+      "attribute": "estres"
+    }
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "N2MmLOYJlAis6vjo",
+  "_key": "!actors!N2MmLOYJlAis6vjo",
+  "name": "Convergencia de metal",
+  "type": "nave",
+  "img": "systems/enlaoscuridad/assets/icons/items/nv-transporte.svg",
+  "system": {
+    "iar": 1,
+    "armada": false,
+    "clase": "Rompehielos (nave de transporte)",
+    "consecuencias": {
+      "sinComunicaciones": false,
+      "propulsion": false,
+      "supervivencia": false,
+      "armamento": false,
+      "datosPirateados": false,
+      "abordada": false
+    },
+    "tripulacion": "",
+    "descripcion": "<p>Un rompehielos (una nave encargada de transportar bloques de hielo) de la aventura <em>Centinela</em>, capitaneado por Anton Veridian. La IAR de una nave de transporte aporta +1.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "folder": "YYcQsaa4cqAbFarl",
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Convergencia de metal",
+    "img": "systems/enlaoscuridad/assets/icons/items/nv-transporte.svg",
+    "texture": {
+      "src": "systems/enlaoscuridad/assets/icons/items/nv-transporte.svg"
+    },
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 30,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": null
+    },
+    "bar2": {
+      "attribute": null
+    }
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "y9InUzpJe28Y4Vnf",
+  "_key": "!items!y9InUzpJe28Y4Vnf",
+  "name": "Interfaz de combate",
+  "type": "mejora",
+  "img": "systems/enlaoscuridad/assets/icons/items/m-interfaz.svg",
+  "system": {
+    "descripcion": "<p>Esta interfaz te da un bonificador de +1 a tus tiradas de ataque.</p><p><em>El acceso a este tipo de mejoras está normalmente reservado a los Cuerpos Diplomáticos. En el mercado negro ya es otra historia.</em></p><p><em>La mayor parte de las veces, los efectos de una mejora están claramente definidos, pero si crees que puede aportar un bonificador a una tirada de dados, este siempre será +1.</em></p>",
+    "fuente": "En la oscuridad, pág. 25-26",
+    "categoria": "combate",
+    "clave": "interfazCombate",
+    "heridas": 0,
+    "fundaId": ""
+  },
+  "effects": [],
+  "folder": "GRkrprdx1KvnCCv1",
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

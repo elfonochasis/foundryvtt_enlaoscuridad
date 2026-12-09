@@ -1,0 +1,30 @@
+{
+  "_id": "fR82flR3sEU4VBLH",
+  "_key": "!items!fR82flR3sEU4VBLH",
+  "name": "Colonia minera",
+  "type": "origen",
+  "img": "systems/enlaoscuridad/assets/icons/items/o-colonia-minera.svg",
+  "system": {
+    "descripcion": "<p>A menudo, el personal administrativo de una base minera (médico, jefe de seguridad, etc.) tiene derecho a llevar a su familia consigo. Tú has aprendido a colarte en todos los rincones de una base.</p>",
+    "fuente": "En la oscuridad, pág. 8-11",
+    "talento": {
+      "nombre": "Juegos de poder",
+      "clave": "",
+      "descripcion": "<p>El personaje comprende rápidamente los juegos de poder que se traman en una pequeña comunidad: quién la dirige, quiénes son los oponentes potenciales y a quién hay que dirigirse para obtener la mejor información.</p>"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

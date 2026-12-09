@@ -1,0 +1,29 @@
+{
+  "_id": "ebJ6pIAahx1Pkcf9",
+  "_key": "!items!ebJ6pIAahx1Pkcf9",
+  "name": "Resistencia NBQ",
+  "type": "mejora",
+  "img": "systems/enlaoscuridad/assets/icons/items/m-nbq.svg",
+  "system": {
+    "descripcion": "<p>La funda es resistente (pero no invulnerable) a las radiaciones y a la mayor parte de las toxinas conocidas.</p><p><em>La mayor parte de las veces, los efectos de una mejora están claramente definidos, pero si crees que puede aportar un bonificador a una tirada de dados, este siempre será +1.</em></p>",
+    "fuente": "En la oscuridad, pág. 25-26",
+    "categoria": "fisica",
+    "clave": "",
+    "heridas": 0,
+    "fundaId": ""
+  },
+  "effects": [],
+  "folder": "25MXJAYNnUgppIvr",
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "iiAoDlmVNzRxTRWA",
+  "_key": "!items!iiAoDlmVNzRxTRWA",
+  "name": "Amigo de las IAR",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-amigo-iar.svg",
+  "system": {
+    "descripcion": "<p>Con un poco de paciencia, el personaje siempre obtiene lo que desea de una IAR (a menos que vaya en contra de su programación).</p><p><em>Cada uno de estos talentos solo puede ser escogido una vez.</em></p>",
+    "fuente": "En la oscuridad, pág. 32-33",
+    "tipo": "experiencia",
+    "clave": "",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "IH4eQgNuR690nmbJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

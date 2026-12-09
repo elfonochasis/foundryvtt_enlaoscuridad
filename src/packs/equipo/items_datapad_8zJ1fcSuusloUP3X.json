@@ -1,0 +1,29 @@
+{
+  "_id": "8zJ1fcSuusloUP3X",
+  "_key": "!items!8zJ1fcSuusloUP3X",
+  "name": "Datapad",
+  "type": "equipo",
+  "img": "systems/enlaoscuridad/assets/icons/items/e-datapad.svg",
+  "system": {
+    "descripcion": "<p>Todos los personajes poseen un datapad. Les permite conectarse a la red, almacenar datos, escuchar música, ver sus holos preferidos… Son gratuitos y muy fáciles de reemplazar.</p>",
+    "fuente": "En la oscuridad, pág. 18-23",
+    "cantidad": 1,
+    "coste": "",
+    "botiquin": false,
+    "cura": 0
+  },
+  "effects": [],
+  "folder": "0BRKDF3bDWNDV7sJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

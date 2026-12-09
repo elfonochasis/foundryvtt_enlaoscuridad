@@ -1,0 +1,29 @@
+{
+  "_id": "1opaaN9nm9fNpUsz",
+  "_key": "!items!1opaaN9nm9fNpUsz",
+  "name": "Digestión universal",
+  "type": "mejora",
+  "img": "systems/enlaoscuridad/assets/icons/items/m-digestion.svg",
+  "system": {
+    "descripcion": "<p>La funda es capaz de digerir prácticamente cualquier cosa. Sin embargo, la instalación de esta modificación viene acompañada de una pérdida del gusto y el olfato.</p><p><em>La mayor parte de las veces, los efectos de una mejora están claramente definidos, pero si crees que puede aportar un bonificador a una tirada de dados, este siempre será +1.</em></p>",
+    "fuente": "En la oscuridad, pág. 25-26",
+    "categoria": "fisica",
+    "clave": "",
+    "heridas": 0,
+    "fundaId": ""
+  },
+  "effects": [],
+  "folder": "25MXJAYNnUgppIvr",
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

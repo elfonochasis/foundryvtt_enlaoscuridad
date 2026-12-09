@@ -1,0 +1,31 @@
+{
+  "_id": "O6aN2Pli3e2woRBV",
+  "_key": "!items!O6aN2Pli3e2woRBV",
+  "name": "Dirigente",
+  "type": "formacion",
+  "img": "systems/enlaoscuridad/assets/icons/items/f-dirigente.svg",
+  "system": {
+    "descripcion": "<p>El personaje ha evolucionado en las esferas de poder (alto funcionario, cuadro corporativo, jefe de guerrilla…). Conoce bien las estructuras de poder establecidas y sabe perfectamente a quién dirigirse y cómo hacerse entender.</p><p><strong>Especialidades: Convencer y Psicología.</strong></p><p><em>La formación dotará al personaje de dos especialidades. Una especialidad aporta un bonificador de +2 a una tirada de atributo cuando está relacionada con la acción en curso. Si lo desea, el jugador también puede describir un contacto que tenga en la organización.</em></p>",
+    "fuente": "En la oscuridad, pág. 13-16",
+    "especialidades": [
+      "Convencer",
+      "Psicología"
+    ],
+    "libres": 0,
+    "sugerencias": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

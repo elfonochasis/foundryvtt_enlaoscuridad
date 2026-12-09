@@ -1,0 +1,35 @@
+{
+  "_id": "qs4glcSww8ul8Yjh",
+  "_key": "!items!qs4glcSww8ul8Yjh",
+  "name": "Equipamiento de guerra electrónica",
+  "type": "armaVehiculo",
+  "img": "systems/enlaoscuridad/assets/icons/items/av-guerra.svg",
+  "system": {
+    "descripcion": "<p>Cada punto equivale a un uso.</p><p>El jugador puede crear su propia máquina repartiendo 5 puntos de equipamiento entre los diferentes armamentos que desee tener. Cada punto equivale a un uso del arma en cuestión. Cada arma da acceso a diferentes consecuencias que pueden ser aplicadas al enemigo en combate.</p>",
+    "fuente": "En la oscuridad, Apéndice 2",
+    "usos": {
+      "value": 1,
+      "max": 1
+    },
+    "ilimitada": false,
+    "heridas": 0,
+    "consecuencias": [
+      "Interfiere las comunicaciones enemigas.",
+      "Roba datos del enemigo."
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "_id": "9AvBXtpjzzAkbr7i",
+  "_key": "!items!9AvBXtpjzzAkbr7i",
+  "name": "Saboteador",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-saboteador.svg",
+  "system": {
+    "descripcion": "<p>El personaje es capaz de sabotear cualquier tipo de instalación de forma que parezca un accidente con una tirada de TECNOLOGÍA con éxito (con un 6 o menos deja rastro de su manipulación).</p>",
+    "fuente": "Origen: Familia de colonos independentistas",
+    "tipo": "origen",
+    "clave": "",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "PAvwpU9I2TVApdpZ",
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

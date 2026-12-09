@@ -1,0 +1,29 @@
+{
+  "_id": "r7WHBxaV4REjTEuH",
+  "_key": "!items!r7WHBxaV4REjTEuH",
+  "name": "Equipamiento de supervivencia",
+  "type": "equipo",
+  "img": "systems/enlaoscuridad/assets/icons/items/e-supervivencia.svg",
+  "system": {
+    "descripcion": "<p>Debe estar adaptado a un tipo de terreno concreto. Coste: estándar.</p>",
+    "fuente": "En la oscuridad, pág. 18-23",
+    "cantidad": 1,
+    "coste": "estandar",
+    "botiquin": false,
+    "cura": 0
+  },
+  "effects": [],
+  "folder": "0BRKDF3bDWNDV7sJ",
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

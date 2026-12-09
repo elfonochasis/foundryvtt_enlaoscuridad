@@ -1,0 +1,29 @@
+{
+  "_id": "hhj7sFwo3G6Pf2Zl",
+  "_key": "!items!hhj7sFwo3G6Pf2Zl",
+  "name": "Concebido para la gravedad cero",
+  "type": "mejora",
+  "img": "systems/enlaoscuridad/assets/icons/items/m-gravedad.svg",
+  "system": {
+    "descripcion": "<p>Gracias a un sentido del equilibrio mejorado, el personaje puede actuar con normalidad en gravedad cero.</p><p><em>La mayor parte de las veces, los efectos de una mejora están claramente definidos, pero si crees que puede aportar un bonificador a una tirada de dados, este siempre será +1.</em></p>",
+    "fuente": "En la oscuridad, pág. 25-26",
+    "categoria": "fisica",
+    "clave": "",
+    "heridas": 0,
+    "fundaId": ""
+  },
+  "effects": [],
+  "folder": "25MXJAYNnUgppIvr",
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

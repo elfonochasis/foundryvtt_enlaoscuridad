@@ -1,0 +1,19 @@
+{
+  "_id": "PAvwpU9I2TVApdpZ",
+  "_key": "!folders!PAvwpU9I2TVApdpZ",
+  "name": "Talentos de origen",
+  "type": "Item",
+  "sorting": "a",
+  "folder": null,
+  "sort": 0,
+  "color": "#2b2540",
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

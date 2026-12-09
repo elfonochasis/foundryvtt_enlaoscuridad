@@ -1,0 +1,35 @@
+{
+  "_id": "NJu7gUebR2Q90Pzf",
+  "_key": "!items!NJu7gUebR2Q90Pzf",
+  "name": "Sombras",
+  "type": "formacion",
+  "img": "systems/enlaoscuridad/assets/icons/items/f-sombras.svg",
+  "system": {
+    "descripcion": "<p>Cada sistema tiene su sombra. El personaje pertenece a un sindicato criminal. Traficantes de personas, de tecnología o de información. Vendedores de armas, de secretos o de identidades… Una economía paralela que siempre existirá mientras pueda servir a los intereses de algunos.</p><p><strong>Especialidades: Dos especialidades apropiadas (Contrabandista, Falsificador, Hacker, Químico, Matón, Guardaespaldas, etc.).</strong></p><p><em>La formación dotará al personaje de dos especialidades. Una especialidad aporta un bonificador de +2 a una tirada de atributo cuando está relacionada con la acción en curso. Si lo desea, el jugador también puede describir un contacto que tenga en la organización.</em></p>",
+    "fuente": "En la oscuridad, pág. 13-16",
+    "especialidades": [],
+    "libres": 2,
+    "sugerencias": [
+      "Contrabandista",
+      "Falsificador",
+      "Hacker",
+      "Químico",
+      "Matón",
+      "Guardaespaldas"
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

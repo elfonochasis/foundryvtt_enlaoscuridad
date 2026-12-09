@@ -1,0 +1,33 @@
+{
+  "_id": "gl1quzbEvS7jcTgY",
+  "_key": "!items!gl1quzbEvS7jcTgY",
+  "name": "Agencia de Paz Civil",
+  "type": "formacion",
+  "img": "systems/enlaoscuridad/assets/icons/items/f-paz-civil.svg",
+  "system": {
+    "descripcion": "<p>A veces, el mantenimiento de la paz civil aún se lleva a cabo a golpe de porra. Un personaje procedente de una agencia de este tipo pertenece a las fuerzas del orden.</p><p><strong>Especialidades: Dos especialidades apropiadas (Interrogatorio, Medicina legal, Francotirador, Seguridad informática, etc.).</strong></p><p><em>La formación dotará al personaje de dos especialidades. Una especialidad aporta un bonificador de +2 a una tirada de atributo cuando está relacionada con la acción en curso. Si lo desea, el jugador también puede describir un contacto que tenga en la organización.</em></p>",
+    "fuente": "En la oscuridad, pág. 13-16",
+    "especialidades": [],
+    "libres": 2,
+    "sugerencias": [
+      "Interrogatorio",
+      "Medicina legal",
+      "Francotirador",
+      "Seguridad informática"
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

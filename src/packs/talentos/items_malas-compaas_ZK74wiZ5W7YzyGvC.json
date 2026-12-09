@@ -1,0 +1,29 @@
+{
+  "_id": "ZK74wiZ5W7YzyGvC",
+  "_key": "!items!ZK74wiZ5W7YzyGvC",
+  "name": "Malas compañías",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-malas-companias.svg",
+  "system": {
+    "descripcion": "<p>El personaje es capaz de encontrar contactos criminales allí donde estén presentes con una tirada de MEMORIA con éxito. Con un 6 o menos, estos criminales son hostiles hacia él.</p>",
+    "fuente": "Origen: Familia criminal",
+    "tipo": "origen",
+    "clave": "",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "PAvwpU9I2TVApdpZ",
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

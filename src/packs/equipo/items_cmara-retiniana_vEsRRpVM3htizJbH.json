@@ -1,0 +1,29 @@
+{
+  "_id": "vEsRRpVM3htizJbH",
+  "_key": "!items!vEsRRpVM3htizJbH",
+  "name": "Cámara retiniana",
+  "type": "equipo",
+  "img": "systems/enlaoscuridad/assets/icons/items/e-camara.svg",
+  "system": {
+    "descripcion": "<p>Una lentilla de contacto capaz de grabar todo lo que ve el portador. Coste: ilegal.</p>",
+    "fuente": "En la oscuridad, pág. 18-23",
+    "cantidad": 1,
+    "coste": "ilegal",
+    "botiquin": false,
+    "cura": 0
+  },
+  "effects": [],
+  "folder": "0BRKDF3bDWNDV7sJ",
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "_id": "PvOy1XBJ6rC9CsWr",
+  "_key": "!actors!PvOy1XBJ6rC9CsWr",
+  "name": "Guardia corporativo (Cerberus Inc.)",
+  "type": "pnj",
+  "img": "systems/enlaoscuridad/assets/icons/items/n-corpo.svg",
+  "system": {
+    "proteccion": 1,
+    "armamento": "pistola (2 heridas)",
+    "funda": "funda de origen",
+    "heridas": {
+      "value": 0,
+      "temporales": 0,
+      "max": 4
+    },
+    "estres": {
+      "value": 0,
+      "max": 5
+    },
+    "descripcion": "<p><strong>Protección:</strong> 1 · <strong>Armamento:</strong> pistola (2 heridas) · <strong>Funda:</strong> funda de origen</p><p>Su apartamento del barrio corporativo está custodiado por dos guardias de Cerberus Inc. que llevarán a Lillian Gill hasta el muelle a fin de que suba a bordo de la <em>Prudencia inalterable</em>.</p>",
+    "notas": ""
+  },
+  "items": [
+    {
+      "_id": "hQfWJrNc6KqrBmk8",
+      "name": "Pistola",
+      "type": "arma",
+      "img": "systems/enlaoscuridad/assets/icons/items/a-pistola.svg",
+      "system": {
+        "descripcion": "",
+        "fuente": "",
+        "heridas": 2,
+        "temporales": false,
+        "soloFundaCombate": false,
+        "coste": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!actors.items!PvOy1XBJ6rC9CsWr.hQfWJrNc6KqrBmk8"
+    }
+  ],
+  "effects": [],
+  "folder": "pioq8o2K9Dwkauek",
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Guardia corporativo (Cerberus Inc.)",
+    "img": "systems/enlaoscuridad/assets/icons/items/n-corpo.svg",
+    "texture": {
+      "src": "systems/enlaoscuridad/assets/icons/items/n-corpo.svg"
+    },
+    "actorLink": false,
+    "disposition": 0,
+    "displayName": 30,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "heridas"
+    },
+    "bar2": {
+      "attribute": "estres"
+    }
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

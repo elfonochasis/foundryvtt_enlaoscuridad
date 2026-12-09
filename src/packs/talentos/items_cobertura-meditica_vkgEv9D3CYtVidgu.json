@@ -1,0 +1,29 @@
+{
+  "_id": "vkgEv9D3CYtVidgu",
+  "_key": "!items!vkgEv9D3CYtVidgu",
+  "name": "Cobertura mediática",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-cobertura.svg",
+  "system": {
+    "descripcion": "<p>El personaje ha sido el protagonista de un reportaje que ha tenido mucho éxito. Eso le abre ciertas puertas y le cierra otras, pero los que quieran ir a por él saben cómo encontrarle.</p><p><em>Cada uno de estos talentos solo puede ser escogido una vez.</em></p>",
+    "fuente": "En la oscuridad, pág. 32-33",
+    "tipo": "experiencia",
+    "clave": "",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "IH4eQgNuR690nmbJ",
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

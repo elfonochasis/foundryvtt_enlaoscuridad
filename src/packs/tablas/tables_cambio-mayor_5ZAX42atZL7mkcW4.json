@@ -1,0 +1,305 @@
+{
+  "_id": "5ZAX42atZL7mkcW4",
+  "_key": "!tables!5ZAX42atZL7mkcW4",
+  "name": "Cambio mayor",
+  "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+  "description": "La naturaleza del cambio (pág. 36). ¿Cuál es la amplitud de este cambio? ¿Afecta a una comunidad? ¿A una ciudad? ¿A una colonia o a toda la humanidad?",
+  "results": [
+    {
+      "_id": "QD3StOEUx7azxLpQ",
+      "type": "text",
+      "name": "Aparición de poderes psiónicos",
+      "description": "Aparición de poderes psiónicos",
+      "text": "Aparición de poderes psiónicos",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!5ZAX42atZL7mkcW4.QD3StOEUx7azxLpQ"
+    },
+    {
+      "_id": "Mc1ELxUbAlGdfvyw",
+      "type": "text",
+      "name": "Catástrofe ecológica",
+      "description": "Catástrofe ecológica",
+      "text": "Catástrofe ecológica",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!5ZAX42atZL7mkcW4.Mc1ELxUbAlGdfvyw"
+    },
+    {
+      "_id": "ZPUTKSc7zj5BFdmY",
+      "type": "text",
+      "name": "Catástrofe natural",
+      "description": "Catástrofe natural",
+      "text": "Catástrofe natural",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!5ZAX42atZL7mkcW4.ZPUTKSc7zj5BFdmY"
+    },
+    {
+      "_id": "XLlotM7l4gMfHbis",
+      "type": "text",
+      "name": "Epidemia",
+      "description": "Epidemia",
+      "text": "Epidemia",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!5ZAX42atZL7mkcW4.XLlotM7l4gMfHbis"
+    },
+    {
+      "_id": "XAVjVLOB36oL0P1v",
+      "type": "text",
+      "name": "Expedición secreta",
+      "description": "Expedición secreta",
+      "text": "Expedición secreta",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!5ZAX42atZL7mkcW4.XAVjVLOB36oL0P1v"
+    },
+    {
+      "_id": "cqiDcVGi9fNDehqS",
+      "type": "text",
+      "name": "Guerra",
+      "description": "Guerra",
+      "text": "Guerra",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!5ZAX42atZL7mkcW4.cqiDcVGi9fNDehqS"
+    },
+    {
+      "_id": "QV4ftl8Mmnv8SynC",
+      "type": "text",
+      "name": "Hundimiento económico",
+      "description": "Hundimiento económico",
+      "text": "Hundimiento económico",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!5ZAX42atZL7mkcW4.QV4ftl8Mmnv8SynC"
+    },
+    {
+      "_id": "ZlVgYMHHXFYXNLV5",
+      "type": "text",
+      "name": "Invasión extraterrestre",
+      "description": "Invasión extraterrestre",
+      "text": "Invasión extraterrestre",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!5ZAX42atZL7mkcW4.ZlVgYMHHXFYXNLV5"
+    },
+    {
+      "_id": "RYZmDatVhSsGcfB2",
+      "type": "text",
+      "name": "Mal funcionamiento de las pilas corticales",
+      "description": "Mal funcionamiento de las pilas corticales",
+      "text": "Mal funcionamiento de las pilas corticales",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!5ZAX42atZL7mkcW4.RYZmDatVhSsGcfB2"
+    },
+    {
+      "_id": "DOPRD9K52BYDDsbm",
+      "type": "text",
+      "name": "Mal funcionamiento de los portales",
+      "description": "Mal funcionamiento de los portales",
+      "text": "Mal funcionamiento de los portales",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!5ZAX42atZL7mkcW4.DOPRD9K52BYDDsbm"
+    },
+    {
+      "_id": "3WOStZUOrhOaaQT7",
+      "type": "text",
+      "name": "Nuevo medio de propulsión",
+      "description": "Nuevo medio de propulsión",
+      "text": "Nuevo medio de propulsión",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!5ZAX42atZL7mkcW4.3WOStZUOrhOaaQT7"
+    },
+    {
+      "_id": "7qPXZC0w0HDHszbY",
+      "type": "text",
+      "name": "Primer contacto extraterrestre",
+      "description": "Primer contacto extraterrestre",
+      "text": "Primer contacto extraterrestre",
+      "img": "systems/enlaoscuridad/assets/icons/items/cambio.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!5ZAX42atZL7mkcW4.7qPXZC0w0HDHszbY"
+    }
+  ],
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "enlaoscuridad": {
+      "id": "cambio-mayor"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

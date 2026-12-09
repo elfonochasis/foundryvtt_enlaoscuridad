@@ -1,0 +1,85 @@
+{
+  "_id": "fg7qGnrncWRnqzNs",
+  "_key": "!actors!fg7qGnrncWRnqzNs",
+  "name": "Dron asesino",
+  "type": "pnj",
+  "img": "systems/enlaoscuridad/assets/icons/items/n-dron-asesino.svg",
+  "system": {
+    "proteccion": 2,
+    "armamento": "explosión (4 heridas)",
+    "funda": "",
+    "heridas": {
+      "value": 0,
+      "temporales": 0,
+      "max": 4
+    },
+    "estres": {
+      "value": 0,
+      "max": 5
+    },
+    "descripcion": "<p><strong>Protección:</strong> 2</p><p><strong>Armamento:</strong> explosión (4 heridas)</p><p>Este tipo de dron de muy pequeño tamaño (no suele ser más grande que una abeja) no para hasta que encuentra a su objetivo. Generalmente, se posa sobre él y luego explota. El principal defecto de este tipo de dron es su fragilidad: un simple golpe basta para destruirlo. Los sistemas de seguridad de la mayor parte de los hábitats detectan de forma automática este tipo de dron y dan rápidamente la alerta.</p><p><em>Cuando un grupo de PNJ ataque a los personajes, no utilices más que las protecciones o armas más representadas en el grupo; no tiene sentido considerar a cada miembro del grupo individualmente.</em></p>",
+    "notas": ""
+  },
+  "items": [
+    {
+      "_id": "TUdgFwjdaG4QNWs8",
+      "name": "Explosión",
+      "type": "arma",
+      "img": "systems/enlaoscuridad/assets/icons/items/a-explosivo.svg",
+      "system": {
+        "descripcion": "",
+        "fuente": "",
+        "heridas": 4,
+        "temporales": false,
+        "soloFundaCombate": false,
+        "coste": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!actors.items!fg7qGnrncWRnqzNs.TUdgFwjdaG4QNWs8"
+    }
+  ],
+  "effects": [],
+  "folder": "JtFyvbWtC94sURfq",
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "prototypeToken": {
+    "name": "Dron asesino",
+    "img": "systems/enlaoscuridad/assets/icons/items/n-dron-asesino.svg",
+    "texture": {
+      "src": "systems/enlaoscuridad/assets/icons/items/n-dron-asesino.svg"
+    },
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 30,
+    "displayBars": 30,
+    "bar1": {
+      "attribute": "heridas"
+    },
+    "bar2": {
+      "attribute": "estres"
+    }
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

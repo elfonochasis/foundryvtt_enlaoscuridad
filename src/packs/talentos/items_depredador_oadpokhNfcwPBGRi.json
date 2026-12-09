@@ -1,0 +1,29 @@
+{
+  "_id": "oadpokhNfcwPBGRi",
+  "_key": "!items!oadpokhNfcwPBGRi",
+  "name": "Depredador",
+  "type": "talento",
+  "img": "systems/enlaoscuridad/assets/icons/items/t-depredador.svg",
+  "system": {
+    "descripcion": "<p>El personaje es capaz de identificar rápidamente a los individuos incapaces de defenderse o desenvolverse solos, así como a aquellos depredadores presentes en los alrededores.</p>",
+    "fuente": "Origen: Zona de desarrollo diferido",
+    "tipo": "origen",
+    "clave": "",
+    "porPartida": false,
+    "usado": false
+  },
+  "effects": [],
+  "folder": "PAvwpU9I2TVApdpZ",
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}

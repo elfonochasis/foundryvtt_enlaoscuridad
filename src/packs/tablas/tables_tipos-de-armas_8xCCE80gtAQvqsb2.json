@@ -1,0 +1,374 @@
+{
+  "_id": "8xCCE80gtAQvqsb2",
+  "_key": "!tables!8xCCE80gtAQvqsb2",
+  "name": "Tipos de armas",
+  "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+  "description": "Algunos tipos de armas…",
+  "results": [
+    {
+      "_id": "PyVaGVKWsKDTiEPL",
+      "type": "text",
+      "name": "Cañón de asalto",
+      "description": "Cañón de asalto",
+      "text": "Cañón de asalto",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!8xCCE80gtAQvqsb2.PyVaGVKWsKDTiEPL"
+    },
+    {
+      "_id": "msMtJ0OO355yRpaf",
+      "type": "text",
+      "name": "Cazadrones",
+      "description": "Cazadrones",
+      "text": "Cazadrones",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!8xCCE80gtAQvqsb2.msMtJ0OO355yRpaf"
+    },
+    {
+      "_id": "7lJvg5WOo8XOMhNy",
+      "type": "text",
+      "name": "Centinela",
+      "description": "Centinela",
+      "text": "Centinela",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!8xCCE80gtAQvqsb2.7lJvg5WOo8XOMhNy"
+    },
+    {
+      "_id": "Ju3y8HENUjc28qfv",
+      "type": "text",
+      "name": "Disruptor",
+      "description": "Disruptor",
+      "text": "Disruptor",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!8xCCE80gtAQvqsb2.Ju3y8HENUjc28qfv"
+    },
+    {
+      "_id": "Bxr5jancYDHqHXw2",
+      "type": "text",
+      "name": "Fusil de asalto",
+      "description": "Fusil de asalto",
+      "text": "Fusil de asalto",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!8xCCE80gtAQvqsb2.Bxr5jancYDHqHXw2"
+    },
+    {
+      "_id": "g9jh3eIPQC4fv0qA",
+      "type": "text",
+      "name": "Fusil de precisión",
+      "description": "Fusil de precisión",
+      "text": "Fusil de precisión",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!8xCCE80gtAQvqsb2.g9jh3eIPQC4fv0qA"
+    },
+    {
+      "_id": "WcJ4SihStbTaNxPZ",
+      "type": "text",
+      "name": "Impactador",
+      "description": "Impactador",
+      "text": "Impactador",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!8xCCE80gtAQvqsb2.WcJ4SihStbTaNxPZ"
+    },
+    {
+      "_id": "MjPyiduExpWXpcxK",
+      "type": "text",
+      "name": "Lazadardos",
+      "description": "Lazadardos",
+      "text": "Lazadardos",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!8xCCE80gtAQvqsb2.MjPyiduExpWXpcxK"
+    },
+    {
+      "_id": "GjOrpVxAte8hlZXt",
+      "type": "text",
+      "name": "Lanzador de plasma",
+      "description": "Lanzador de plasma",
+      "text": "Lanzador de plasma",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!8xCCE80gtAQvqsb2.GjOrpVxAte8hlZXt"
+    },
+    {
+      "_id": "aG7QOJ1UAz0IQqpi",
+      "type": "text",
+      "name": "Monocuchilla",
+      "description": "Monocuchilla",
+      "text": "Monocuchilla",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!8xCCE80gtAQvqsb2.aG7QOJ1UAz0IQqpi"
+    },
+    {
+      "_id": "yVHayF6FWL1MyU9M",
+      "type": "text",
+      "name": "Mortero",
+      "description": "Mortero",
+      "text": "Mortero",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!8xCCE80gtAQvqsb2.yVHayF6FWL1MyU9M"
+    },
+    {
+      "_id": "cmgnA71YFmsoQG0P",
+      "type": "text",
+      "name": "Neuroblac",
+      "description": "Neuroblac",
+      "text": "Neuroblac",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!8xCCE80gtAQvqsb2.cmgnA71YFmsoQG0P"
+    },
+    {
+      "_id": "Z704RqTknGWrHkE0",
+      "type": "text",
+      "name": "Neutralizador",
+      "description": "Neutralizador",
+      "text": "Neutralizador",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!8xCCE80gtAQvqsb2.Z704RqTknGWrHkE0"
+    },
+    {
+      "_id": "Oa1pQmrBcEKAz3Nl",
+      "type": "text",
+      "name": "Pistola",
+      "description": "Pistola",
+      "text": "Pistola",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!8xCCE80gtAQvqsb2.Oa1pQmrBcEKAz3Nl"
+    },
+    {
+      "_id": "c7ipjcif1DXvGuLM",
+      "type": "text",
+      "name": "Reventador",
+      "description": "Reventador",
+      "text": "Reventador",
+      "img": "systems/enlaoscuridad/assets/icons/items/arma.svg",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.351",
+        "systemId": "enlaoscuridad",
+        "systemVersion": "1.0.0"
+      },
+      "_key": "!tables.results!8xCCE80gtAQvqsb2.c7ipjcif1DXvGuLM"
+    }
+  ],
+  "formula": "1d15",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "enlaoscuridad": {
+      "id": "arma-tipo"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.351",
+    "systemId": "enlaoscuridad",
+    "systemVersion": "1.0.0"
+  }
+}
