@@ -4,6 +4,8 @@ Sistema para jugar a **EN LA OSCURIDAD** (Kobayashi · The Hills Press) en Found
 Ciencia ficción transhumanista: fundas corporales, portales de origen extraterrestre y vestigios alienígenas.
 **2D6 + atributo ≥ 7**. Solo tiran los jugadores.
 
+<p align="center"><img src="docs/img/hoja-personaje.png" alt="Hoja de personaje y tarjeta de tirada" width="720"></p>
+
 ## Instalación
 
 En Foundry: *Sistemas de juego → Instalar sistema* y pega la URL del manifiesto:
@@ -48,6 +50,9 @@ Todas las hojas tienen scroll vertical.
 - Botones en el chat para **volver a tirar los 1** (*Curiosidad científica*, *Maestro*, *Táctico*) y **¡Maldito suertudo!** (una vez por partida).
 - Tirada de estrés, relajarse (una por día, con *Moral de acero*), psiónica (heridas y bloqueo de 24 h automáticos), curación con botiquín (todas las heridas con formación médica, 2 sin ella).
 - Arrastrar un **origen** añade su talento; una **formación** pide sus especialidades con los ejemplos del manual; una **funda** se equipa con sus mejoras.
+- **Arrastrar y soltar**: objetos y carpetas de objetos sobre la hoja (se resalta al arrastrar); personajes sobre la hoja de un vehículo para asignar el piloto; objetos de una hoja a otra; reordenar dentro de una lista; atributos y objetos a la barra de macros.
+- Clic en el nombre de un objeto para desplegar su descripción en la hoja; Mayús+clic en un atributo o arma tira sin diálogo.
+- Las armas de la armería de *Centinela* solo funcionan con funda de combate.
 - Comandos de chat: `/eo cuerpo`, `/eo memoria`, `/eo estres`, `/eo relax`, `/eo panel`. Macro: `game.enlaoscuridad.tirar("violencia")`.
 
 ## Ayudas para el Director
@@ -57,6 +62,27 @@ Todas las hojas tienen scroll vertical.
 - Aplicar heridas de un arma a los objetivos (con opción de ignorar protecciones), estrés de 1 a 3 niveles (*Veterano* resta 1).
 - Iniciativa sin tirada: los PNJ primero (el Director describe) y después los PJ.
 - Estados automáticos en los tokens: agotado, mala postura, cede, muerto/destruido.
+
+## Ajustes
+
+Solo se automatiza lo que aparece en el manual, y cada automatismo se puede desactivar en *Configurar ajustes → En la oscuridad*:
+
+| Ajuste | Ámbito | Por defecto |
+|---|---|---|
+| Abrir diálogo antes de tirar (Mayús invierte) | Cliente | Sí |
+| Definir los desafíos en el diálogo de tirada | Cliente | Sí |
+| Vestir la interfaz con el estilo de En la oscuridad | Cliente | Sí |
+| Avisar al reunir 3 PE | Cliente | Sí |
+| Estados automáticos en los tokens | Mundo | Sí |
+| Aplicar automáticamente los efectos de las tiradas (relajarse, psiónica) | Mundo | Sí |
+| Iniciativa sin tirada (PNJ primero) | Mundo | Sí |
+| Eliminar las heridas temporales al terminar el combate | Mundo | Sí |
+| Marcar como derrotados a los PNJ muertos o que ceden | Mundo | Sí |
+| Avisar en el chat de heridas mortales | Mundo | Sí |
+
+## Soporte y otros sistemas
+
+En *Configurar ajustes → En la oscuridad → Soporte y otros sistemas* (y en la pestaña de ajustes de la barra lateral) puedes **informar de un problema** (incidencia en GitHub con las versiones ya rellenadas, o por correo) y ver el **recopilatorio** con el resto de sistemas y módulos: <https://github.com/elfonochasis/recopilatorio_foundryvtt>.
 
 ## Desarrollo
 

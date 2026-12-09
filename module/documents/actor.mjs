@@ -1,5 +1,6 @@
 import { EO, SYSTEM_ID } from "../config.mjs";
 import { postNotice } from "../helpers/chat.mjs";
+import { ajuste } from "../settings.mjs";
 
 export class EOActor extends Actor {
 
@@ -71,7 +72,8 @@ export class EOActor extends Actor {
       tipo: temporales ? game.i18n.localize("EO.Heridas.temporales").toLowerCase() : ""
     });
     let estado = "";
-    if (this.type === "vehiculo" && this.system.destruido) estado = game.i18n.localize("EO.Vehiculo.destruido");
+    if (ajuste("avisoMuerte") === false) estado = "";
+    else if (this.type === "vehiculo" && this.system.destruido) estado = game.i18n.localize("EO.Vehiculo.destruido");
     else if (total > this.system.heridas.max) estado = game.i18n.localize(this.isPC ? "EO.Heridas.muertoPJ" : "EO.Heridas.muerto");
     else if (this.type === "pnj" && total >= EO.pnjCede) estado = game.i18n.localize("EO.Pnj.cede");
     await postNotice(this, { icon: "heridas", titulo: game.i18n.localize("EO.Heridas.label"), texto: det, estado, origen });

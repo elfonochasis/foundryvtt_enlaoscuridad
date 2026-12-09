@@ -15,6 +15,10 @@ import { onRenderChatMessage } from "./helpers/chat-listeners.mjs";
 import { loadTpls, actorActual, loc, fmt } from "./helpers/utils.mjs";
 import * as Dice from "./dice.mjs";
 import { ataquePNJ, pedirTirada } from "./helpers/peticiones.mjs";
+import { registrarSoporte } from "./soporte.mjs";
+import { registrarAjustes, ajuste } from "./settings.mjs";
+
+registrarSoporte({ id: SYSTEM_ID, tipo: "system", titulo: "En la oscuridad", repo: "https://github.com/elfonochasis/foundryvtt_enlaoscuridad" });
 
 /* -------------------------------------------- */
 /*  Init                                        */
@@ -32,7 +36,23 @@ Hooks.once("init", () => {
       if (!a) return ui.notifications.warn(loc("EO.Aviso.sinActor"));
       return Dice.abrirTirada(a, { attr, ...opts });
     },
-    panel: () => PanelDirector.abrir()
+    panel: () => PanelDirector.abrir(),
+    /** Macro de objeto: arma → ataque, poder → psiónica, armamento de vehículo → tirada, resto → chat. */
+    usarObjeto: async uuid => {
+      const item = await fromUuid(uuid);
+      const actor = item?.actor;
+      if (!item || !actor) return ui.notifications.warn(loc("EO.Aviso.macroSinActor"));
+      if (item.type === "arma") return Dice.abrirTirada(actor, { attr: "violencia", kind: "ataque", armaId: item.id, tier: "combate" });
+      if (item.type === "poder") return Dice.tiradaPsionica(actor, item);
+      if (item.type === "armaVehiculo") return Dice.tiradaVehiculo(actor, { attr: item.system.heridas ? "violencia" : "tecnologia", armaVehiculoId: item.id });
+      return item.toChat();
+    },
+    /** Macro de atributo de un actor concreto. */
+    tirarDe: async (actorUuid, attr) => {
+      const actor = await fromUuid(actorUuid);
+      if (!actor) return ui.notifications.warn(loc("EO.Aviso.macroSinActor"));
+      return Dice.abrirTirada(actor, { attr });
+    }
   };
 
   CONFIG.Actor.documentClass = EOActor;
@@ -73,12 +93,8 @@ Hooks.once("init", () => {
   reg(Actor, NaveSheet, ["nave"], "EO.Hojas.nave");
   reg(Item, EOItemSheet, Object.keys(CONFIG.Item.dataModels), "EO.Hojas.item");
 
-  // Ajustes.
-  game.settings.register(SYSTEM_ID, "autoEstados", {
-    name: "EO.Ajustes.autoEstados", hint: "EO.Ajustes.autoEstadosHint",
-    scope: "world", config: true, type: Boolean, default: true
-  });
-  game.settings.register(SYSTEM_ID, "bienvenida", { scope: "world", config: false, type: String, default: "" });
+  registrarAjustes();
+  if (ajuste("temaInterfaz") !== false) document.body.classList.add("eo-ui");
 
   registrarHelpers();
   loadTpls([
@@ -174,6 +190,7 @@ Hooks.on("renderActorDirectory", (app, html) => {
 
 /** Iniciativa fija sin tirada: PNJ primero, luego PJ. */
 Hooks.on("preCreateCombatant", (combatant) => {
+  if (ajuste("iniciativaFija") === false) return;
   const ini = combatant.actor?.system?.iniciativa;
   if (ini !== undefined) combatant.updateSource({ initiative: ini });
 });
@@ -181,8 +198,17 @@ Hooks.on("preCreateCombatant", (combatant) => {
 /** Estados automáticos (agotado, muerte, PNJ que cede). Solo el DJ activo. */
 Hooks.on("updateActor", async (actor, changes) => {
   if (game.users.activeGM?.id !== game.user.id) return;
-  if (!game.settings.get(SYSTEM_ID, "autoEstados")) return;
   if (!foundry.utils.hasProperty(changes, "system")) return;
+  PanelDirector.refrescar();
+  // Derrotados en el registro de combate.
+  if (ajuste("derrotaAuto") !== false && actor.type !== "personaje" && game.combat) {
+    const s = actor.system;
+    const derrotado = !!(s.muerto || s.cede || s.quebrado || s.destruido);
+    for (const c of game.combat.combatants.filter(c => c.actor?.uuid === actor.uuid && c.defeated !== derrotado)) {
+      await c.update({ defeated: derrotado });
+    }
+  }
+  if (!ajuste("autoEstados")) return;
   const s = actor.system;
   const toggle = (id, active, overlay = false) => actor.toggleStatusEffect?.(id, { active, overlay });
   try {
@@ -198,5 +224,43 @@ Hooks.on("updateActor", async (actor, changes) => {
       await toggle("dead", !!s.destruido, true);
     }
   } catch (err) { console.warn(`${SYSTEM_ID} | estados`, err); }
-  PanelDirector.refrescar();
+});
+
+/** Aviso al reunir 3 PE. */
+Hooks.on("updateActor", (actor, changes, opts, userId) => {
+  if (userId !== game.user.id || actor.type !== "personaje") return;
+  if (foundry.utils.getProperty(changes, "system.pe.value") === undefined || ajuste("avisoAvance") === false) return;
+  if (actor.system.pe.value >= CONFIG.EO.peAvance) ui.notifications.info(fmt("EO.Aviso.avance", { nombre: actor.name }));
+});
+
+/** Arrastrar objetos o atributos de la hoja a la barra de macros. */
+Hooks.on("hotbarDrop", (bar, data, slot) => {
+  let command, name, img;
+  if (data.type === "eoAtributo") {
+    const actor = fromUuidSync(data.actorUuid);
+    if (!actor) return;
+    const attr = CONFIG.EO.atributos[data.attr];
+    command = `game.enlaoscuridad.tirarDe("${data.actorUuid}", "${data.attr}");`;
+    name = `${actor.name}: ${loc(attr.label)}`;
+    img = CONFIG.EO.icon(attr.icon);
+  } else if (data.type === "Item" && data.uuid && !data.uuid.startsWith("Compendium")) {
+    const item = fromUuidSync(data.uuid);
+    if (!item?.parent) return;
+    command = `game.enlaoscuridad.usarObjeto("${data.uuid}");`;
+    name = `${item.parent.name}: ${item.name}`;
+    img = item.img;
+  } else return;
+  (async () => {
+    let macro = game.macros.find(m => m.command === command);
+    macro ??= await Macro.create({ name, type: "script", img, command });
+    game.user.assignHotbarMacro(macro, slot);
+  })();
+  return false;
+});
+
+/** Fin del encuentro: las heridas temporales desaparecen (pág. 31). */
+Hooks.on("deleteCombat", async combat => {
+  if (game.users.activeGM?.id !== game.user.id || ajuste("temporalesAuto") === false) return;
+  const actores = new Set(combat.combatants.map(c => c.actor).filter(Boolean));
+  for (const a of actores) if (a.system?.heridas?.temporales) await a.finCombate();
 });

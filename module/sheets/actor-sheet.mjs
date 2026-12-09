@@ -2,11 +2,12 @@ import { EO, SYSTEM_ID } from "../config.mjs";
 import { enrich, loc, fmt, DialogV2, FormDataExt, renderTpl } from "../helpers/utils.mjs";
 import * as Dice from "../dice.mjs";
 import { ataquePNJ } from "../helpers/peticiones.mjs";
-import { postNotice } from "../helpers/chat.mjs";
+import { conDialogo } from "../settings.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const BaseActorSheet = foundry.applications.sheets.ActorSheetV2;
-const NEEDS_OWN_DRAGDROP = !("_onDropDocument" in BaseActorSheet.prototype);
+const DragDropImpl = () => foundry.applications?.ux?.DragDrop?.implementation ?? globalThis.DragDrop;
+const TE = () => foundry.applications?.ux?.TextEditor?.implementation ?? globalThis.TextEditor;
 
 /** Construye pips (casillas) para heridas/estrés. */
 export function pips(max, value, temporales = 0, extra = 0) {
@@ -39,12 +40,16 @@ export class EOActorSheet extends HandlebarsApplicationMixin(BaseActorSheet) {
       atacarPNJ: EOActorSheet.#onAtacarPNJ,
       aplicarHeridas: EOActorSheet.#onAplicarHeridas,
       finCombate: EOActorSheet.#onFinCombate,
-      tiradaArma: EOActorSheet.#onTiradaArma
+      tiradaArma: EOActorSheet.#onTiradaArma,
+      itemDesplegar: EOActorSheet.#onItemDesplegar
     }
   };
 
   /** Pestaña activa por grupo (se conserva entre renders). */
   tabGroups = { primary: "perfil" };
+
+  /** Objetos desplegados (se conserva entre renders). */
+  _abiertos = new Set();
 
   get actor() { return this.document; }
 
@@ -62,6 +67,11 @@ export class EOActorSheet extends HandlebarsApplicationMixin(BaseActorSheet) {
       proteccion: actor.proteccion
     });
     ctx.items = this._agruparItems();
+    ctx.abiertos = {};
+    for (const id of this._abiertos) {
+      const it = actor.items.get(id);
+      if (it) ctx.abiertos[id] = await enrich(it.system.descripcion || `<p class="eo-empty">${loc("EO.Comun.sinDescripcion")}</p>`, it);
+    }
     return ctx;
   }
 
@@ -100,20 +110,37 @@ export class EOActorSheet extends HandlebarsApplicationMixin(BaseActorSheet) {
       this._activarTab();
     }));
     this._activarTab();
-    // Clic derecho en pips: heridas temporales.
+    // Clic derecho en casillas de heridas: herida temporal.
     el.querySelectorAll("[data-action='pip']").forEach(p => p.addEventListener("contextmenu", ev => {
       ev.preventDefault();
       EOActorSheet.#onPip.call(this, ev, p, true);
     }));
-    // Arrastrar objetos.
+    // Descripciones desplegadas.
     el.querySelectorAll(".eo-item[data-item-id]").forEach(li => {
+      li.classList.toggle("abierto", this._abiertos.has(li.dataset.itemId));
       li.setAttribute("draggable", "true");
-      li.addEventListener("dragstart", ev => this._onDragStart(ev), false);
     });
-    if (NEEDS_OWN_DRAGDROP && !this._eoDropBound) {
-      el.addEventListener("dragover", ev => ev.preventDefault());
-      el.addEventListener("drop", ev => this._onDrop(ev));
-      this._eoDropBound = true;
+    el.querySelectorAll("[data-drag-attr]").forEach(a => a.setAttribute("draggable", "true"));
+
+    // Arrastrar y soltar: objetos y atributos salen de la hoja (a la barra de macros,
+    // a otra hoja...) y la hoja acepta objetos, actores, carpetas y compendios.
+    this._eoDD ??= new (DragDropImpl())({
+      dragSelector: ".eo-item[data-item-id], [data-drag-attr]",
+      dropSelector: null,
+      permissions: { dragstart: () => true, drop: () => this.isEditable },
+      callbacks: { dragstart: this._onDragStart.bind(this), dragover: ev => ev.preventDefault(), drop: this._onDrop.bind(this) }
+    });
+    this._eoDD.bind(el);
+
+    // Resaltar la hoja mientras se arrastra algo encima.
+    if (this.isEditable && !this._eoResaltado) {
+      this._eoResaltado = true;
+      let n = 0;
+      const quitar = () => { n = 0; el.classList.remove("eo-soltando"); };
+      el.addEventListener("dragenter", () => { n++; el.classList.add("eo-soltando"); });
+      el.addEventListener("dragleave", () => { if (--n <= 0) quitar(); });
+      el.addEventListener("drop", quitar);
+      el.addEventListener("dragend", quitar);
     }
   }
 
@@ -124,25 +151,50 @@ export class EOActorSheet extends HandlebarsApplicationMixin(BaseActorSheet) {
   }
 
   _onDragStart(event) {
-    const li = event.currentTarget.closest?.("[data-item-id]") ?? event.currentTarget;
+    const el = event.currentTarget;
+    if ("link" in (event.target.dataset ?? {})) return;
+    // Atributo → macro de tirada.
+    if (el.dataset?.dragAttr) {
+      event.dataTransfer.setData("text/plain", JSON.stringify({
+        type: "eoAtributo", attr: el.dataset.dragAttr, actorUuid: this.actor.uuid
+      }));
+      return;
+    }
+    const li = el.closest?.("[data-item-id]") ?? el;
     const item = this.actor.items.get(li?.dataset?.itemId);
-    if (!item) return super._onDragStart?.(event);
+    if (!item) return;
     event.dataTransfer.setData("text/plain", JSON.stringify(item.toDragData()));
   }
 
   async _onDrop(event) {
-    const TE = foundry.applications?.ux?.TextEditor?.implementation ?? TextEditor;
-    const data = TE.getDragEventData(event);
+    // La clase base también escucha el soltado: solo se procesa una vez.
+    if (event._eoHecho) return;
+    event._eoHecho = true;
+    this.element?.classList.remove("eo-soltando");
     if (!this.isEditable) return;
+    const data = TE().getDragEventData(event);
+    if (!data?.type) return;
     const allowed = Hooks.call("dropActorSheetData", this.actor, this, data);
     if (allowed === false) return;
-    if (data.type === "Item") {
-      const item = await Item.implementation.fromDropData(data);
-      if (item) return this._onDropItem(event, item);
-    }
-    if (data.type === "Actor") {
-      const a = await Actor.implementation.fromDropData(data);
-      if (a) return this._onDropActor(event, a);
+    switch (data.type) {
+      case "Item": {
+        const item = await Item.implementation.fromDropData(data);
+        if (item) return this._onDropItem(event, item);
+        return;
+      }
+      case "Actor": {
+        const a = await Actor.implementation.fromDropData(data);
+        if (a) return this._onDropActor(event, a);
+        return;
+      }
+      case "Folder": {
+        const folder = await fromUuid(data.uuid);
+        if (folder?.type !== "Item") return;
+        const items = folder.contents?.length ? folder.contents : [];
+        for (const it of items) await this._onDropItem(event, it);
+        return;
+      }
+      case "Compendium": return;
     }
   }
 
@@ -181,20 +233,30 @@ export class EOActorSheet extends HandlebarsApplicationMixin(BaseActorSheet) {
     const attr = target.dataset.attr;
     const kind = target.dataset.kind ?? "atributo";
     const actor = this.actor;
+    const dialogo = conDialogo(event);
     switch (kind) {
-      case "estres": return Dice.tiradaEstres(actor);
+      case "estres": return Dice.tiradaEstres(actor, { dialogo });
       case "relax": return Dice.tiradaRelax(actor);
       case "iar": return Dice.tiradaIAR(actor);
       case "vehiculo": return Dice.tiradaVehiculo(actor, { attr: attr ?? "violencia", armaVehiculoId: target.dataset.itemId });
       case "reparar": return Dice.tiradaReparar(actor);
       case "psionica": return Dice.tiradaPsionica(actor, actor.items.get(target.dataset.itemId));
-      default: return Dice.abrirTirada(actor, { attr, kind });
+      default: return Dice.abrirTirada(actor, { attr, kind, dialogo });
     }
   }
 
   static async #onTiradaArma(event, target) {
     const item = this.actor.items.get(target.closest("[data-item-id]")?.dataset.itemId);
-    return Dice.abrirTirada(this.actor, { attr: "violencia", kind: "ataque", armaId: item?.id, tier: "combate" });
+    return Dice.abrirTirada(this.actor, { attr: "violencia", kind: "ataque", armaId: item?.id, tier: "combate", dialogo: conDialogo(event) });
+  }
+
+  /** Clic en el nombre de un objeto: despliega su descripción en la hoja. */
+  static #onItemDesplegar(event, target) {
+    const id = target.closest("[data-item-id]")?.dataset.itemId;
+    if (!id) return;
+    if (this._abiertos.has(id)) this._abiertos.delete(id);
+    else this._abiertos.add(id);
+    this.render();
   }
 
   static async #onItemCrear(event, target) {

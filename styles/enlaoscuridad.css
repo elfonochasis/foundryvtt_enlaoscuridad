@@ -116,7 +116,7 @@
 .enlaoscuridad a { color: var(--eo-text); }
 .enlaoscuridad a:hover { color: var(--eo-white); text-shadow: 0 0 8px var(--eo-violet); }
 
-.enlaoscuridad button {
+.enlaoscuridad .window-content button {
   font-family: var(--eo-font-head); text-transform: uppercase; letter-spacing: .1em;
   background: linear-gradient(180deg, #15131f, #0a0a10);
   border: 1px solid var(--eo-line-2); border-radius: 0;
@@ -125,9 +125,9 @@
   padding: 4px 10px; min-height: 30px; cursor: pointer;
   transition: border-color .15s, box-shadow .15s, color .15s;
 }
-.enlaoscuridad button:hover:not(:disabled) { border-color: var(--eo-violet); color: var(--eo-white); box-shadow: var(--eo-glow); }
-.enlaoscuridad button:disabled { opacity: .35; cursor: not-allowed; }
-.enlaoscuridad button.usado { color: var(--eo-faint); }
+.enlaoscuridad .window-content button:hover:not(:disabled) { border-color: var(--eo-violet); color: var(--eo-white); box-shadow: var(--eo-glow); }
+.enlaoscuridad .window-content button:disabled { opacity: .35; cursor: not-allowed; }
+.enlaoscuridad .window-content button.usado { color: var(--eo-faint); }
 
 /* --------------------------------------------------------------------------
    Cabecera de hoja
@@ -446,3 +446,45 @@
 .eo-manual .eo-cols-2 { columns: 2; column-gap: 18px; }
 .eo-manual .eo-ficha { border-left: 3px solid #5a4fb0; padding: 4px 10px; margin: 8px 0; }
 .eo-manual img.eo-mapa { max-width: 100%; display: block; margin: 8px auto; border: 1px solid #333; }
+
+/* --------------------------------------------------------------------------
+   Arrastrar y soltar, descripciones desplegables
+   -------------------------------------------------------------------------- */
+.application.enlaoscuridad.eo-sheet .window-content { position: relative; }
+.application.enlaoscuridad.eo-soltando .window-content { outline: 2px dashed var(--eo-violet); outline-offset: -6px; }
+.application.enlaoscuridad.eo-soltando .window-content::after {
+  content: "Suelta para añadir"; position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%);
+  pointer-events: none; z-index: 20; padding: 4px 16px; background: var(--eo-violet); color: #000;
+  font-family: var(--eo-font-head); text-transform: uppercase; letter-spacing: .16em; font-size: 14px;
+}
+.eo-item { flex-wrap: wrap; }
+.eo-item[draggable="true"], [data-drag-attr] { cursor: grab; }
+.eo-item.abierto { border-left-color: var(--eo-cyan); }
+.eo-item-desc {
+  flex: 1 1 calc(100% - 52px); box-sizing: border-box; min-width: 0; margin: 2px 0 4px 42px; padding: 4px 10px; border-left: 1px solid var(--eo-line-2);
+  font-size: 12px; line-height: 1.45; color: var(--eo-dim);
+}
+.eo-item-desc p { margin: 3px 0; }
+
+/* --------------------------------------------------------------------------
+   Interfaz (ajuste «Vestir la interfaz»)
+   -------------------------------------------------------------------------- */
+body.eo-ui {
+  --color-border-highlight: var(--eo-violet);
+  --color-shadow-primary: var(--eo-violet);
+}
+body.eo-ui #sidebar, body.eo-ui #chat, body.eo-ui .chat-sidebar {
+  font-family: var(--eo-font-body);
+}
+body.eo-ui #sidebar h4.divider, body.eo-ui #sidebar .directory-header, body.eo-ui #chat-log .message-sender,
+body.eo-ui .application .window-header .window-title {
+  font-family: var(--eo-font-head); letter-spacing: .08em;
+}
+body.eo-ui #chat-log .chat-message, body.eo-ui .chat-log .chat-message {
+  background: linear-gradient(180deg, #0c0b13, #050507);
+  border: 1px solid var(--eo-line); color: var(--eo-text);
+}
+body.eo-ui #chat-log .chat-message .message-header, body.eo-ui .chat-log .chat-message .message-header { color: var(--eo-dim); }
+body.eo-ui .application.dialog .window-header, body.eo-ui .application.eo-dialog .window-header {
+  background: linear-gradient(90deg, #000, #0d0c16 60%, #000); color: var(--eo-white);
+}

@@ -4,6 +4,7 @@
  */
 import { EO, SYSTEM_ID } from "./config.mjs";
 import { renderTpl, DialogV2, FormDataExt, loc, fmt, escape } from "./helpers/utils.mjs";
+import { ajuste } from "./settings.mjs";
 
 const flagsOf = msg => msg.getFlag(SYSTEM_ID, "roll");
 
@@ -91,21 +92,36 @@ export async function abrirTirada(actor, opts = {}) {
     mod: opts.mod ?? 0,
     titulo: opts.titulo ?? ""
   };
-  const content = await renderTpl("dialog/roll.hbs", data);
-  const result = await DialogV2().wait({
-    window: { title: opts.titulo || fmt("EO.Tirada.titulo", { nombre: actor.name }), icon: "fa-solid fa-dice" },
-    classes: [SYSTEM_ID, "eo-dialog"],
-    position: { width: 460 },
-    content,
-    buttons: [
-      { action: "roll", label: loc("EO.Tirada.tirar"), icon: "fa-solid fa-dice-d6", default: true,
-        callback: (event, button) => new (FormDataExt())(button.form).object },
-      { action: "cancel", label: loc("EO.Comun.cancelar"), icon: "fa-solid fa-xmark" }
-    ],
-    rejectClose: false
-  });
+  let result;
+  if (opts.dialogo === false) {
+    // Tirada rápida: valores por defecto, sin diálogo.
+    result = { attr: data.atributos.find(a => a.selected)?.key ?? "cuerpo", tier: data.tier, espId: "", mod: data.mod,
+      armaId: data.armaId, interfaz: data.interfaz, tactico: false };
+  } else {
+    data.desafios = ajuste("mostrarDesafios") !== false;
+    const content = await renderTpl("dialog/roll.hbs", data);
+    result = await DialogV2().wait({
+      window: { title: opts.titulo || fmt("EO.Tirada.titulo", { nombre: actor.name }), icon: "fa-solid fa-dice" },
+      classes: [SYSTEM_ID, "eo-dialog"],
+      position: { width: 460 },
+      content,
+      buttons: [
+        { action: "roll", label: loc("EO.Tirada.tirar"), icon: "fa-solid fa-dice-d6", default: true,
+          callback: (event, button) => new (FormDataExt())(button.form).object },
+        { action: "cancel", label: loc("EO.Comun.cancelar"), icon: "fa-solid fa-xmark" }
+      ],
+      rejectClose: false
+    });
+  }
   if (!result || result === "cancel") return null;
 
+  if (result.armaId && result.armaId !== "manos") {
+    const it = actor.items.get(result.armaId);
+    if (it?.system?.soloFundaCombate && !/combate/i.test(actor.system.funda?.name ?? "")) {
+      ui.notifications.warn(fmt("EO.Aviso.soloFundaCombate", { arma: it.name }));
+      return null;
+    }
+  }
   let arma = null;
   if (result.armaId === "manos") arma = { id: "manos", name: loc("EO.Arma.manosDesnudas"), heridas: manos, temporales: false };
   else if (result.armaId) arma = armas.find(a => a.id === result.armaId) ?? null;
@@ -204,6 +220,11 @@ async function aplicarAutomaticos(actor, f) {
     if (prev.bloqueo) await actor.update({ "system.usos.psionicaBloqueada": false });
   }
   const ap = {};
+  if (ajuste("efectosAuto") === false) {
+    if (f.kind === "relax") await actor.update({ "system.usos.relajacion": true });
+    f.aplicado = null;
+    return;
+  }
   if (f.kind === "relax") {
     // 6 o menos: elimina 1 nivel; 7 o más: elimina 2. Moral de acero: +1 (págs. 29 y 33).
     let n = f.nivel === "exito" ? 2 : 1;
@@ -248,7 +269,7 @@ async function datosTarjeta(f) {
 
   const reglas = [];
   if (f.kind === "estres" && f.total <= 7) reglas.push({ texto: loc("EO.Estres.niveles") });
-  if (f.kind === "relax") reglas.push({ texto: fmt("EO.Relax.eliminado", { n: f.aplicado?.estresEliminado ?? 0 }) });
+  if (f.kind === "relax" && f.aplicado) reglas.push({ texto: fmt("EO.Relax.eliminado", { n: f.aplicado.estresEliminado ?? 0 }) });
   if (f.kind === "psionica" && f.poder) reglas.push({ texto: `<strong>${escape(f.poder.name)}</strong>: ${f.poder.resumen ?? ""}` });
   if (f.kind === "ataque" || f.kind === "reaccion") {
     if (f.nivel === "alto") reglas.push({ texto: loc("EO.Resultado.extraTexto") });
@@ -338,8 +359,8 @@ export async function repetirSuerte(message) {
 /* -------------------------------------------- */
 
 /** Tirada de estrés: DETERMINACIÓN (pág. 29). */
-export function tiradaEstres(actor) {
-  return abrirTirada(actor, { attr: "determinacion", kind: "estres", tier: "simple", titulo: loc("EO.Estres.tirada") });
+export function tiradaEstres(actor, { dialogo = true } = {}) {
+  return abrirTirada(actor, { attr: "determinacion", kind: "estres", tier: "simple", titulo: loc("EO.Estres.tirada"), dialogo });
 }
 
 /** Relajarse con una actividad favorita (una tirada por día, pág. 29). */

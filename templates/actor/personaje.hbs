@@ -29,7 +29,7 @@
   <section class="eo-attrs">
     {{#each atributos}}
     <div class="eo-attr{{#if deFunda}} de-funda{{/if}}">
-      <a class="eo-attr-roll" data-action="tirar" data-attr="{{key}}" data-tooltip="Tirar 2D6 + {{label}}">
+      <a class="eo-attr-roll" data-action="tirar" data-attr="{{key}}" data-drag-attr="{{key}}" data-tooltip="Tirar 2D6 + {{label}} · Mayús: sin diálogo · Arrastra a la barra de macros">
         <span class="eo-ico grande" style="-webkit-mask-image:url('{{icon}}');mask-image:url('{{icon}}')"></span>
       </a>
       <div class="eo-attr-box">

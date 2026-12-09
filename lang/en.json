@@ -25,9 +25,16 @@
       "autoEstados": "Estados automáticos en los tokens",
       "autoEstadosHint": "Marca automáticamente «Agotado», «Mala postura», «Cede» y «Muerto» según las heridas y el estrés."
     },
-    "Arma": { "manosDesnudas": "Manos desnudas" },
-    "ArmaVehiculo": { "ilimitada": "Nunca se queda sin munición", "usos": "usos" },
-    "Ataque": { "reaccionTitulo": "Reaccionar a {atacante}" },
+    "Arma": {
+      "manosDesnudas": "Manos desnudas"
+    },
+    "ArmaVehiculo": {
+      "ilimitada": "Nunca se queda sin munición",
+      "usos": "usos"
+    },
+    "Ataque": {
+      "reaccionTitulo": "Reaccionar a {atacante}"
+    },
     "Atributo": {
       "cuerpo": "Cuerpo",
       "determinacion": "Determinación",
@@ -58,23 +65,29 @@
       "soloDJ": "Solo el Director de Juego puede abrir este panel.",
       "suerteUsada": "¡Maldito suertudo! ya se ha usado en esta partida.",
       "tablaNoEncontrada": "No se encuentra la tabla en el compendio.",
-      "tipoNoPermitido": "Este actor no admite objetos de tipo {tipo}."
+      "tipoNoPermitido": "Este actor no admite objetos de tipo {tipo}.",
+      "avance": "{nombre} tiene 3 PE: puede elegir una opción de experiencia.",
+      "soloFundaCombate": "{arma} solo funciona con una funda de combate (reconocimiento de ADN).",
+      "macroSinActor": "No se encuentra el actor de esta macro."
     },
     "Bienvenida": {
       "titulo": "Bienvenido a EN LA OSCURIDAD",
-      "texto": "<p>Sistema versión <strong>{version}</strong>.</p><ul><li>Abre el <strong>Panel del Director</strong> (icono del ojo en los controles de token o en el directorio de actores).</li><li>Arrastra <strong>orígenes, formaciones y fundas</strong> de los compendios a la hoja del personaje.</li><li>Comando rápido: <code>/eo memoria</code>, <code>/eo estres</code>, <code>/eo relax</code>, <code>/eo panel</code>.</li><li>Los PNJ no tiran: marca a los PJ como objetivo y usa el icono de ataque del arma del PNJ.</li><li>Las reglas completas y la aventura <em>Centinela</em> están en los compendios.</li></ul>"
+      "texto": "<p>Sistema versión <strong>{version}</strong>.</p><ul><li>Abre el <strong>Panel del Director</strong> (icono del ojo en los controles de token o en el directorio de actores).</li><li>Arrastra <strong>orígenes, formaciones y fundas</strong> de los compendios a la hoja del personaje.</li><li>Comando rápido: <code>/eo memoria</code>, <code>/eo estres</code>, <code>/eo relax</code>, <code>/eo panel</code>.</li><li>Los PNJ no tiran: marca a los PJ como objetivo y usa el icono de ataque del arma del PNJ.</li><li>Las reglas completas y la aventura <em>Centinela</em> están en los compendios.</li><li>Ajustes, avisos de errores y más sistemas: <em>Configurar ajustes → En la oscuridad → Soporte y otros sistemas</em>.</li><li>Mayús+clic en un atributo tira sin diálogo; arrastra atributos y objetos a la barra de macros.</li></ul>"
     },
     "Chat": {
       "estresGanado": "{nombre} gana {n} nivel(es) de estrés.",
       "heridasAplicadas": "{nombre} recibe {cantidad} herida(s) {tipo} − protección {prot} = <strong>{efectivas}</strong>."
     },
-    "Clave": { "ninguna": "— Sin automatización —" },
+    "Clave": {
+      "ninguna": "— Sin automatización —"
+    },
     "Comun": {
       "aplicar": "Aplicar",
       "borrar": "Borrar",
       "borrarConfirmar": "¿Borrar {nombre}?",
       "cancelar": "Cancelar",
-      "nuevo": "Nuevo: {tipo}"
+      "nuevo": "Nuevo: {tipo}",
+      "sinDescripcion": "Sin descripción."
     },
     "Consecuencia": {
       "herida": "Herida",
@@ -89,8 +102,17 @@
       "estres": "Estrés",
       "estresTexto": "El objetivo sufre 1 nivel de estrés."
     },
-    "Coste": { "ninguno": "—", "ilegal": "Ilegal", "restringido": "Restringido" },
-    "Credito": { "minimo": "Mínimo", "estandar": "Estándar", "alto": "Alto", "muyAlto": "Muy alto" },
+    "Coste": {
+      "ninguno": "—",
+      "ilegal": "Ilegal",
+      "restringido": "Restringido"
+    },
+    "Credito": {
+      "minimo": "Mínimo",
+      "estandar": "Estándar",
+      "alto": "Alto",
+      "muyAlto": "Muy alto"
+    },
     "Curar": {
       "curar": "Curar",
       "titulo": "Curación",
@@ -105,7 +127,11 @@
       "pnjRapido": "PNJ rápido",
       "usosRecuperados": "<p>Talentos de un uso por partida recuperados.</p>"
     },
-    "Estado": { "agotado": "Agotado / quebrado", "cede": "Cede (deja de luchar)", "malaPostura": "Mala postura" },
+    "Estado": {
+      "agotado": "Agotado / quebrado",
+      "cede": "Cede (deja de luchar)",
+      "malaPostura": "Mala postura"
+    },
     "Estres": {
       "label": "Estrés",
       "tirada": "Tirada de estrés",
@@ -116,7 +142,9 @@
       "resiste": "Resiste",
       "resisteTexto": "El personaje mantiene su equilibrio psicológico."
     },
-    "Funda": { "origen": "Cuerpo de origen" },
+    "Funda": {
+      "origen": "Cuerpo de origen"
+    },
     "Heridas": {
       "label": "Heridas",
       "temporales": "Temporales",
@@ -133,8 +161,14 @@
       "nave": "Hoja de nave (En la oscuridad)",
       "item": "Hoja de objeto (En la oscuridad)"
     },
-    "Mejora": { "combate": "Mejora de combate", "fisica": "Mejora física", "neurologica": "Mejora neurológica" },
-    "Mejoras": { "interfaz": "Interfaz de combate" },
+    "Mejora": {
+      "combate": "Mejora de combate",
+      "fisica": "Mejora física",
+      "neurologica": "Mejora neurológica"
+    },
+    "Mejoras": {
+      "interfaz": "Interfaz de combate"
+    },
     "Nave": {
       "iar": "IAR",
       "tirada": "Combate espacial",
@@ -151,7 +185,9 @@
       "cede": "Ha sufrido 2 heridas: la mayor parte de las personas cesa de luchar.",
       "quebrado": "5 niveles de estrés: el PNJ cede inmediatamente (puede «quebrarse» en un interrogatorio)."
     },
-    "Proteccion": { "label": "Protección" },
+    "Proteccion": {
+      "label": "Protección"
+    },
     "Psionica": {
       "label": "Psiónica",
       "aviso": "El usuario de poderes psiónicos hace una tirada de DETERMINACIÓN. Con 7-9 encaja 1 herida; con 6 o menos encaja 2 heridas y no puede volver a utilizar sus poderes durante 24 horas.",
@@ -194,7 +230,10 @@
       "vehiculo": "Vehículo",
       "nave": "Nave"
     },
-    "Talento": { "origen": "Talento de origen", "experiencia": "Talento de experiencia" },
+    "Talento": {
+      "origen": "Talento de origen",
+      "experiencia": "Talento de experiencia"
+    },
     "Talentos": {
       "curiosidad": "Curiosidad científica",
       "maestro": "Maestro",

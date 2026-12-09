@@ -33,9 +33,11 @@
   <label>Orden táctica</label>
   <label class="eo-checkline"><input type="checkbox" name="tactico"/> Sigo al pie de la letra la orden de un aliado con Táctico</label>
 
+  {{#if desafios}}
   <label class="full eo-sub">Definir los desafíos</label>
   <label>Lo que buscas</label><input type="text" name="objetivo" placeholder="Si tengo éxito..."/>
   <label>Lo que arriesgas</label><input type="text" name="riesgo" placeholder="Con 6 o menos..."/>
+  {{/if}}
 
   {{#if agotado}}<p class="eo-tag aviso full">Agotado (5 niveles de estrés): no hay bonificador de atributo.</p>{{/if}}
   {{#if malaPostura}}<p class="eo-tag aviso full">Mala postura: el Director indica la penalización de esta tirada (usa el modificador).</p>{{/if}}
