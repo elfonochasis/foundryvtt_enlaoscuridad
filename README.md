@@ -1,4 +1,10 @@
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B83H7BQ)
+
 # EN LA OSCURIDAD — sistema para Foundry VTT
+
+[![Última versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_enlaoscuridad?label=versi%C3%B3n)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest)
+![Foundry v13–v14](https://img.shields.io/badge/Foundry-v13%20%E2%80%93%20v14-orange)
+[![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_enlaoscuridad/total?label=descargas)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases)
 
 Sistema para jugar a **EN LA OSCURIDAD** (Kobayashi · The Hills Press) en Foundry VTT **v14** (compatible con **v13**).
 Ciencia ficción transhumanista: fundas corporales, portales de origen extraterrestre y vestigios alienígenas.
@@ -82,7 +88,11 @@ Solo se automatiza lo que aparece en el manual, y cada automatismo se puede desa
 
 ## Soporte y otros sistemas
 
-En *Configurar ajustes → En la oscuridad → Soporte y otros sistemas* (y en la pestaña de ajustes de la barra lateral) puedes **informar de un problema** (incidencia en GitHub con las versiones ya rellenadas, o por correo) y ver el **recopilatorio** con el resto de sistemas y módulos: <https://github.com/elfonochasis/recopilatorio_foundryvtt>.
+Dentro de Foundry, en **Configurar ajustes → En la oscuridad → Soporte y otros sistemas** o con los botones de la sección **Soporte y comunidad** de la pestaña de ajustes, tienes:
+
+- **Informar de un error:** abre una [incidencia en GitHub](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/issues) o un correo a [elfonochasis@gmail.com](mailto:elfonochasis@gmail.com) con el diagnóstico ya rellenado (versiones, módulos activos y últimos errores de la consola). También puedes copiarlo para pegarlo donde quieras.
+- **Más sistemas y módulos:** el catálogo del [recopilatorio](https://github.com/elfonochasis/recopilatorio_foundryvtt), con lo que ya usas marcado, aviso cuando hay una versión nueva y el manifiesto de cada uno listo para copiar.
+- **Apoyar el proyecto** en [Ko-fi](https://ko-fi.com/elfonochasis): todo esto se hace en ratos libres y es gratis.
 
 ## Desarrollo
 
