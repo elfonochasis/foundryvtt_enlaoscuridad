@@ -1,5 +1,7 @@
 # EN LA OSCURIDAD — sistema para Foundry VTT
 
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_enlaoscuridad?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_enlaoscuridad%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_enlaoscuridad/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases) [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B83H7BQ)
+
 Sistema para jugar a **EN LA OSCURIDAD** (Kobayashi · The Hills Press) en Foundry VTT **v14** (compatible con **v13**).
 Ciencia ficción transhumanista: fundas corporales, portales de origen extraterrestre y vestigios alienígenas.
 **2D6 + atributo ≥ 7**. Solo tiran los jugadores.
@@ -82,7 +84,11 @@ Solo se automatiza lo que aparece en el manual, y cada automatismo se puede desa
 
 ## Soporte y otros sistemas
 
-En *Configurar ajustes → En la oscuridad → Soporte y otros sistemas* (y en la pestaña de ajustes de la barra lateral) puedes **informar de un problema** (incidencia en GitHub con las versiones ya rellenadas, o por correo) y ver el **recopilatorio** con el resto de sistemas y módulos: <https://github.com/elfonochasis/recopilatorio_foundryvtt>.
+Dentro de Foundry, en **Configurar ajustes → En la oscuridad → Soporte y otros sistemas** o con los botones de la sección **Soporte y comunidad** de la pestaña de ajustes, tienes:
+
+- **Informar de un error:** abre una [incidencia en GitHub](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/issues) o un correo a [elfonochasis@gmail.com](mailto:elfonochasis@gmail.com) con el diagnóstico ya rellenado (versiones, módulos activos y últimos errores de la consola). También puedes copiarlo para pegarlo donde quieras.
+- **Más sistemas y módulos:** el catálogo del [recopilatorio](https://github.com/elfonochasis/recopilatorio_foundryvtt), con lo que ya usas marcado, aviso cuando hay una versión nueva y el manifiesto de cada uno listo para copiar.
+- **Apoyar el proyecto** en [Ko-fi](https://ko-fi.com/elfonochasis): todo esto se hace en ratos libres y es gratis.
 
 ## Desarrollo
 
