@@ -293,7 +293,6 @@ async function datosTarjeta(f) {
     puedeRepetirUnos: hayUnos && !f.repetidos && fuentes.length > 0,
     fuentesUnos: fuentes.join(", "),
     puedeSuerte: !!suertudo && !suertudo.system.usado && !f.suerte,
-    combate: ["ataque", "reaccion"].includes(f.kind) || f.tier === "combate",
     exitoArma: f.arma && f.arma.heridas > 0 && ["alto", "medio", "exito"].includes(f.nivel),
     sufre: ["bajo", "medio", "fallo"].includes(f.nivel) && actor?.system?.heridas && !["relax", "psionica", "estres", "iar", "vehiculo", "reparar"].includes(f.kind),
     targets,

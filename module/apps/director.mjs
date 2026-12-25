@@ -1,5 +1,5 @@
 import { EO, SYSTEM_ID } from "../config.mjs";
-import { loc, fmt, DialogV2, FormDataExt, renderTpl } from "../helpers/utils.mjs";
+import { loc, fmt, DialogV2, FormDataExt, renderTpl, controlesAccesibles } from "../helpers/utils.mjs";
 import { pips } from "../sheets/actor-sheet.mjs";
 import { pedirTirada } from "../helpers/peticiones.mjs";
 import { postNotice } from "../helpers/chat.mjs";
@@ -58,6 +58,11 @@ export class PanelDirector extends HandlebarsApplicationMixin(ApplicationV2) {
 
   get personajes() {
     return game.actors.filter(a => a.type === "personaje" && a.hasPlayerOwner);
+  }
+
+  _onRender(context, options) {
+    super._onRender?.(context, options);
+    controlesAccesibles(this.element);
   }
 
   async _prepareContext() {

@@ -2,9 +2,8 @@
   <header class="eo-head compacta item">
     <div class="eo-portrait-wrap"><img class="eo-portrait" src="{{item.img}}" alt="" data-action="editarImagen"/></div>
     <div class="eo-head-main">
-      <div class="eo-kicker">{{tipo}}</div>
       <input class="eo-name" type="text" name="name" value="{{item.name}}"/>
-      <div class="eo-item-acciones"><a data-action="aChat"><i class="fa-solid fa-comment"></i> Mostrar en el chat</a></div>
+      <div class="eo-item-acciones"><span class="eo-tag">{{tipo}}</span> <a data-action="aChat"><i class="fa-solid fa-comment"></i> Mostrar en el chat</a></div>
     </div>
   </header>
   <section class="eo-item-body">

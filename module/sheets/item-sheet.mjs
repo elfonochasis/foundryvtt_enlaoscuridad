@@ -1,5 +1,5 @@
 import { EO, SYSTEM_ID } from "../config.mjs";
-import { enrich, loc } from "../helpers/utils.mjs";
+import { enrich, loc, controlesAccesibles } from "../helpers/utils.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 
@@ -12,8 +12,6 @@ export class EOItemSheet extends HandlebarsApplicationMixin(foundry.applications
     form: { submitOnChange: true },
     actions: {
       editarImagen: EOItemSheet.#onEditarImagen,
-      listaAnadir: EOItemSheet.#onListaAnadir,
-      listaQuitar: EOItemSheet.#onListaQuitar,
       aChat: EOItemSheet.#onAChat
     }
   };
@@ -57,24 +55,15 @@ export class EOItemSheet extends HandlebarsApplicationMixin(foundry.applications
     return data;
   }
 
+  _onRender(context, options) {
+    super._onRender?.(context, options);
+    controlesAccesibles(this.element);
+  }
+
   static async #onEditarImagen() {
     if (!this.isEditable) return;
     const FP = foundry.applications?.apps?.FilePicker?.implementation ?? FilePicker;
     return new FP({ type: "image", current: this.item.img, callback: path => this.item.update({ img: path }) }).browse();
-  }
-
-  static async #onListaAnadir(event, target) {
-    const key = target.dataset.key;
-    const list = [...(this.item.system[key] ?? []), "—"];
-    return this.item.update({ [`system.${key}`]: list });
-  }
-
-  static async #onListaQuitar(event, target) {
-    const key = target.dataset.key;
-    const i = Number(target.dataset.i);
-    const list = [...(this.item.system[key] ?? [])];
-    list.splice(i, 1);
-    return this.item.update({ [`system.${key}`]: list });
   }
 
   static #onAChat() { return this.item.toChat(); }

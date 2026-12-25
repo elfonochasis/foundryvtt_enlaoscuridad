@@ -29,9 +29,19 @@ export function actorActual() {
   return token?.actor ?? game.user.character ?? null;
 }
 
-/** Usuarios propietarios (no DJ) de un actor. */
-export function propietarios(actor) {
-  return game.users.filter(u => !u.isGM && actor.testUserPermission(u, "OWNER"));
+/** Los controles con data-action que no son botones se pueden usar con el teclado. */
+export function controlesAccesibles(root) {
+  for (const el of root.querySelectorAll("[data-action]:not(button):not(input):not(select), [data-eo-tab]")) {
+    if (el.hasAttribute("tabindex")) continue;
+    el.tabIndex = 0;
+    el.setAttribute("role", "button");
+    if (el.dataset.tooltip && !el.textContent.trim()) el.setAttribute("aria-label", el.dataset.tooltip);
+    el.addEventListener("keydown", ev => {
+      if (ev.key !== "Enter" && ev.key !== " ") return;
+      ev.preventDefault();
+      el.click();
+    });
+  }
 }
 
 export const escape = s => foundry.utils.escapeHTML?.(String(s ?? "")) ?? String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c]));

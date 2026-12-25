@@ -1,5 +1,5 @@
 import { EO, SYSTEM_ID } from "../config.mjs";
-import { enrich, loc, fmt, DialogV2, FormDataExt, renderTpl } from "../helpers/utils.mjs";
+import { enrich, loc, fmt, DialogV2, FormDataExt, renderTpl, controlesAccesibles } from "../helpers/utils.mjs";
 import * as Dice from "../dice.mjs";
 import { ataquePNJ } from "../helpers/peticiones.mjs";
 import { conDialogo } from "../settings.mjs";
@@ -121,6 +121,7 @@ export class EOActorSheet extends HandlebarsApplicationMixin(BaseActorSheet) {
       li.setAttribute("draggable", "true");
     });
     el.querySelectorAll("[data-drag-attr]").forEach(a => a.setAttribute("draggable", "true"));
+    controlesAccesibles(el);
 
     // Arrastrar y soltar: objetos y atributos salen de la hoja (a la barra de macros,
     // a otra hoja...) y la hoja acepta objetos, actores, carpetas y compendios.

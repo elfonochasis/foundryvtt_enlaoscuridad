@@ -18,9 +18,19 @@ export function onRenderChatMessage(message, html) {
     if (!actor?.isOwner) el.remove();
   });
   root.querySelectorAll("[data-eo-action]").forEach(btn => {
-    btn.addEventListener("click", ev => {
+    btn.addEventListener("click", async ev => {
       ev.preventDefault();
-      onAction(message, btn.dataset, btn).catch(err => { console.error(err); ui.notifications.error(err.message); });
+      if (btn.disabled) return;
+      btn.disabled = true;   // evita aplicar dos veces la misma consecuencia con un doble clic
+      try {
+        const hecho = await onAction(message, btn.dataset, btn);
+        if (hecho !== undefined && hecho !== null) btn.classList.add("hecho");
+      } catch (err) {
+        console.error(err);
+        ui.notifications.error(err.message);
+      } finally {
+        btn.disabled = false;
+      }
     });
   });
 }
@@ -42,8 +52,10 @@ async function onAction(message, data, btn) {
   const actor = f.actorUuid ? await fromUuid(f.actorUuid) : null;
   switch (data.eoAction) {
 
-    case "repetir-unos": return repetirUnos(message);
-    case "suerte": return repetirSuerte(message);
+    case "repetir-unos":
+    case "suerte":
+      if (message.getFlag(SYSTEM_ID, "superada")) return null;   // ya repetida
+      return data.eoAction === "suerte" ? repetirSuerte(message) : repetirUnos(message);
 
     /* Daño del arma a los objetivos marcados al tirar (o a los actuales). */
     case "herir-objetivos": {
@@ -59,7 +71,7 @@ async function onAction(message, data, btn) {
           origen: `${actor?.name ?? ""} · ${f.arma?.name ?? ""}`
         });
       }
-      return;
+      return true;
     }
 
     /* Consecuencia: herida al personaje (o al vehículo). */
