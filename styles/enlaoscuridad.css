@@ -133,7 +133,15 @@
 /* --------------------------------------------------------------------------
    Cabecera de hoja
    -------------------------------------------------------------------------- */
-.eo-head { display: flex; gap: 16px; align-items: stretch; margin-bottom: 14px; }
+.eo-head {
+  display: flex; gap: 16px; align-items: stretch;
+  margin: -14px -16px 14px; padding: 16px 16px 14px;
+  border-bottom: 1px solid var(--eo-line);
+  /* Campo profundo de Webb (NASA, ESA, CSA, STScI), oscurecido tras el texto */
+  background:
+    linear-gradient(90deg, rgba(8, 8, 12, .45) 0, rgba(8, 8, 12, .78) 150px, rgba(8, 8, 12, .5) 65%, rgba(8, 8, 12, .15)),
+    url("../assets/ui/campo-profundo.webp") center 40% / cover no-repeat, #050508;
+}
 .eo-portrait-wrap { position: relative; flex: 0 0 auto; }
 .eo-portrait {
   width: 132px; height: 132px; object-fit: cover; border: 1px solid var(--eo-line-2);
@@ -272,7 +280,7 @@
 .eo-item:hover { border-color: var(--eo-line-2); }
 .eo-item.inactivo { opacity: .55; }
 .eo-item-img { width: 34px; height: 34px; border: none; cursor: pointer; flex: 0 0 auto; }
-.eo-item-name { flex: 1 1 auto; display: flex; flex-direction: column; min-width: 0; cursor: pointer; }
+.eo-item-name { flex: 1 1 0; display: flex; flex-direction: column; min-width: 0; cursor: pointer; }
 .eo-item-title { font-family: var(--eo-font-head); font-size: 16px; letter-spacing: .05em; color: var(--eo-white); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .eo-item-name small { color: var(--eo-dim); font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .eo-item-extra { display: flex; align-items: center; gap: 6px; }
@@ -497,3 +505,27 @@ body.eo-ui .application.dialog .window-header, body.eo-ui .application.eo-dialog
   .enlaoscuridad *, .eo-card * { transition: none !important; }
   .enlaoscuridad .eo-quick button:active, .eo-card-buttons button:active { transform: none; }
 }
+
+/* --------------------------------------------------------------------------
+   Marcos de esquinas (inspirados en los «frame corners» de Arwes, MIT)
+   -------------------------------------------------------------------------- */
+.eo-portrait-wrap, .eo-attr, .eo-regla, .eo-xp, .eo-card.eo-roll { position: relative; }
+.eo-portrait-wrap::after, .eo-attr::after, .eo-regla::after, .eo-xp::after, .eo-card.eo-roll::after {
+  --c: var(--eo-violet); --s: 9px; --w: 1px; --o: -3px;
+  content: ""; position: absolute; inset: var(--o); pointer-events: none;
+  background:
+    linear-gradient(var(--c), var(--c)) top left / var(--s) var(--w),
+    linear-gradient(var(--c), var(--c)) top left / var(--w) var(--s),
+    linear-gradient(var(--c), var(--c)) top right / var(--s) var(--w),
+    linear-gradient(var(--c), var(--c)) top right / var(--w) var(--s),
+    linear-gradient(var(--c), var(--c)) bottom left / var(--s) var(--w),
+    linear-gradient(var(--c), var(--c)) bottom left / var(--w) var(--s),
+    linear-gradient(var(--c), var(--c)) bottom right / var(--s) var(--w),
+    linear-gradient(var(--c), var(--c)) bottom right / var(--w) var(--s);
+  background-repeat: no-repeat;
+}
+.eo-attr::after, .eo-regla::after, .eo-xp::after { --o: -1px; --c: var(--eo-line-2); }
+.eo-attr.de-funda::after { --c: var(--eo-cyan); }
+.eo-regla::after { --c: rgba(95, 212, 230, .7); }
+.eo-card.eo-roll::after { --o: -5px; --s: 8px; }
+.eo-portrait-wrap::after { --s: 14px; }

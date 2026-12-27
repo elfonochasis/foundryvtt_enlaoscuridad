@@ -13,6 +13,10 @@ Iconos de [game-icons.net](https://game-icons.net/) bajo licencia [CC BY 3.0](ht
 obra de **Lorc**, **Delapouite**, **Skoll**, **sbed**, **Darkzaitzev**, **Andy Meneely** y **John Colburn**.
 Se han recoloreado y adaptado (fondo y degradado) para el estilo del sistema.
 
+## Imágenes y marcos
+- Fondo de las cabeceras: *Webb's First Deep Field* (SMACS 0723), telescopio espacial James Webb. Crédito: **NASA, ESA, CSA, STScI**. Fotografía real; recortada, oscurecida y entonada con la paleta del sistema (`assets/ui/campo-profundo.webp`).
+- Los marcos de esquinas están hechos en CSS, inspirados en los *frame corners* de [Arwes](https://github.com/arwes/arwes) (MIT); no se copia código.
+
 ## Tipografías
 - Saira Extra Condensed (Omnibus-Type) — SIL Open Font License 1.1 (`fonts/OFL-Saira.txt`)
 - Lora (Cyreal) — SIL Open Font License 1.1 (`fonts/OFL-Lora.txt`)
