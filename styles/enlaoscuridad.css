@@ -529,3 +529,103 @@ body.eo-ui .application.dialog .window-header, body.eo-ui .application.eo-dialog
 .eo-regla::after { --c: rgba(95, 212, 230, .7); }
 .eo-card.eo-roll::after { --o: -5px; --s: 8px; }
 .eo-portrait-wrap::after { --s: 14px; }
+
+/* ==========================================================================
+   Composición «Expediente de reenfundado»
+   Columna negra de la funda a la izquierda (retrato, CUERPO, fundas y
+   mejoras) y expediente a la derecha. Barra negativa blanca y recuadros
+   compartidos, como la hoja del manual.
+   ========================================================================== */
+.application.personaje .eo-scroll { padding: 0; }
+.eo-exp { display: grid; grid-template-columns: 236px minmax(0, 1fr); min-height: 100%; }
+.eo-exp-side { background: #000; border-right: 1px solid var(--eo-line); padding-bottom: 18px; }
+.eo-ret {
+  height: 300px; display: grid; place-items: center;
+  background: linear-gradient(#0000 50%, #000), url("../assets/ui/campo-profundo.webp") center / cover no-repeat;
+}
+.eo-ret .eo-portrait { width: 196px; height: 196px; }
+.eo-ret.eo-portrait-wrap::after { inset: 49px 17px; --s: 14px; }
+.eo-ret .eo-sello { left: 20px; right: 20px; bottom: 52px; }
+.eo-funda-actual { padding: 4px 16px 12px; border-bottom: 1px solid var(--eo-line); }
+.eo-side-label { display: block; font: 600 12px var(--eo-font-head); letter-spacing: .22em; text-transform: uppercase; color: var(--eo-dim); }
+.eo-funda-nombre { display: block; font: 600 22px/1.08 var(--eo-font-head); letter-spacing: .04em; color: var(--eo-white); margin: 2px 0 10px; overflow-wrap: anywhere; }
+.eo-funda-cuerpo { display: flex; align-items: center; gap: 10px; color: var(--eo-cyan); }
+.eo-funda-cuerpo b { width: 42px; height: 42px; display: grid; place-items: center; border: 2px solid currentColor; font: 600 28px var(--eo-font-head); font-variant-numeric: tabular-nums; }
+.eo-funda-cuerpo span { font: 13px var(--eo-font-head); letter-spacing: .16em; text-transform: uppercase; }
+.eo-exp-side > .eo-section-title, .eo-exp-side > .eo-list, .eo-exp-side > .eo-empty { margin-left: 16px; margin-right: 16px; }
+.eo-exp-side .eo-section-title { font-size: 13px; margin-top: 14px; }
+.eo-exp-side .eo-item-title { font-size: 15px; }
+
+.eo-exp-main { padding: 18px 22px 24px; min-width: 0; }
+.eo-ident { margin-bottom: 14px; }
+.eo-ident .eo-name { width: 100%; font-size: 32px; padding-bottom: 6px; }
+.eo-ident .eo-head-grid { gap: 0 12px; margin-top: 4px; grid-template-columns: 96px minmax(0, 1fr); }
+.eo-ident .eo-head-grid > *, .eo-head .eo-head-grid > * { border-bottom: 1px solid #1d1c28; padding: 3px 0; }
+.eo-ident .eo-head-grid input, .eo-ident .eo-head-grid select, .eo-head .eo-head-grid input, .eo-head .eo-head-grid select { background: transparent; border-color: transparent; }
+.eo-ident .eo-head-grid input:hover, .eo-ident .eo-head-grid select:hover, .eo-head .eo-head-grid input:hover, .eo-head .eo-head-grid select:hover { border-color: var(--eo-line); }
+.eo-head.compacta input.eo-name { font-size: 26px; }
+
+/* Atributos: celdas pegadas con bordes compartidos */
+.eo-attrs { gap: 0; border: 1px solid var(--eo-line-2); }
+.eo-attr { border: 0; border-right: 1px solid var(--eo-line-2); background: none; padding: 8px 2px 8px; gap: 2px; }
+.eo-attr:last-child { border-right: 0; }
+.eo-attr::after { display: none; }
+.eo-attr.de-funda { border-color: var(--eo-line-2); background: rgba(95, 212, 230, .05); }
+.eo-attr-box { width: 100%; height: 48px; border: 0; background: none; }
+.enlaoscuridad .eo-attr-val, .enlaoscuridad input.eo-attr-val { font-size: 42px; line-height: 48px; }
+.eo-attr-roll { line-height: 0; }
+.eo-attr-roll .eo-ico.grande { width: 1.5em; height: 1.5em; }
+.eo-attr-label { font-size: 12.5px; }
+.eo-attr-label:hover, .eo-attr-roll:hover { color: var(--eo-violet); }
+
+/* Barra negativa (todas las hojas) */
+.eo-bar { background: var(--eo-white); color: #000; border: 0; }
+.eo-bar .eo-bar-label { color: #000; font-weight: 600; }
+.eo-bar .eo-bar-num { background: #000; color: var(--eo-white); }
+.enlaoscuridad .eo-bar input.eo-mini, .enlaoscuridad .eo-bar input.eo-bar-num-input { background: #fff; color: #000; border: 1px solid #000; }
+.enlaoscuridad .eo-bar input.eo-bar-num-input { background: #000; color: var(--eo-white); border: 0; }
+.eo-bar .eo-pip { border-color: #000; }
+.eo-bar .eo-pips-heridas .eo-pip.llena { background: var(--eo-blood); border-color: var(--eo-blood); }
+.eo-bar .eo-pip.temporal { background: repeating-linear-gradient(45deg, #000 0 2px, transparent 2px 5px); border-color: #000; }
+.eo-bar .eo-pips-estres .eo-pip.llena { background: var(--eo-violet-d); border-color: var(--eo-violet-d); }
+.eo-bar .eo-pip.letal { border-color: #000; opacity: .5; }
+.eo-bar .eo-pip.letal::after { color: #000; }
+@media (hover: hover) { .eo-bar .eo-pip:hover { border-color: var(--eo-violet-d); } }
+.application.personaje .eo-bar { margin: 14px -22px 12px; padding: 8px 22px; }
+.application.personaje .eo-tabs { margin: 0 -22px 12px; padding: 0 18px; top: 0; }
+
+/* Listas sin marco por fila: separadores finos */
+.eo-list { gap: 0; }
+.eo-item { background: none; border: 0; border-bottom: 1px solid #1d1c28; padding: 4px 2px; }
+.eo-item:hover { background: rgba(143, 125, 255, .05); }
+.eo-item.abierto { background: rgba(95, 212, 230, .04); }
+.eo-item-img { width: 30px; height: 30px; }
+
+@container (max-width: 620px) {
+  .eo-exp { grid-template-columns: minmax(0, 1fr); }
+  .eo-exp-main { order: -1; }
+  .eo-ident .eo-name { font-size: 22px; }
+  .eo-tabs { flex-wrap: wrap; }
+  .application.personaje .eo-exp-main .eo-bar { flex-wrap: wrap; row-gap: 8px; }
+  .eo-tab-link { padding: 6px 8px 4px; letter-spacing: .1em; }
+  .eo-attr-label { font-size: 11px; letter-spacing: .06em; }
+  .eo-exp-side { border-right: 0; border-top: 1px solid var(--eo-line); }
+  .eo-ret { height: 240px; }
+  .eo-ret.eo-portrait-wrap::after { inset: 19px calc(50% - 104px); }
+}
+
+/* Tarjetas de chat con la misma lógica: total en negativo */
+.eo-total { background: var(--eo-white); color: #000; padding: 2px 8px; min-width: 52px; }
+.eo-card header { border-bottom-color: var(--eo-line-2); }
+.eo-prot-base { color: var(--eo-dim); font-size: 12px; margin: 0 0 6px; justify-content: flex-end; }
+.application.personaje .eo-bar { flex-wrap: nowrap; gap: 10px; }
+.application.personaje .eo-bar .eo-pip { width: 18px; height: 18px; }
+.eo-exp-side .eo-item { gap: 6px; }
+.eo-exp-side .eo-item-img { width: 26px; height: 26px; }
+.eo-bar .eo-pips { flex-wrap: nowrap; gap: 4px; }
+.application.personaje .eo-bar .eo-bar-block { gap: 8px; min-width: 0; }
+.eo-exp-side .eo-item-desc { margin-left: 32px; flex-basis: calc(100% - 36px); }
+.application.personaje .eo-bar { gap: 18px; justify-content: flex-start; }
+.application.personaje .eo-bar .eo-bar-num { min-width: 34px; padding: 0 6px; }
+.application.personaje .eo-bar .eo-pip { width: 17px; height: 17px; }
+.application.personaje .eo-bar .eo-bar-label { letter-spacing: .14em; }

@@ -1,13 +1,40 @@
 <div class="eo-scroll">
-  {{!-- CABECERA --}}
-  <header class="eo-head">
-    <div class="eo-portrait-wrap">
+  <div class="eo-exp">
+  {{!-- COLUMNA DE LA FUNDA --}}
+  <aside class="eo-exp-side">
+    <div class="eo-ret eo-portrait-wrap">
       <img class="eo-portrait" src="{{actor.img}}" alt="{{actor.name}}" data-action="editarImagen" data-tooltip="Cambiar retrato"/>
       {{#if system.muerto}}<div class="eo-sello muerto">Funda destruida</div>{{else if system.agotado}}<div class="eo-sello agotado">Agotado</div>{{/if}}
     </div>
-    <div class="eo-head-main">
-      <input class="eo-name" type="text" name="name" value="{{actor.name}}" placeholder="Nombre"/>
-      <div class="eo-head-grid">
+    <div class="eo-funda-actual">
+      <span class="eo-side-label">Funda actual</span>
+      <span class="eo-funda-nombre">{{#if funda}}{{funda.name}}{{else}}Cuerpo de origen{{/if}}</span>
+      <div class="eo-funda-cuerpo"><b>{{system.atributos.cuerpo.total}}</b><span>Cuerpo{{#if system.atributos.cuerpo.deFunda}} de la funda{{/if}}</span></div>
+    </div>
+        {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="funda" title="Fundas" type="funda" pack="fundas"}}
+        {{#if fundas.length}}
+        <ol class="eo-list">
+          {{#each fundas as |f|}}
+          {{#> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=f inactivo=(not f.system.equipada)}}
+            <a class="eo-toggle {{#if f.system.equipada}}on{{/if}}" data-action="itemToggle" data-field="system.equipada" data-tooltip="{{#if f.system.equipada}}Funda actual{{else}}Descargarse en esta funda{{/if}}"><i class="fa-solid fa-person"></i></a>
+          {{/"systems/enlaoscuridad/templates/parts/item-row.hbs"}}
+          {{/each}}
+        </ol>
+        {{else}}<p class="eo-empty">Arrastra una funda para descargarte en ella.</p>{{/if}}
+
+        {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="mejora" title="Mejoras" type="mejora" pack="mejoras"}}
+        <ol class="eo-list">
+          {{#each mejoras as |m|}}
+          {{> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=m.item inactivo=(not m.activo)}}
+          {{else}}<li class="eo-empty">Sin mejoras.</li>
+          {{/each}}
+        </ol>
+  </aside>
+
+  <div class="eo-exp-main">
+  <header class="eo-ident">
+    <input class="eo-name" type="text" name="name" value="{{actor.name}}" placeholder="Nombre"/>
+    <div class="eo-head-grid">
         <label>Origen</label>
         <div class="eo-field-row">
           <input type="text" name="system.origen" value="{{system.origen}}" placeholder="Arrastra un origen"/>
@@ -20,7 +47,6 @@
         </div>
         <label>Crédito</label>
         <select name="system.credito">{{selectOptions creditoOpts selected=system.credito}}</select>
-      </div>
     </div>
   </header>
 
@@ -52,7 +78,6 @@
     <div class="eo-bar-block" data-tooltip="Protección: se resta a las heridas recibidas">
       <span class="eo-bar-label">Protección</span>
       <span class="eo-bar-num">{{proteccion}}</span>
-      <input class="eo-mini" type="number" name="system.proteccion.base" value="{{system.proteccion.base}}" min="0" data-tooltip="Protección adicional (base)"/>
     </div>
     <div class="eo-bar-block">
       <span class="eo-bar-label">Heridas</span>
@@ -85,29 +110,6 @@
   <section class="eo-tab {{tabs.perfil.cssClass}}" data-tab="perfil">
     <div class="eo-cols">
       <div class="eo-col">
-        {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="funda" title="Funda" type="funda" pack="fundas"}}
-        {{#if fundas.length}}
-        <ol class="eo-list">
-          {{#each fundas as |f|}}
-          {{#> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=f inactivo=(not f.system.equipada)}}
-            <a class="eo-toggle {{#if f.system.equipada}}on{{/if}}" data-action="itemToggle" data-field="system.equipada" data-tooltip="{{#if f.system.equipada}}Funda actual{{else}}Descargarse en esta funda{{/if}}"><i class="fa-solid fa-person"></i></a>
-          {{/"systems/enlaoscuridad/templates/parts/item-row.hbs"}}
-          {{/each}}
-        </ol>
-        {{else}}<p class="eo-empty">Cuerpo de origen. Arrastra una funda para descargarte en ella.</p>{{/if}}
-
-        {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="mejora" title="Mejoras" type="mejora" pack="mejoras"}}
-        <ol class="eo-list">
-          {{#each mejoras as |m|}}
-          {{#> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=m.item inactivo=(not m.activo)}}
-            {{#if m.funda}}<span class="eo-tag" data-tooltip="Mejora de la funda">{{m.funda}}</span>{{/if}}
-          {{/"systems/enlaoscuridad/templates/parts/item-row.hbs"}}
-          {{else}}<li class="eo-empty">Sin mejoras.</li>
-          {{/each}}
-        </ol>
-      </div>
-
-      <div class="eo-col">
         {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="especialidad" title="Especialidades (+2)" type="especialidad"}}
         <ol class="eo-list">
           {{#each items.especialidad as |e|}}
@@ -117,7 +119,8 @@
           {{else}}<li class="eo-empty">Arrastra una formación para obtener sus especialidades.</li>
           {{/each}}
         </ol>
-
+      </div>
+      <div class="eo-col">
         {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="origen" title="Talento de origen" type="talento" tipo="origen"}}
         <ol class="eo-list">
           {{#each talentosOrigen as |t|}}{{> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=t}}
@@ -150,6 +153,7 @@
     </ol>
 
     {{> "systems/enlaoscuridad/templates/parts/header.hbs" icon="arma-proteccion" title="Protección" type="proteccion"}}
+    <label class="eo-checkline eo-prot-base">Protección adicional (además de la equipada) <input class="eo-mini" type="number" name="system.proteccion.base" value="{{system.proteccion.base}}" min="0"/></label>
     <ol class="eo-list">
       {{#each items.proteccion as |p|}}
       {{#> "systems/enlaoscuridad/templates/parts/item-row.hbs" item=p inactivo=(not p.system.equipada)}}
@@ -224,4 +228,6 @@
     {{#if editable}}<prose-mirror name="system.notas" toggled value="{{system.notas}}">{{{enriched.notas}}}</prose-mirror>
     {{else}}<div class="eo-rich">{{{enriched.notas}}}</div>{{/if}}
   </section>
+  </div>
+  </div>
 </div>
