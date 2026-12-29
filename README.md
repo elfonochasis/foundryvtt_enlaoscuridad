@@ -105,3 +105,6 @@ npm run build:packs  # src/packs (JSON) → packs (LevelDB)
 Para trabajar en local, enlaza la carpeta del repositorio en `Data/systems/enlaoscuridad` y ejecuta `npm run build:packs`.
 
 Consulta [CREDITS.md](CREDITS.md) para los créditos del juego, los iconos (game-icons.net, CC BY 3.0) y las tipografías (OFL).
+
+Las capturas de `docs/img` se generan sin Foundry, con las plantillas reales y los datos de los compendios: `npm install --no-save handlebars jsdom playwright` y `node tools/capturas/capturar.mjs` (Chrome o Chromium; ruta en `CHROME` si no se encuentra). Qué se captura está en `tools/capturas/capturas.config.mjs`.
+

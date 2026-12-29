@@ -1,7 +1,7 @@
 {
   "id": "enlaoscuridad",
   "title": "En la oscuridad",
-  "description": "Sistema no oficial para jugar a EN LA OSCURIDAD (Kobayashi, The Hills Press): ciencia ficción transhumanista con fundas corporales, portales extraterrestres y vestigios alienígenas. 2D6 + atributo, solo tiran los jugadores.",
+  "description": "Ciencia ficción transhumanista: fundas corporales, portales y vestigios alienígenas. 2D6 + atributo, panel del Director, ataques de PNJ sin dados y la aventura Centinela.",
   "version": "1.0.0",
   "compatibility": {
     "minimum": "13",
@@ -346,5 +346,20 @@
         "lang"
       ]
     }
-  }
+  },
+  "media": [
+    {
+      "type": "setup",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_enlaoscuridad/main/docs/img/hoja-personaje.png"
+    },
+    {
+      "type": "cover",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_enlaoscuridad/main/docs/img/hoja-personaje.png"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_enlaoscuridad/main/docs/img/hoja-personaje.png",
+      "caption": "Hoja de personaje y tarjeta de tirada"
+    }
+  ]
 }
