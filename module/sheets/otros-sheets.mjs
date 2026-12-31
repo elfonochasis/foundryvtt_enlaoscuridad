@@ -74,7 +74,7 @@ export class VehiculoSheet extends EOActorSheet {
   }
 
   static #onQuitarPiloto() { return this.actor.update({ "system.piloto": "" }); }
-  static async #onAbrirPiloto() { (await pilotoDe(this.actor))?.sheet.render(true); }
+  static async #onAbrirPiloto() { (await pilotoDe(this.actor))?.sheet.render({ force: true }); }
 }
 
 /* -------------------------------------------- */
