@@ -182,11 +182,11 @@ export class PersonajeSheet extends EOActorSheet {
     await this.actor.update(update);
     if (tipo === "especialidad") {
       const [it] = await this.actor.createEmbeddedDocuments("Item", [{ name: loc("EO.Avance.nuevaEspecialidad"), type: "especialidad", img: EO.icon("especialidad") }]);
-      it?.sheet.render(true);
+      it?.sheet.render({ force: true });
       detalle = loc("EO.Avance.especialidad");
     }
     if (tipo === "talento") {
-      game.packs.get(`${SYSTEM_ID}.talentos`)?.render(true);
+      game.packs.get(`${SYSTEM_ID}.talentos`)?.render({ force: true });
       detalle = loc("EO.Avance.talento");
     }
     return postNotice(this.actor, { icon: "pe", titulo: loc("EO.Avance.titulo"), texto: fmt("EO.Avance.chat", { nombre: this.actor.name, detalle }) });
@@ -210,7 +210,7 @@ export class PersonajeSheet extends EOActorSheet {
   }
 
   static #onAbrirCompendio(event, target) {
-    game.packs.get(`${SYSTEM_ID}.${target.dataset.pack}`)?.render(true);
+    game.packs.get(`${SYSTEM_ID}.${target.dataset.pack}`)?.render({ force: true });
   }
 
   static async #onQuitarOrigen() {

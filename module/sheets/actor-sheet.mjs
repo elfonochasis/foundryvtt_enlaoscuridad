@@ -266,12 +266,12 @@ export class EOActorSheet extends HandlebarsApplicationMixin(BaseActorSheet) {
     const system = {};
     if (type === "talento") system.tipo = target.dataset.tipo ?? "experiencia";
     const [item] = await this.actor.createEmbeddedDocuments("Item", [{ name, type, system }]);
-    item?.sheet.render(true);
+    item?.sheet.render({ force: true });
   }
 
   static #onItemEditar(event, target) {
     const item = this.actor.items.get(target.closest("[data-item-id]")?.dataset.itemId);
-    item?.sheet.render(true);
+    item?.sheet.render({ force: true });
   }
 
   static async #onItemBorrar(event, target) {

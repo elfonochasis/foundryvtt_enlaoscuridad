@@ -110,7 +110,7 @@ export class PanelDirector extends HandlebarsApplicationMixin(ApplicationV2) {
   }
 
   static async #onAbrir(event, target) {
-    (await fromUuid(target.closest("[data-uuid]").dataset.uuid))?.sheet.render(true);
+    (await fromUuid(target.closest("[data-uuid]").dataset.uuid))?.sheet.render({ force: true });
   }
 
   static async #onPedir(event, target) {
@@ -182,7 +182,7 @@ export class PanelDirector extends HandlebarsApplicationMixin(ApplicationV2) {
   }
 
   static #onCompendio(event, target) {
-    game.packs.get(`${SYSTEM_ID}.${target.dataset.pack}`)?.render(true);
+    game.packs.get(`${SYSTEM_ID}.${target.dataset.pack}`)?.render({ force: true });
   }
 }
 
