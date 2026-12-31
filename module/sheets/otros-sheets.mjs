@@ -12,7 +12,7 @@ export class PnjSheet extends EOActorSheet {
     classes: ["pnj"],
     position: { width: 640, height: 720 }
   };
-  static PARTS = { sheet: { template: `systems/${SYSTEM_ID}/templates/actor/pnj.hbs`, scrollable: [".eo-scroll"] } };
+  static PARTS = { sheet: { template: `systems/${SYSTEM_ID}/templates/actor/pnj.hbs`, scrollable: [""] } };
   static TABS_DEF = [
     { id: "perfil", label: "EO.Tabs.perfil", icon: "pnj" },
     { id: "notas", label: "EO.Tabs.notas", icon: "tabla" }
@@ -39,7 +39,7 @@ export class VehiculoSheet extends EOActorSheet {
     position: { width: 680, height: 760 },
     actions: { quitarPiloto: VehiculoSheet.#onQuitarPiloto, abrirPiloto: VehiculoSheet.#onAbrirPiloto }
   };
-  static PARTS = { sheet: { template: `systems/${SYSTEM_ID}/templates/actor/vehiculo.hbs`, scrollable: [".eo-scroll"] } };
+  static PARTS = { sheet: { template: `systems/${SYSTEM_ID}/templates/actor/vehiculo.hbs`, scrollable: [""] } };
   static TABS_DEF = [
     { id: "perfil", label: "EO.Tabs.vehiculo", icon: "vehiculo" },
     { id: "notas", label: "EO.Tabs.notas", icon: "tabla" }
@@ -86,7 +86,7 @@ export class NaveSheet extends EOActorSheet {
     classes: ["nave"],
     position: { width: 640, height: 700 }
   };
-  static PARTS = { sheet: { template: `systems/${SYSTEM_ID}/templates/actor/nave.hbs`, scrollable: [".eo-scroll"] } };
+  static PARTS = { sheet: { template: `systems/${SYSTEM_ID}/templates/actor/nave.hbs`, scrollable: [""] } };
   static TABS_DEF = [
     { id: "perfil", label: "EO.Tabs.nave", icon: "nave" },
     { id: "notas", label: "EO.Tabs.notas", icon: "tabla" }

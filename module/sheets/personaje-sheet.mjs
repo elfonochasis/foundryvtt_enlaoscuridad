@@ -20,7 +20,7 @@ export class PersonajeSheet extends EOActorSheet {
   };
 
   static PARTS = {
-    sheet: { template: `systems/${SYSTEM_ID}/templates/actor/personaje.hbs`, scrollable: [".eo-scroll"] }
+    sheet: { template: `systems/${SYSTEM_ID}/templates/actor/personaje.hbs`, scrollable: [""] }
   };
 
   static TABS_DEF = [

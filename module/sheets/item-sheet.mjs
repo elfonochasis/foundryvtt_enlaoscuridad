@@ -17,7 +17,7 @@ export class EOItemSheet extends HandlebarsApplicationMixin(foundry.applications
   };
 
   static PARTS = {
-    sheet: { template: `systems/${SYSTEM_ID}/templates/item/item.hbs`, scrollable: [".eo-scroll"] }
+    sheet: { template: `systems/${SYSTEM_ID}/templates/item/item.hbs`, scrollable: [""] }
   };
 
   get item() { return this.document; }

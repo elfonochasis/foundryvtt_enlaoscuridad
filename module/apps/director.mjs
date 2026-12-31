@@ -46,7 +46,7 @@ export class PanelDirector extends HandlebarsApplicationMixin(ApplicationV2) {
     }
   };
 
-  static PARTS = { main: { template: `systems/${SYSTEM_ID}/templates/apps/director.hbs`, scrollable: [".eo-scroll"] } };
+  static PARTS = { main: { template: `systems/${SYSTEM_ID}/templates/apps/director.hbs`, scrollable: [""] } };
 
   static #instance;
   static abrir() {
