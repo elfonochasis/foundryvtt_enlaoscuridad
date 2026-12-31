@@ -629,3 +629,8 @@ body.eo-ui .application.dialog .window-header, body.eo-ui .application.eo-dialog
 .application.personaje .eo-bar .eo-bar-num { min-width: 34px; padding: 0 6px; }
 .application.personaje .eo-bar .eo-pip { width: 17px; height: 17px; }
 .application.personaje .eo-bar .eo-bar-label { letter-spacing: .14em; }
+
+/* Texto largo de un <prose-mirror toggled> cerrado: que crezca con la hoja en vez de quedarse en un recuadro con su propio scroll. */
+prose-mirror.inactive { height: auto; overflow: visible; }
+prose-mirror.inactive > .editor-content { position: relative; height: auto; overflow: visible; inset: auto; }
+prose-mirror.active { min-height: 260px; }
