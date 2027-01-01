@@ -13,7 +13,7 @@ const TE = () => foundry.applications?.ux?.TextEditor?.implementation ?? globalT
 /** Construye pips (casillas) para heridas/estrés. */
 export function pips(max, value, temporales = 0, extra = 0) {
   const out = [];
-  for (let i = 0; i < max + extra; i++) {
+  for (let i = 0; i < Math.min(200, max + extra); i++) {
     let estado = "";
     if (i < value) estado = "llena";
     else if (i < value + temporales) estado = "temporal";
