@@ -54,7 +54,7 @@ export class VehiculoSheet extends EOActorSheet {
     ctx.averias = Object.entries(EO.averiasVehiculo).map(([k, v]) => ({ k, v, on: sys.averias[k] }));
     ctx.armas = (ctx.items.armaVehiculo ?? []).map(i => ({
       item: i,
-      usos: Array.from({ length: i.system.usos.max }, (_, j) => ({ i: j, llena: j < i.system.usos.value }))
+      usos: Array.from({ length: Math.min(200, i.system.usos.max) }, (_, j) => ({ i: j, llena: j < i.system.usos.value }))
     }));
     const piloto = sys.piloto ? await fromUuid(sys.piloto) : null;
     ctx.piloto = piloto;

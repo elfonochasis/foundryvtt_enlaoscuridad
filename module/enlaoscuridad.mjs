@@ -113,7 +113,7 @@ function registrarHelpers() {
   H.registerHelper("eoIcon", (k, kind) => EO.icon(k, typeof kind === "string" ? kind : "ui"));
   H.registerHelper("eoLoc", k => game.i18n.localize(k));
   H.registerHelper("eoJoin", (arr, sep) => (arr ?? []).join(typeof sep === "string" ? sep : "\n"));
-  H.registerHelper("eoRange", n => Array.from({ length: Number(n) || 0 }, (_, i) => i));
+  H.registerHelper("eoRange", n => Array.from({ length: Math.min(200, Number(n) || 0) }, (_, i) => i));
 }
 
 /* -------------------------------------------- */

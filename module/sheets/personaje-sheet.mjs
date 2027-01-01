@@ -47,10 +47,10 @@ export class PersonajeSheet extends EOActorSheet {
     ctx.talentosOrigen = (ctx.items.talento ?? []).filter(t => t.system.tipo === "origen");
     ctx.talentosExp = (ctx.items.talento ?? []).filter(t => t.system.tipo !== "origen");
     ctx.peListo = sys.pe.value >= EO.peAvance;
-    ctx.pePips = Array.from({ length: Math.max(EO.peAvance, sys.pe.value) }, (_, i) => ({ i, llena: i < sys.pe.value }));
+    ctx.pePips = Array.from({ length: Math.min(200, Math.max(EO.peAvance, sys.pe.value)) }, (_, i) => ({ i, llena: i < sys.pe.value }));
     ctx.avances = ["atributo", "especialidad", "talento"].map(k => ({
       key: k, label: loc(`EO.Avance.${k}`),
-      marcas: Array.from({ length: EO.avanceMax }, (_, i) => ({ i, llena: i < sys.avances[k] })),
+      marcas: Array.from({ length: Math.min(200, EO.avanceMax) }, (_, i) => ({ i, llena: i < sys.avances[k] })),
       lleno: sys.avances[k] >= EO.avanceMax
     }));
     ctx.creditoOpts = Object.fromEntries(Object.entries(EO.credito).map(([k, v]) => [k, loc(v)]));
@@ -91,7 +91,7 @@ export class PersonajeSheet extends EOActorSheet {
   async _aplicarFormacion(formacion) {
     const fs = formacion.system;
     const content = await renderTpl("dialog/formacion.hbs", {
-      nombre: formacion.name, fijas: fs.especialidades, libres: Array.from({ length: fs.libres }, (_, i) => i),
+      nombre: formacion.name, fijas: fs.especialidades, libres: Array.from({ length: Math.min(200, fs.libres) }, (_, i) => i),
       sugerencias: fs.sugerencias, descripcion: fs.descripcion
     });
     const r = await DialogV2().wait({
