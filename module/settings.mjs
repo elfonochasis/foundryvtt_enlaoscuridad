@@ -1,4 +1,5 @@
 import { SYSTEM_ID } from "./config.mjs";
+import { t } from "./i18n.mjs";
 
 /**
  * Ajustes del sistema. Cada automatismo puede desactivarse: solo se automatiza
@@ -10,55 +11,55 @@ export function registrarAjustes() {
 
   // Cliente
   reg("dialogoTiradas", {
-    name: "Abrir diálogo antes de tirar",
-    hint: "Si está activado, Mayús+clic tira directamente sin diálogo. Si está desactivado, las tiradas son directas y Mayús+clic abre el diálogo.",
+    name: t("enlaoscuridad.UI.AbrirDialogoAntesDeTirar"),
+    hint: t("enlaoscuridad.UI.SiEstaActivadoMayusClicTira"),
     scope: "client", type: Boolean, default: true
   });
   reg("mostrarDesafios", {
-    name: "Definir los desafíos en el diálogo de tirada",
-    hint: "Muestra los campos «Lo que buscas» y «Lo que arriesgas» (pág. 28) y los publica en la tarjeta de chat.",
+    name: t("enlaoscuridad.UI.DefinirLosDesafiosEnElDialogo"),
+    hint: t("enlaoscuridad.UI.MuestraLosCamposLoQueBuscas"),
     scope: "client", type: Boolean, default: true
   });
   reg("temaInterfaz", {
-    name: "Vestir la interfaz con el estilo de En la oscuridad",
-    hint: "Aplica la paleta oscura y las tipografías del sistema al chat, la barra lateral y los diálogos.",
+    name: t("enlaoscuridad.UI.VestirLaInterfazConElEstilo"),
+    hint: t("enlaoscuridad.UI.AplicaLaPaletaOscuraYLas"),
     scope: "client", type: Boolean, default: true, requiresReload: true
   });
   reg("avisoAvance", {
-    name: "Avisar al reunir 3 PE",
-    hint: "Muestra una notificación cuando un personaje propio puede elegir una opción de experiencia.",
+    name: t("enlaoscuridad.UI.AvisarAlReunir3Pe"),
+    hint: t("enlaoscuridad.UI.MuestraUnaNotificacionCuandoUnPersonaje"),
     scope: "client", type: Boolean, default: true
   });
 
   // Mundo
   reg("autoEstados", {
-    name: "Estados automáticos en los tokens",
-    hint: "Marca «Agotado», «Mala postura», «Cede» y «Muerto» según las heridas y el estrés.",
+    name: t("enlaoscuridad.UI.EstadosAutomaticosEnLosTokens"),
+    hint: t("enlaoscuridad.UI.MarcaAgotadoMalaPosturaCedeY"),
     scope: "world", type: Boolean, default: true
   });
   reg("efectosAuto", {
-    name: "Aplicar automáticamente los efectos de las tiradas",
-    hint: "Relajarse elimina estrés (1 o 2, +1 con Moral de acero) y la psiónica aplica sus heridas y el bloqueo de 24 horas. Si se desactiva, solo se describe el resultado.",
+    name: t("enlaoscuridad.UI.AplicarAutomaticamenteLosEfectosDeLas"),
+    hint: t("enlaoscuridad.UI.RelajarseEliminaEstres1O2"),
     scope: "world", type: Boolean, default: true
   });
   reg("iniciativaFija", {
-    name: "Iniciativa sin tirada (PNJ primero)",
-    hint: "El Director describe las acciones de sus PNJ y luego actúan los PJ (pág. 30). Al añadir combatientes se les asigna su orden.",
+    name: t("enlaoscuridad.UI.IniciativaSinTiradaPnjPrimero"),
+    hint: t("enlaoscuridad.UI.ElDirectorDescribeLasAccionesDe"),
     scope: "world", type: Boolean, default: true
   });
   reg("temporalesAuto", {
-    name: "Eliminar las heridas temporales al terminar el combate",
-    hint: "Las heridas temporales desaparecen al final del combate (pág. 31): se borran al cerrar el encuentro en el registro de combate.",
+    name: t("enlaoscuridad.UI.EliminarLasHeridasTemporalesAlTerminar"),
+    hint: t("enlaoscuridad.UI.LasHeridasTemporalesDesaparecenAlFinal"),
     scope: "world", type: Boolean, default: true
   });
   reg("derrotaAuto", {
-    name: "Marcar como derrotados a los PNJ muertos o que ceden",
-    hint: "En el registro de combate, el PNJ que muere, cede (2 heridas) o se quiebra (5 de estrés) queda marcado como derrotado.",
+    name: t("enlaoscuridad.UI.MarcarComoDerrotadosALosPnj"),
+    hint: t("enlaoscuridad.UI.EnElRegistroDeCombateEl"),
     scope: "world", type: Boolean, default: true
   });
   reg("avisoMuerte", {
-    name: "Avisar en el chat de heridas mortales",
-    hint: "Al aplicar heridas, indica si el objetivo muere, cede o queda destruido.",
+    name: t("enlaoscuridad.UI.AvisarEnElChatDeHeridas"),
+    hint: t("enlaoscuridad.UI.AlAplicarHeridasIndicaSiEl"),
     scope: "world", type: Boolean, default: true
   });
 

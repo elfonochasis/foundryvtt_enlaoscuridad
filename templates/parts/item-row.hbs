@@ -1,14 +1,14 @@
 <li class="eo-item{{#if inactivo}} inactivo{{/if}}" data-item-id="{{item.id}}">
-  <img class="eo-item-img" src="{{item.img}}" alt="" data-action="itemChat" data-tooltip="Mostrar en el chat"/>
-  <div class="eo-item-name" data-action="itemDesplegar" data-tooltip="Clic: ver descripción">
+  <img class="eo-item-img" src="{{item.img}}" alt="" data-action="itemChat" data-tooltip="{{localize "enlaoscuridad.UI.MostrarEnElChat"}}"/>
+  <div class="eo-item-name" data-action="itemDesplegar" data-tooltip="{{localize "enlaoscuridad.UI.ClicVerDescripcion"}}">
     <span class="eo-item-title">{{item.name}}</span>
     {{#if item.resumen}}<small title="{{item.resumen}}">{{item.resumen}}</small>{{/if}}
   </div>
   {{#if @partial-block}}<div class="eo-item-extra">{{> @partial-block}}</div>{{/if}}
   {{#if @root.editable}}
   <div class="eo-item-ctrls">
-    <a data-action="itemEditar" data-tooltip="Editar"><i class="fa-solid fa-pen-to-square"></i></a>
-    <a data-action="itemBorrar" data-tooltip="Borrar"><i class="fa-solid fa-trash"></i></a>
+    <a data-action="itemEditar" data-tooltip="{{localize "enlaoscuridad.UI.Editar"}}"><i class="fa-solid fa-pen-to-square"></i></a>
+    <a data-action="itemBorrar" data-tooltip="{{localize "enlaoscuridad.UI.Borrar"}}"><i class="fa-solid fa-trash"></i></a>
   </div>
   {{/if}}
   {{#if (lookup @root.abiertos item.id)}}<div class="eo-item-desc">{{{lookup @root.abiertos item.id}}}</div>{{/if}}

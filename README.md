@@ -24,6 +24,8 @@ https://github.com/elfonochasis/foundryvtt_enlaoscuridad/releases/latest/downloa
 
 Cada commit en `main` publica automáticamente una release nueva (`v1.0.<n>`) con el manifiesto y el zip.
 
+La [wiki](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/wiki) explica cómo se usa el sistema en Foundry: la hoja, las tiradas, las herramientas del director y los ajustes.
+
 ## Contenido
 
 | Compendio | Contenido |
@@ -87,6 +89,10 @@ Solo se automatiza lo que aparece en el manual, y cada automatismo se puede desa
 | Eliminar las heridas temporales al terminar el combate | Mundo | Sí |
 | Marcar como derrotados a los PNJ muertos o que ceden | Mundo | Sí |
 | Avisar en el chat de heridas mortales | Mundo | Sí |
+
+## Traducir
+
+Todo el texto del sistema está en `lang/es.json`. Para traducirlo, copia ese archivo como `lang/xx.json` (con el código del idioma), traduce los textos sin tocar las claves ni lo que va entre llaves, como `{nombre}`, y añádelo a `languages` en `system.json`. Los pasos y detalles están en la [wiki](https://github.com/elfonochasis/foundryvtt_enlaoscuridad/wiki/Traducir). Las traducciones son bienvenidas como *pull request*.
 
 ## Soporte y otros sistemas
 

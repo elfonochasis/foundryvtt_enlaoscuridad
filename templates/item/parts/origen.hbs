@@ -1,5 +1,5 @@
-<label>Talento</label><input type="text" name="system.talento.nombre" value="{{system.talento.nombre}}"/>
-<label>Automatización</label><select name="system.talento.clave">{{selectOptions claveOpts selected=system.talento.clave}}</select>
-<label class="full">Efecto del talento</label>
+<label>{{localize "enlaoscuridad.UI.Talento"}}</label><input type="text" name="system.talento.nombre" value="{{system.talento.nombre}}"/>
+<label>{{localize "enlaoscuridad.UI.Automatizacion"}}</label><select name="system.talento.clave">{{selectOptions claveOpts selected=system.talento.clave}}</select>
+<label class="full">{{localize "enlaoscuridad.UI.EfectoDelTalento"}}</label>
 <div class="full">{{#if editable}}<prose-mirror name="system.talento.descripcion" toggled value="{{system.talento.descripcion}}">{{{talentoDescripcion}}}</prose-mirror>{{else}}{{{talentoDescripcion}}}{{/if}}</div>
-<p class="eo-hint full">Arrastra este origen a una hoja de personaje: se anotará el origen y se añadirá su talento.</p>
+<p class="eo-hint full">{{localize "enlaoscuridad.UI.ArrastraEsteOrigenAUnaHoja"}}</p>

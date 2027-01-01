@@ -17,8 +17,9 @@ import * as Dice from "./dice.mjs";
 import { ataquePNJ, pedirTirada } from "./helpers/peticiones.mjs";
 import { registrarSoporte } from "./soporte.mjs";
 import { registrarAjustes, ajuste } from "./settings.mjs";
+import { D } from "./i18n.mjs";
 
-registrarSoporte({ id: SYSTEM_ID, tipo: "system", titulo: "En la oscuridad", repo: "https://github.com/elfonochasis/foundryvtt_enlaoscuridad" });
+registrarSoporte({ id: SYSTEM_ID, tipo: "system", titulo: D("enlaoscuridad.Datos._.EnLaOscuridad", "En la oscuridad"), repo: "https://github.com/elfonochasis/foundryvtt_enlaoscuridad" });
 
 /* -------------------------------------------- */
 /*  Init                                        */

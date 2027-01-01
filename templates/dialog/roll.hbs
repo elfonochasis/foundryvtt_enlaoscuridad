@@ -1,44 +1,44 @@
 <div class="eo-form eo-roll-dialog">
-  {{#if incoming}}<p class="eo-incoming full"><i class="fa-solid fa-triangle-exclamation"></i> {{incoming.fuente}} ({{incoming.heridas}} heridas)</p>{{/if}}
+  {{#if incoming}}<p class="eo-incoming full"><i class="fa-solid fa-triangle-exclamation"></i> {{localize "enlaoscuridad.UI.FuenteHeridasHeridas" fuente=incoming.fuente heridas=incoming.heridas}}</p>{{/if}}
   {{#unless (eoEq kind "iar")}}
-  <label>Atributo</label>
+  <label>{{localize "enlaoscuridad.UI.Atributo"}}</label>
   <select name="attr">{{#each atributos}}<option value="{{key}}" {{#if selected}}selected{{/if}}>{{label}} ({{eoSigned bono}})</option>{{/each}}</select>
   {{/unless}}
   {{#if (or (eoEq kind "atributo") (eoEq kind "ataque") (eoEq kind "reaccion"))}}
-  <label>Tipo de tirada</label>
+  <label>{{localize "enlaoscuridad.UI.TipoDeTirada"}}</label>
   <select name="tier">
-    <option value="simple" {{#if (eoEq tier "simple")}}selected{{/if}}>Simple: 7+ éxito / 6- complicación</option>
-    <option value="combate" {{#if (eoEq tier "combate")}}selected{{/if}}>Combate: 10+ / 7-9 / 6-</option>
+    <option value="simple" {{#if (eoEq tier "simple")}}selected{{/if}}>{{localize "enlaoscuridad.UI.Simple7Exito6Complicacion"}}</option>
+    <option value="combate" {{#if (eoEq tier "combate")}}selected{{/if}}>{{localize "enlaoscuridad.UI.Combate107962"}}</option>
   </select>
   {{else}}<input type="hidden" name="tier" value="{{tier}}"/>{{/if}}
 
   {{#if especialidades.length}}
-  <label>Especialidad (+2)</label>
-  <select name="espId"><option value="">— Ninguna relacionada —</option>{{#each especialidades}}<option value="{{id}}">{{name}}</option>{{/each}}</select>
+  <label>{{localize "enlaoscuridad.UI.Especialidad2"}}</label>
+  <select name="espId"><option value="">{{localize "enlaoscuridad.UI.NingunaRelacionada"}}</option>{{#each especialidades}}<option value="{{id}}">{{name}}</option>{{/each}}</select>
   {{/if}}
 
   {{#if mostrarArmas}}
-  <label>Arma</label>
+  <label>{{localize "enlaoscuridad.UI.Arma"}}</label>
   <select name="armaId">
-    <option value="" {{#if (eoEq armaId "")}}selected{{/if}}>— Sin ataque —</option>
-    <option value="manos" {{#if (eoEq armaId "manos")}}selected{{/if}}>Manos desnudas ({{manos}} {{#if (eoEq manos 1)}}herida{{else}}heridas{{/if}})</option>
-    {{#each armas}}<option value="{{id}}" {{#if (eoEq id ../armaId)}}selected{{/if}}>{{name}} ({{heridas}}{{#if temporales}} temp.{{/if}})</option>{{/each}}
+    <option value="" {{#if (eoEq armaId "")}}selected{{/if}}>{{localize "enlaoscuridad.UI.SinAtaque"}}</option>
+    <option value="manos" {{#if (eoEq armaId "manos")}}selected{{/if}}>{{localize "enlaoscuridad.UI.ManosDesnudasManos" manos=manos}} {{#if (eoEq manos 1)}}{{localize "enlaoscuridad.UI.Herida2"}}{{else}}{{localize "enlaoscuridad.UI.Heridas2"}}{{/if}})</option>
+    {{#each armas}}<option value="{{id}}" {{#if (eoEq id ../armaId)}}selected{{/if}}>{{name}} ({{heridas}}{{#if temporales}} {{localize "enlaoscuridad.UI.Temp"}}{{/if}})</option>{{/each}}
   </select>
-  {{#if targets}}<p class="eo-hint full"><i class="fa-solid fa-crosshairs"></i> Objetivos: {{targets}}</p>{{/if}}
-  {{#if interfaz}}<label>Interfaz de combate</label><label class="eo-checkline"><input type="checkbox" name="interfaz" checked/> +1 a la tirada de ataque</label>{{/if}}
+  {{#if targets}}<p class="eo-hint full"><i class="fa-solid fa-crosshairs"></i> {{localize "enlaoscuridad.UI.ObjetivosTargets" targets=targets}}</p>{{/if}}
+  {{#if interfaz}}<label>{{localize "enlaoscuridad.UI.InterfazDeCombate"}}</label><label class="eo-checkline"><input type="checkbox" name="interfaz" checked/> {{localize "enlaoscuridad.UI.N1ALaTiradaDeAtaque"}}</label>{{/if}}
   {{/if}}
 
-  <label>Modificador</label>
+  <label>{{localize "enlaoscuridad.UI.Modificador"}}</label>
   <input type="number" name="mod" value="{{mod}}" step="1"/>
-  <label>Orden táctica</label>
-  <label class="eo-checkline"><input type="checkbox" name="tactico"/> Sigo al pie de la letra la orden de un aliado con Táctico</label>
+  <label>{{localize "enlaoscuridad.UI.OrdenTactica"}}</label>
+  <label class="eo-checkline"><input type="checkbox" name="tactico"/> {{localize "enlaoscuridad.UI.SigoAlPieDeLaLetra"}}</label>
 
   {{#if desafios}}
-  <label class="full eo-sub">Definir los desafíos</label>
-  <label>Lo que buscas</label><input type="text" name="objetivo" placeholder="Si tengo éxito..."/>
-  <label>Lo que arriesgas</label><input type="text" name="riesgo" placeholder="Con 6 o menos..."/>
+  <label class="full eo-sub">{{localize "enlaoscuridad.UI.DefinirLosDesafios"}}</label>
+  <label>{{localize "enlaoscuridad.UI.LoQueBuscas"}}</label><input type="text" name="objetivo" placeholder="{{localize "enlaoscuridad.UI.SiTengoExito"}}"/>
+  <label>{{localize "enlaoscuridad.UI.LoQueArriesgas"}}</label><input type="text" name="riesgo" placeholder="{{localize "enlaoscuridad.UI.Con6OMenos"}}"/>
   {{/if}}
 
-  {{#if agotado}}<p class="eo-tag aviso full">Agotado (5 niveles de estrés): no hay bonificador de atributo.</p>{{/if}}
-  {{#if malaPostura}}<p class="eo-tag aviso full">Mala postura: el Director indica la penalización de esta tirada (usa el modificador).</p>{{/if}}
+  {{#if agotado}}<p class="eo-tag aviso full">{{localize "enlaoscuridad.UI.Agotado5NivelesDeEstresNo"}}</p>{{/if}}
+  {{#if malaPostura}}<p class="eo-tag aviso full">{{localize "enlaoscuridad.UI.MalaPosturaElDirectorIndicaLa"}}</p>{{/if}}
 </div>
