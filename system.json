@@ -331,7 +331,7 @@
   "primaryTokenAttribute": "heridas",
   "secondaryTokenAttribute": "estres",
   "initiative": "@iniciativa",
-  "background": "assets/ui/portada.webp",
+  "background": "systems/enlaoscuridad/assets/ui/portada.webp",
   "socket": false,
   "flags": {
     "hotReload": {

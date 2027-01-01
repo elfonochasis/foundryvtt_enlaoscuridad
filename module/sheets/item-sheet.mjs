@@ -1,6 +1,7 @@
 import { EO, SYSTEM_ID } from "../config.mjs";
 import { enrich, loc, controlesAccesibles } from "../helpers/utils.mjs";
 
+import { delFormulario } from "../guardado.mjs";
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 
 export class EOItemSheet extends HandlebarsApplicationMixin(foundry.applications.sheets.ItemSheetV2) {
@@ -43,7 +44,8 @@ export class EOItemSheet extends HandlebarsApplicationMixin(foundry.applications
 
   /** Las listas de texto se editan como líneas separadas por comas. */
   _processFormData(event, form, formData) {
-    const data = super._processFormData(event, form, formData);
+    // Lo que el esquema rechazaría se ajusta o se queda como estaba: un solo valor malo no puede dejar la hoja sin guardar.
+    const data = delFormulario(this, super._processFormData(event, form, formData));
     data.system ??= {};
     for (const key of ["especialidades", "sugerencias", "mejoras", "consecuencias"]) {
       const raw = foundry.utils.getProperty(data, `system.${key}Texto`);

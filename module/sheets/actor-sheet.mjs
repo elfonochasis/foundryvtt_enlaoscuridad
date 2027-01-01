@@ -4,6 +4,7 @@ import * as Dice from "../dice.mjs";
 import { ataquePNJ } from "../helpers/peticiones.mjs";
 import { conDialogo } from "../settings.mjs";
 
+import { delFormulario } from "../guardado.mjs";
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const BaseActorSheet = foundry.applications.sheets.ActorSheetV2;
 const DragDropImpl = () => foundry.applications?.ux?.DragDrop?.implementation ?? globalThis.DragDrop;
@@ -22,6 +23,8 @@ export function pips(max, value, temporales = 0, extra = 0) {
 }
 
 export class EOActorSheet extends HandlebarsApplicationMixin(BaseActorSheet) {
+  /** Lo que el esquema rechazaría se ajusta o se queda como estaba: un solo valor malo no puede dejar la hoja sin guardar. */
+  _processFormData(ev, form, fd) { return delFormulario(this, super._processFormData(ev, form, fd)); }
 
   static DEFAULT_OPTIONS = {
     classes: [SYSTEM_ID, "eo-sheet", "actor"],
