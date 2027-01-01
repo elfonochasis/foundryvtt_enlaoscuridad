@@ -361,5 +361,6 @@
       "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_enlaoscuridad/main/docs/img/hoja-personaje.png",
       "caption": "Hoja de personaje y tarjeta de tirada"
     }
-  ]
+  ],
+  "bugs": "https://github.com/elfonochasis/foundryvtt_enlaoscuridad/issues"
 }
