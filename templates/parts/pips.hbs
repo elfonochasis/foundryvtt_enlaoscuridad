@@ -1,4 +1,4 @@
 <div class="eo-pips eo-pips-{{track}}">
   {{#each pips}}<span class="eo-pip {{estado}}{{#if letal}} letal{{/if}}" data-action="pip" data-track="{{../track}}" data-i="{{i}}"
-    data-tooltip="{{#if letal}}{{#if (eoEq ../track 'heridas')}}Herida mortal{{else}}Límite{{/if}}{{else}}{{#if (eoEq ../track 'heridas')}}Clic: herida · Clic derecho: herida temporal{{else}}Nivel {{i}}{{/if}}{{/if}}"></span>{{/each}}
+    data-tooltip="{{#if letal}}{{#if (eoEq ../track 'heridas')}}{{localize "enlaoscuridad.UI.HeridaMortal"}}{{else}}{{localize "enlaoscuridad.UI.Limite"}}{{/if}}{{else}}{{#if (eoEq ../track 'heridas')}}{{localize "enlaoscuridad.UI.ClicHeridaClicDerechoHeridaTemporal"}}{{else}}{{localize "enlaoscuridad.UI.NivelI" i=i}}{{/if}}{{/if}}"></span>{{/each}}
 </div>

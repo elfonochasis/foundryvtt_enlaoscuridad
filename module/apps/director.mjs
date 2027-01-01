@@ -3,6 +3,7 @@ import { loc, fmt, DialogV2, FormDataExt, renderTpl, controlesAccesibles } from 
 import { pips } from "../sheets/actor-sheet.mjs";
 import { pedirTirada } from "../helpers/peticiones.mjs";
 import { postNotice } from "../helpers/chat.mjs";
+import { t as tr, registraDatos } from "../i18n.mjs";
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
 
@@ -139,7 +140,7 @@ export class PanelDirector extends HandlebarsApplicationMixin(ApplicationV2) {
       const n = Number(r[`pe-${a.id}`]) || 0;
       if (n) await a.ganarPE(n);
       await a.nuevaPartida();
-      lineas.push(`<li><strong>${a.name}</strong>: +${n} PE</li>`);
+      lineas.push(`<li><strong>${a.name}</strong>${tr("enlaoscuridad.UI.NPe", { n })}</li>`);
     }
     await postNotice(null, { icon: "pe", titulo: loc("EO.Director.nuevaPartida"), texto: `<ul>${lineas.join("")}</ul>${loc("EO.Director.usosRecuperados")}` });
     this.render();
@@ -207,3 +208,5 @@ async function tirarTexto(id) {
   const res = r.results[0];
   return res?.description || res?.text || res?.name || "";
 }
+
+registraDatos({ TABLAS });

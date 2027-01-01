@@ -1,3 +1,4 @@
+import { registraDatos, D } from "./i18n.mjs";
 /**
  * Constantes del sistema En la oscuridad.
  * Todas las reglas proceden del manual (EN LA OSCURIDAD, edición revisada, The Hills Press).
@@ -64,21 +65,21 @@ EO.tipoTalento = {
 EO.claves = {
   "": "EO.Clave.ninguna",
   // talentos de origen
-  curiosidadCientifica: "Curiosidad científica (repite los 1 en MEMORIA)",
+  curiosidadCientifica: D("enlaoscuridad.Datos._.CuriosidadCientificaRepiteLos1En", "Curiosidad científica (repite los 1 en MEMORIA)"),
   // talentos de experiencia
-  cambiacuerpos: "Cambiacuerpos (+1 CUERPO de funda, máx. 3)",
-  huesoDuro: "Hueso duro de roer (+1 herida soportable)",
-  lenguaSerpiente: "Lengua de serpiente (1/partida)",
-  maestro: "Maestro (repite los 1 con especialidad)",
-  suertudo: "¡Maldito suertudo! (repetir tirada 1/partida)",
-  maquinaMatar: "Máquina de matar (manos desnudas: 2 heridas)",
-  moralAcero: "Moral de acero (+1 estrés eliminado al relajarse)",
-  tactico: "Táctico (aliados repiten los 1 al seguir tu orden)",
-  veterano: "Veterano (-1 nivel de estrés recibido)",
+  cambiacuerpos: D("enlaoscuridad.Datos._.Cambiacuerpos1CuerpoDeFundaMax", "Cambiacuerpos (+1 CUERPO de funda, máx. 3)"),
+  huesoDuro: D("enlaoscuridad.Datos._.HuesoDuroDeRoer1Herida", "Hueso duro de roer (+1 herida soportable)"),
+  lenguaSerpiente: D("enlaoscuridad.Datos._.LenguaDeSerpiente1Partida", "Lengua de serpiente (1/partida)"),
+  maestro: D("enlaoscuridad.Datos._.MaestroRepiteLos1ConEspecialidad", "Maestro (repite los 1 con especialidad)"),
+  suertudo: D("enlaoscuridad.Datos._.MalditoSuertudoRepetirTirada1Partida", "¡Maldito suertudo! (repetir tirada 1/partida)"),
+  maquinaMatar: D("enlaoscuridad.Datos._.MaquinaDeMatarManosDesnudas2", "Máquina de matar (manos desnudas: 2 heridas)"),
+  moralAcero: D("enlaoscuridad.Datos._.MoralDeAcero1EstresEliminado", "Moral de acero (+1 estrés eliminado al relajarse)"),
+  tactico: D("enlaoscuridad.Datos._.TacticoAliadosRepitenLos1Al", "Táctico (aliados repiten los 1 al seguir tu orden)"),
+  veterano: D("enlaoscuridad.Datos._.Veterano1NivelDeEstresRecibido", "Veterano (-1 nivel de estrés recibido)"),
   // mejoras
-  armaduraDermica: "Armadura dérmica (+1 herida soportable)",
-  interfazCombate: "Interfaz de combate (+1 a tiradas de ataque)",
-  neurostim: "Neurostim (nunca sorprendido)"
+  armaduraDermica: D("enlaoscuridad.Datos._.ArmaduraDermica1HeridaSoportable", "Armadura dérmica (+1 herida soportable)"),
+  interfazCombate: D("enlaoscuridad.Datos._.InterfazDeCombate1ATiradas", "Interfaz de combate (+1 a tiradas de ataque)"),
+  neurostim: D("enlaoscuridad.Datos._.NeurostimNuncaSorprendido", "Neurostim (nunca sorprendido)")
 };
 
 /** Resultados de una tirada simple (pág. 28). */
@@ -105,41 +106,41 @@ EO.consecuencias = {
 
 /** Apéndice 1: consecuencias en combate espacial (pág. 80). */
 EO.consecuenciasNave = {
-  sinComunicaciones: "Sin comunicaciones.",
-  propulsion: "Sistema de propulsión fuera de servicio.",
-  supervivencia: "Sistemas de supervivencia dañados.",
-  armamento: "Armamento no operativo.",
-  tripulantesHeridos: "Los tripulantes sufren 2 heridas.",
-  datosPirateados: "Datos de la nave pirateados.",
-  abordada: "La nave es abordada.",
-  huye: "La nave enemiga huye."
+  sinComunicaciones: D("enlaoscuridad.Datos._.SinComunicaciones", "Sin comunicaciones."),
+  propulsion: D("enlaoscuridad.Datos._.SistemaDePropulsionFueraDeServicio", "Sistema de propulsión fuera de servicio."),
+  supervivencia: D("enlaoscuridad.Datos._.SistemasDeSupervivenciaDanados", "Sistemas de supervivencia dañados."),
+  armamento: D("enlaoscuridad.Datos._.ArmamentoNoOperativo", "Armamento no operativo."),
+  tripulantesHeridos: D("enlaoscuridad.Datos._.LosTripulantesSufren2Heridas", "Los tripulantes sufren 2 heridas."),
+  datosPirateados: D("enlaoscuridad.Datos._.DatosDeLaNavePirateados", "Datos de la nave pirateados."),
+  abordada: D("enlaoscuridad.Datos._.LaNaveEsAbordada", "La nave es abordada."),
+  huye: D("enlaoscuridad.Datos._.LaNaveEnemigaHuye", "La nave enemiga huye.")
 };
 
 /** IAR de a bordo: de +1 (nave de transporte) a +3 (fragata del Cuerpo Diplomático). */
-EO.iar = { 1: "+1 (nave de transporte)", 2: "+2", 3: "+3 (fragata del Cuerpo Diplomático)" };
+EO.iar = { 1: D("enlaoscuridad.Datos._.N1NaveDeTransporte", "+1 (nave de transporte)"), 2: "+2", 3: D("enlaoscuridad.Datos._.N3FragataDelCuerpoDiplomatico", "+3 (fragata del Cuerpo Diplomático)") };
 
 /** Apéndice 2: categorías de vehículo según las heridas que puede encajar (pág. 83). */
 EO.categoriaVehiculo = {
-  1: "1 herida: vehículos civiles",
-  2: "2 heridas: vehículos civiles pesados",
-  3: "3 heridas: vehículos de reconocimiento",
-  4: "4 heridas: vehículos de asalto",
-  5: "5 heridas: fortaleza móvil"
+  1: D("enlaoscuridad.Datos._.N1HeridaVehiculosCiviles", "1 herida: vehículos civiles"),
+  2: D("enlaoscuridad.Datos._.N2HeridasVehiculosCivilesPesados", "2 heridas: vehículos civiles pesados"),
+  3: D("enlaoscuridad.Datos._.N3HeridasVehiculosDeReconocimiento", "3 heridas: vehículos de reconocimiento"),
+  4: D("enlaoscuridad.Datos._.N4HeridasVehiculosDeAsalto", "4 heridas: vehículos de asalto"),
+  5: D("enlaoscuridad.Datos._.N5HeridasFortalezaMovil", "5 heridas: fortaleza móvil")
 };
 EO.puntosEquipoVehiculo = 5;
 EO.mejoraVehiculoMax = 2;
 EO.averiasVehiculo = {
-  propulsion: "Sistema de propulsión fuera de servicio.",
-  supervivencia: "Sistemas de supervivencia dañados.",
-  armamento: "Armamento no operativo."
+  propulsion: D("enlaoscuridad.Datos._.SistemaDePropulsionFueraDeServicio", "Sistema de propulsión fuera de servicio."),
+  supervivencia: D("enlaoscuridad.Datos._.SistemasDeSupervivenciaDanados", "Sistemas de supervivencia dañados."),
+  armamento: D("enlaoscuridad.Datos._.ArmamentoNoOperativo", "Armamento no operativo.")
 };
 
 /** Daño de referencia de las armas (pág. 23). */
 EO.danoReferencia = [
-  { heridas: 1, texto: "Los ataques con las manos desnudas infligen 1 herida." },
-  { heridas: 2, texto: "Pistolas, cuchillos, etc. infligen 2 heridas." },
-  { heridas: 3, texto: "Fusiles de asalto, granadas, etc. infligen 3 heridas." },
-  { heridas: 4, texto: "Las armas antivehículos y los explosivos infligen 4 heridas." }
+  { heridas: 1, texto: D("enlaoscuridad.Datos._.LosAtaquesConLasManosDesnudas", "Los ataques con las manos desnudas infligen 1 herida.") },
+  { heridas: 2, texto: D("enlaoscuridad.Datos._.PistolasCuchillosEtcInfligen2Heridas", "Pistolas, cuchillos, etc. infligen 2 heridas.") },
+  { heridas: 3, texto: D("enlaoscuridad.Datos._.FusilesDeAsaltoGranadasEtcInfligen", "Fusiles de asalto, granadas, etc. infligen 3 heridas.") },
+  { heridas: 4, texto: D("enlaoscuridad.Datos._.LasArmasAntivehiculosYLosExplosivos", "Las armas antivehículos y los explosivos infligen 4 heridas.") }
 ];
 
 /** Tiradas especiales. */
@@ -160,3 +161,5 @@ EO.defaultImg = {
     poder: "poder", armaVehiculo: "arma-vehiculo"
   }
 };
+
+registraDatos({ EO });
