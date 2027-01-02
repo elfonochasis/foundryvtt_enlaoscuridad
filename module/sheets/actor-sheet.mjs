@@ -7,8 +7,8 @@ import { conDialogo } from "../settings.mjs";
 import { delFormulario } from "../guardado.mjs";
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const BaseActorSheet = foundry.applications.sheets.ActorSheetV2;
-const DragDropImpl = () => foundry.applications?.ux?.DragDrop?.implementation ?? globalThis.DragDrop;
-const TE = () => foundry.applications?.ux?.TextEditor?.implementation ?? globalThis.TextEditor;
+const DragDropImpl = () => foundry.applications.ux.DragDrop.implementation;
+const TE = () => foundry.applications.ux.TextEditor.implementation;
 
 /** Construye pips (casillas) para heridas/estrés. */
 export function pips(max, value, temporales = 0, extra = 0) {
@@ -342,7 +342,7 @@ export class EOActorSheet extends HandlebarsApplicationMixin(BaseActorSheet) {
 
   static async #onEditarImagen(event, target) {
     if (!this.isEditable) return;
-    const FP = foundry.applications?.apps?.FilePicker?.implementation ?? FilePicker;
+    const FP = foundry.applications.apps.FilePicker.implementation;
     const fp = new FP({
       type: "image", current: this.actor.img,
       callback: path => this.actor.update({ img: path })

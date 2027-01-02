@@ -198,7 +198,9 @@ async function getTabla(id) {
 export async function robarTabla(id) {
   const t = await getTabla(id);
   if (!t) return ui.notifications.warn(loc("EO.Aviso.tablaNoEncontrada"));
-  return t.draw({ rollMode: game.user.isGM ? "gmroll" : "publicroll" });
+  const dj = game.user.isGM;
+  if (!CONFIG.ChatMessage.modes) return t.draw({ rollMode: dj ? "gmroll" : "publicroll" }); // v13:
+  return t.draw({ messageMode: dj ? "gm" : "public" });
 }
 
 async function tirarTexto(id) {

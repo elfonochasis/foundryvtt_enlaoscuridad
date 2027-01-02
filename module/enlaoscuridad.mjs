@@ -86,7 +86,7 @@ Hooks.once("init", () => {
   );
 
   // Hojas.
-  const DSC = foundry.applications?.apps?.DocumentSheetConfig ?? globalThis.DocumentSheetConfig;
+  const DSC = foundry.applications.apps.DocumentSheetConfig;
   const reg = (cls, sheet, types, label) => DSC.registerSheet(cls, SYSTEM_ID, sheet, { types, makeDefault: true, label });
   reg(Actor, PersonajeSheet, ["personaje"], "EO.Hojas.personaje");
   reg(Actor, PnjSheet, ["pnj"], "EO.Hojas.pnj");

@@ -1,22 +1,22 @@
 import { SYSTEM_ID } from "../config.mjs";
 
 export const renderTpl = (path, data) => {
-  const fn = foundry.applications?.handlebars?.renderTemplate ?? globalThis.renderTemplate;
+  const fn = foundry.applications.handlebars.renderTemplate;
   return fn(`systems/${SYSTEM_ID}/templates/${path}`, data);
 };
 
 export const loadTpls = paths => {
-  const fn = foundry.applications?.handlebars?.loadTemplates ?? globalThis.loadTemplates;
+  const fn = foundry.applications.handlebars.loadTemplates;
   return fn(paths.map(p => `systems/${SYSTEM_ID}/templates/${p}`));
 };
 
-export const TextEditorImpl = () => foundry.applications?.ux?.TextEditor?.implementation ?? globalThis.TextEditor;
+export const TextEditorImpl = () => foundry.applications.ux.TextEditor.implementation;
 
 export const enrich = (html, doc) => TextEditorImpl().enrichHTML(html ?? "", {
   secrets: doc?.isOwner ?? false, rollData: doc?.getRollData?.() ?? {}, relativeTo: doc
 });
 
-export const FormDataExt = () => foundry.applications?.ux?.FormDataExtended ?? globalThis.FormDataExtended;
+export const FormDataExt = () => foundry.applications.ux.FormDataExtended;
 
 export const DialogV2 = () => foundry.applications.api.DialogV2;
 

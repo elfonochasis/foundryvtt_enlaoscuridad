@@ -64,7 +64,7 @@ export class EOItemSheet extends HandlebarsApplicationMixin(foundry.applications
 
   static async #onEditarImagen() {
     if (!this.isEditable) return;
-    const FP = foundry.applications?.apps?.FilePicker?.implementation ?? FilePicker;
+    const FP = foundry.applications.apps.FilePicker.implementation;
     return new FP({ type: "image", current: this.item.img, callback: path => this.item.update({ img: path }) }).browse();
   }
 
